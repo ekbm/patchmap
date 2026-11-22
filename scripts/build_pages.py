@@ -78,6 +78,7 @@ document.addEventListener("click", (ev) => {{ const a = ev.target.closest && ev.
 </main>
 <footer class="wrap foot"><span>Open source · <a href="https://github.com/ekbm/patchmap/issues/new">Report a problem</a> · <a href="/about.html#alerts">Get alerts</a></span>
 <span>Also by us: <a href="https://verilay.dev" target="_blank" rel="noopener">Verilay</a>, plain-English checks for AI-built apps (opens in a new tab)</span></footer>
+<!-- Cloudflare Web Analytics: anonymous visit counts, no cookies (see About). "spa": false counts page loads only, not every search or click inside the page --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "a413ed486da44e138262d76ca0cf4c7f", "spa": false}}'></script>
 </body>
 </html>
 """

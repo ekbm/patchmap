@@ -148,6 +148,9 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
   <h2>Help out</h2>
   <p>Seen a problem an update caused? <a href="https://github.com/ekbm/patchmap/issues/new">Report it on GitHub</a> with the update number, Windows version, the symptom or error code, and a link to a source.</p>
 
+  <h2 id="privacy">Privacy</h2>
+  <p>No account, no cookies. Patchmap counts anonymous page visits with <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a> (which pages are opened, and roughly from which country and website) to see whether it's useful. It doesn't record who you are, what you type into the search, or follow you to other sites. Your Windows version and dark mode choice are remembered in your own browser only.</p>
+
   <h2>Licences</h2>
   <p>Code: <a href="https://github.com/ekbm/patchmap/blob/main/LICENSE">MIT</a>. Patchmap's own data (known problems, troubleshooting guides, area and file tags, software maps): <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, free to reuse with credit to "Verilay Patchmap (Moses Ekbote)" and a link here. Microsoft's data remains Microsoft's (<a href="https://github.com/ekbm/patchmap/blob/main/LICENSE-DATA.md">details</a>). Windows is a trademark of Microsoft Corporation.</p>
 </main>
@@ -194,5 +197,6 @@ Promise.all([fetch("data/feeds_index.json").then((r) => r.json()), fetch("data/i
 }).catch(() => { document.getElementById("pu").textContent = "Couldn't load the feed list."; });
 fetch("data/index.json").then((r) => r.json()).then((d) => { document.getElementById("gen").textContent = "Data last updated " + d.generated + "."; }).catch(() => {});
 </script>
+<!-- Cloudflare Web Analytics: anonymous visit counts, no cookies (see About). "spa": false counts page loads only, not every search or click inside the page --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a413ed486da44e138262d76ca0cf4c7f", "spa": false}'></script>
 </body>
 </html>
