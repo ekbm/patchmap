@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/server-2022.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/server-2022.xml</id>
-  <updated>2026-11-16T00:00:00Z</updated>
+  <updated>2026-11-23T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:open</id>
+    <title>Not fixed yet: SQL Server linked server connections might remain open</title>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;q=KB5126655"/>
+    <category term="known-problem"/>
+    <summary>Started with KB5126655. Affects: Windows Server 2022. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-server-2022#3721msgdesc. From Microsoft release health.</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:2026-11-print-zero-size-images:open</id>
     <title>Not fixed yet: Printing fails for documents with zero-size images</title>
@@ -22,14 +30,6 @@
     <link href="https://patchmap.verilay.dev/#v=server-2022&amp;q=Activation%20and%20licensing%20commands%20fail%20w"/>
     <category term="known-problem"/>
     <summary>Activation, KMS configuration or product key commands (for example slmgr) can fail with error 0x80041008, especially with automated licensing tools. Reported fixed by an out-of-band update on 13 Nov 2026. Server packages are in the Microsoft Update Catalog only. Check Microsoft's KB page for your version. Affects: Windows Server 2022. Source: https://support.microsoft.com/en-us/servicing/os/windows-11/2026/11/kb5131087-windows-11-23h2-security-update. From Patchmap (news and vendor reports).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:open</id>
-    <title>Not fixed yet: SQL Server linked server connections might remain open</title>
-    <updated>2026-11-12T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;q=KB5126655"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5126655. Affects: Windows Server 2022. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-server-2022#3721msgdesc. From Microsoft release health.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:update:server-2022:2026-Nov</id>
@@ -214,13 +214,5 @@
     <link href="https://patchmap.verilay.dev/#v=server-2022&amp;q=KB5066782"/>
     <category term="monthly-update"/>
     <summary>KB5066782 (build 10.0.20348.4294), KB5068787 (build 10.0.20348.4405), KB5068840 (build 10.0.20348.4346), KB5071413 (build 10.0.20348.4467), KB5071547 (build 10.0.20348.4529), KB5074353 (build 10.0.20348.4467). 32 security fixes, 1 being exploited (Microsoft/CISA). Biggest areas: storage 11, kernel-drivers 9, graphics 7, server-roles 6, remote-access 5.</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3697:fixed</id>
-    <title>Now fixed: Smartcard authentication issues might occur with the October 2025 Windows update</title>
-    <updated>2025-10-22T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;q=KB5066782"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5066782. Affects: Windows Server 2022. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-server-2022#3697msgdesc. From Microsoft release health.</summary>
   </entry>
 </feed>

@@ -11,7 +11,7 @@
     {
      "kb": "KB5132043",
      "build": "10.0.26200.9911",
-     "type": "Security Update",
+     "type": "Security Hotpatch Update",
      "supersedes": [
       "KB5127648"
      ]
@@ -3429,28 +3429,6 @@
     "other": {
      "count": 69,
      "components": {
-      "Windows Setup and Deployment": [
-       {
-        "cve": "CVE-2026-119914",
-        "title": "Windows Setup and Deployment Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-105547",
-        "title": "Windows Setup and Deployment Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
       "Windows CNG Key Isolation Service": [
        {
         "cve": "CVE-2026-103571",
@@ -3571,6 +3549,28 @@
         "cve": "CVE-2026-105537",
         "title": "Mailslot File System Information Disclosure Vulnerability",
         "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows Setup and Deployment": [
+       {
+        "cve": "CVE-2026-105547",
+        "title": "Windows Setup and Deployment Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-119914",
+        "title": "Windows Setup and Deployment Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
          "KB5132043",
@@ -6411,394 +6411,6 @@
       ]
      }
     },
-    "sign-in": {
-     "count": 36,
-     "components": {
-      "Windows NTLM": [
-       {
-        "cve": "CVE-2026-121680",
-        "title": "Windows NTLM Spoofing Vulnerability",
-        "impact": "Spoofing",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows Smart Card": [
-       {
-        "cve": "CVE-2026-105549",
-        "title": "Windows Smart Card Information Disclosure Vulnerability",
-        "impact": "Information Disclosure",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-112794",
-        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-118144",
-        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-119383",
-        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-119835",
-        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-95968",
-        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows Active Directory": [
-       {
-        "cve": "CVE-2026-105559",
-        "title": "Windows Active Directory Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-119948",
-        "title": "Windows Active Directory Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-123387",
-        "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Active Directory Domain Services": [
-       {
-        "cve": "CVE-2026-105568",
-        "title": "Windows Active Directory Domain Services Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-118146",
-        "title": "Windows Active Directory Domain Services Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ],
-        "likely": true
-       },
-       {
-        "cve": "CVE-2026-118148",
-        "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Critical",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ],
-        "likely": true
-       },
-       {
-        "cve": "CVE-2026-118735",
-        "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows Security Account Manager": [
-       {
-        "cve": "CVE-2026-112795",
-        "title": "Windows Security Account Manager Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-112966",
-        "title": "Windows Security Account Manager Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-122474",
-        "title": "Windows Security Account Manager Remote Protocol Security Feature Bypass Vulnerability",
-        "impact": "Security Feature Bypass",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Microsoft Local Security Authority Server (lsasrv)": [
-       {
-        "cve": "CVE-2026-112807",
-        "title": "Windows Local Security Authority Subsystem Service (LSASS) Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows Credential Manager": [
-       {
-        "cve": "CVE-2026-119393",
-        "title": "Windows Credential Manager Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows Kerberos": [
-       {
-        "cve": "CVE-2026-119847",
-        "title": "Windows Kerberos Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-119940",
-        "title": "Windows Kerberos Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-122164",
-        "title": "Windows Kerberos Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-70240",
-        "title": "Windows Kerberos Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-85844",
-        "title": "Windows Kerberos Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-96082",
-        "title": "Windows Kerberos Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows LDAP - Lightweight Directory Access Protocol": [
-       {
-        "cve": "CVE-2026-119958",
-        "title": "Windows LDAP - Lightweight Directory Access Protocol Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows Local Security Authority Subsystem Service (LSASS)": [
-       {
-        "cve": "CVE-2026-70231",
-        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-85801",
-        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-88227",
-        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-88228",
-        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-96016",
-        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       },
-       {
-        "cve": "CVE-2026-96066",
-        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ],
-      "Windows Biometric Service": [
-       {
-        "cve": "CVE-2026-88239",
-        "title": "Windows Biometric Service Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5124008"
-        ]
-       },
-       {
-        "cve": "CVE-2026-95877",
-        "title": "Windows Biometric Service Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5124008"
-        ]
-       },
-       {
-        "cve": "CVE-2026-96127",
-        "title": "Windows Biometric Service Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5124008"
-        ]
-       }
-      ],
-      "Windows Credential User Interface": [
-       {
-        "cve": "CVE-2026-96978",
-        "title": "Windows Credential User Interface Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ]
-       }
-      ]
-     }
-    },
     "print": {
      "count": 36,
      "components": {
@@ -7184,23 +6796,75 @@
       ]
      }
     },
-    "server-roles": {
-     "count": 33,
+    "sign-in": {
+     "count": 36,
      "components": {
-      "Windows Internet Information Services": [
+      "Windows Smart Card": [
        {
-        "cve": "CVE-2026-119961",
-        "title": "Windows Internet Information Services Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
+        "cve": "CVE-2026-105549",
+        "title": "Windows Smart Card Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
         "kbs": [
          "KB5132043",
          "KB5132061"
         ]
        },
        {
-        "cve": "CVE-2026-119909",
-        "title": "Windows Internet Information Services Denial of Service Vulnerability",
+        "cve": "CVE-2026-112794",
+        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-118144",
+        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-119383",
+        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-119835",
+        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-95968",
+        "title": "Windows Smart Card Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows Active Directory": [
+       {
+        "cve": "CVE-2026-105559",
+        "title": "Windows Active Directory Denial of Service Vulnerability",
         "impact": "Denial of Service",
         "severity": "Important",
         "kbs": [
@@ -7209,8 +6873,106 @@
         ]
        },
        {
-        "cve": "CVE-2026-119936",
-        "title": "Windows Internet Information Services Denial of Service Vulnerability",
+        "cve": "CVE-2026-119948",
+        "title": "Windows Active Directory Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-123387",
+        "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Active Directory Domain Services": [
+       {
+        "cve": "CVE-2026-105568",
+        "title": "Windows Active Directory Domain Services Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-118146",
+        "title": "Windows Active Directory Domain Services Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ],
+        "likely": true
+       },
+       {
+        "cve": "CVE-2026-118148",
+        "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Critical",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ],
+        "likely": true
+       },
+       {
+        "cve": "CVE-2026-118735",
+        "title": "Active Directory Domain Services Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows Security Account Manager": [
+       {
+        "cve": "CVE-2026-112795",
+        "title": "Windows Security Account Manager Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-112966",
+        "title": "Windows Security Account Manager Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-122474",
+        "title": "Windows Security Account Manager Remote Protocol Security Feature Bypass Vulnerability",
+        "impact": "Security Feature Bypass",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Microsoft Local Security Authority Server (lsasrv)": [
+       {
+        "cve": "CVE-2026-112807",
+        "title": "Windows Local Security Authority Subsystem Service (LSASS) Denial of Service Vulnerability",
         "impact": "Denial of Service",
         "severity": "Important",
         "kbs": [
@@ -7219,6 +6981,212 @@
         ]
        }
       ],
+      "Windows Credential Manager": [
+       {
+        "cve": "CVE-2026-119393",
+        "title": "Windows Credential Manager Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows Kerberos": [
+       {
+        "cve": "CVE-2026-119847",
+        "title": "Windows Kerberos Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-119940",
+        "title": "Windows Kerberos Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-122164",
+        "title": "Windows Kerberos Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70240",
+        "title": "Windows Kerberos Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-85844",
+        "title": "Windows Kerberos Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-96082",
+        "title": "Windows Kerberos Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows LDAP - Lightweight Directory Access Protocol": [
+       {
+        "cve": "CVE-2026-119958",
+        "title": "Windows LDAP - Lightweight Directory Access Protocol Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows NTLM": [
+       {
+        "cve": "CVE-2026-121680",
+        "title": "Windows NTLM Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows Local Security Authority Subsystem Service (LSASS)": [
+       {
+        "cve": "CVE-2026-70231",
+        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-85801",
+        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-88227",
+        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-88228",
+        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-96016",
+        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-96066",
+        "title": "Windows Local Security Authority Subsystem Service (LSASS) Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ],
+      "Windows Biometric Service": [
+       {
+        "cve": "CVE-2026-88239",
+        "title": "Windows Biometric Service Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5124008"
+        ]
+       },
+       {
+        "cve": "CVE-2026-95877",
+        "title": "Windows Biometric Service Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5124008"
+        ]
+       },
+       {
+        "cve": "CVE-2026-96127",
+        "title": "Windows Biometric Service Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5124008"
+        ]
+       }
+      ],
+      "Windows Credential User Interface": [
+       {
+        "cve": "CVE-2026-96978",
+        "title": "Windows Credential User Interface Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       }
+      ]
+     }
+    },
+    "server-roles": {
+     "count": 33,
+     "components": {
       "Windows Message Queuing": [
        {
         "cve": "CVE-2026-105515",
@@ -7531,6 +7499,38 @@
          "KB5132061"
         ],
         "likely": true
+       }
+      ],
+      "Windows Internet Information Services": [
+       {
+        "cve": "CVE-2026-119909",
+        "title": "Windows Internet Information Services Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-119936",
+        "title": "Windows Internet Information Services Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-119961",
+        "title": "Windows Internet Information Services Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ]
        }
       ]
      }
@@ -10531,89 +10531,6 @@
     "apps-desktop": {
      "count": 151,
      "components": {
-      "Microsoft Windows Media Foundation": [
-       {
-        "cve": "CVE-2026-70278",
-        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-102201",
-        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-70044",
-        "title": "Microsoft Windows Media Foundation Information Disclosure Vulnerability",
-        "impact": "Information Disclosure",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-70131",
-        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-70258",
-        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-83517",
-        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-85814",
-        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-96186",
-        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5127648"
-        ]
-       },
-       {
-        "cve": "CVE-2026-96952",
-        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
-        "kbs": [
-         "KB5127648"
-        ]
-       }
-      ],
       "Windows Media Video Decoder": [
        {
         "cve": "CVE-2026-100220",
@@ -10813,6 +10730,89 @@
         "title": "Microsoft Windows Codecs Library Denial of Service Vulnerability",
         "impact": "Denial of Service",
         "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       }
+      ],
+      "Microsoft Windows Media Foundation": [
+       {
+        "cve": "CVE-2026-102201",
+        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70044",
+        "title": "Microsoft Windows Media Foundation Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70131",
+        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70258",
+        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70278",
+        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-83517",
+        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-85814",
+        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-96186",
+        "title": "Microsoft Windows Media Foundation Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5127648"
+        ]
+       },
+       {
+        "cve": "CVE-2026-96952",
+        "title": "Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
         "kbs": [
          "KB5127648"
         ]
@@ -15046,22 +15046,6 @@
     "other": {
      "count": 78,
      "components": {
-      ".NET": [
-       {
-        "cve": "CVE-2026-111497",
-        "title": "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
-        "impact": "Remote Code Execution",
-        "severity": null,
-        "kbs": [
-         "KB5132043",
-         "KB5132061"
-        ],
-        "exploited": true,
-        "disclosed": true,
-        "likely": true,
-        "kev": "2026-10-27"
-       }
-      ],
       "Microsoft QUIC": [
        {
         "cve": "CVE-2026-100219",
@@ -15098,6 +15082,22 @@
         "kbs": [
          "KB5127648"
         ]
+       }
+      ],
+      ".NET": [
+       {
+        "cve": "CVE-2026-111497",
+        "title": "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+        "impact": "Remote Code Execution",
+        "severity": null,
+        "kbs": [
+         "KB5132043",
+         "KB5132061"
+        ],
+        "exploited": true,
+        "disclosed": true,
+        "likely": true,
+        "kev": "2026-10-27"
        }
       ],
       "Windows UEFI": [
@@ -29805,17 +29805,6 @@
     "apps-desktop": {
      "count": 83,
      "components": {
-      "Windows PowerShell": [
-       {
-        "cve": "CVE-2026-40400",
-        "title": "Windows PowerShell Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5101650"
-        ]
-       }
-      ],
       "Windows File Explorer": [
        {
         "cve": "CVE-2026-33842",
@@ -30045,6 +30034,17 @@
         "title": "Windows Media Remote Code Execution Vulnerability",
         "impact": "Remote Code Execution",
         "severity": "Critical",
+        "kbs": [
+         "KB5101650"
+        ]
+       }
+      ],
+      "Windows PowerShell": [
+       {
+        "cve": "CVE-2026-40400",
+        "title": "Windows PowerShell Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
         "kbs": [
          "KB5101650"
         ]
@@ -33955,17 +33955,6 @@
     "management": {
      "count": 6,
      "components": {
-      "Windows PowerShell": [
-       {
-        "cve": "CVE-2026-40400",
-        "title": "Windows PowerShell Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5101650"
-        ]
-       }
-      ],
       "Windows Event Logging Service": [
        {
         "cve": "CVE-2026-34348",
@@ -33979,6 +33968,17 @@
        {
         "cve": "CVE-2026-50502",
         "title": "Windows Event Logging Service Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5101650"
+        ]
+       }
+      ],
+      "Windows PowerShell": [
+       {
+        "cve": "CVE-2026-40400",
+        "title": "Windows PowerShell Remote Code Execution Vulnerability",
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [

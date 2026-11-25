@@ -103,12 +103,4 @@
     <category term="area-update"/>
     <summary>KB5073457: 8 security fixes in Sign-in and identity. Biggest parts: Windows Hello (2); Windows Kerberos (2); Windows NTLM (2); Windows LDAP - Lightweight Directory Access Protocol (1).</summary>
   </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3697:fixed</id>
-    <title>Now fixed: Smartcard authentication issues might occur with the October 2025 Windows update</title>
-    <updated>2025-10-22T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;q=KB5066782"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5066782. Affects: Windows Server 2022. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-server-2022#3697msgdesc. From Microsoft release health.</summary>
-  </entry>
 </feed>

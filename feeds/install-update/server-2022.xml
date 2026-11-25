@@ -71,12 +71,4 @@
     <category term="area-update"/>
     <summary>KB5066782, KB5068787, KB5068840, KB5071413, KB5071547, KB5074353: 1 security fixes in Installing and updates. Biggest parts: Windows Installer (1).</summary>
   </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3697:fixed</id>
-    <title>Now fixed: Smartcard authentication issues might occur with the October 2025 Windows update</title>
-    <updated>2025-10-22T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;q=KB5066782"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5066782. Affects: Windows Server 2022. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-server-2022#3697msgdesc. From Microsoft release health.</summary>
-  </entry>
 </feed>

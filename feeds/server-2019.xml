@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/server-2019.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/server-2019.xml</id>
-  <updated>2026-11-16T00:00:00Z</updated>
+  <updated>2026-11-23T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:open</id>
+    <title>Not fixed yet: SQL Server linked server connections might remain open</title>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=KB5126651"/>
+    <category term="known-problem"/>
+    <summary>Started with KB5126651. Affects: Windows Server 2019. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-1809-and-windows-server-2019#3721msgdesc. From Microsoft release health.</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:2026-11-print-zero-size-images:open</id>
     <title>Not fixed yet: Printing fails for documents with zero-size images</title>
@@ -14,14 +22,6 @@
     <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=Printing%20fails%20for%20documents%20with%20zero-s"/>
     <category term="known-problem"/>
     <summary>Printing can fail when a document contains an image with zero height or width at the selected resolution. These images can be invisible. Mainly Word documents printed through GDI, but other apps can be affected. Confirmed by Microsoft. No fix date announced. Affects: Windows Server 2019. Source: https://www.ghacks.net/2026/11/15/microsoft-confirms-november-windows-updates-cause-activation-error-0x80041008-and-printing-failures/. From Patchmap (news and vendor reports).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:open</id>
-    <title>Not fixed yet: SQL Server linked server connections might remain open</title>
-    <updated>2026-11-12T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=KB5126651"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5126651. Affects: Windows Server 2019. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-1809-and-windows-server-2019#3721msgdesc. From Microsoft release health.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:update:server-2019:2026-Nov</id>
@@ -214,13 +214,5 @@
     <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=KB5066586"/>
     <category term="monthly-update"/>
     <summary>KB5066586 (build 10.0.17763.7919), KB5068791 (build 10.0.17763.8027), KB5071544 (build 10.0.17763.8146). 29 security fixes, 1 being exploited (Microsoft/CISA). Biggest areas: storage 10, kernel-drivers 9, server-roles 7, remote-access 5, graphics 4.</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3697:fixed</id>
-    <title>Now fixed: Smartcard authentication issues might occur with the October 2025 Windows update</title>
-    <updated>2025-10-22T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=KB5066586"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5066586. Affects: Windows Server 2019. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-10-1809-and-windows-server-2019#3697msgdesc. From Microsoft release health.</summary>
   </entry>
 </feed>

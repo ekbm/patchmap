@@ -71,12 +71,4 @@
     <category term="area-update"/>
     <summary>KB5066835, KB5068861, KB5068966, KB5072014, KB5072033, KB5074204: 1 security fixes in Installing and updates. Biggest parts: Windows Installer (1).</summary>
   </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3697:fixed</id>
-    <title>Now fixed: Smartcard authentication issues might occur with the October 2025 Windows update</title>
-    <updated>2025-10-22T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2025&amp;q=KB5066835"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5066835. Affects: Windows Server 2025. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-server-2025#3697msgdesc. From Microsoft release health.</summary>
-  </entry>
 </feed>

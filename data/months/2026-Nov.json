@@ -1,9 +1,9 @@
 {
  "month": "2026-Nov",
  "released": "2026-11-10",
- "fix_count": 960,
+ "fix_count": 962,
  "by_tag": {
-  "office-apps": 176,
+  "office-apps": 178,
   "kernel-drivers": 147,
   "network": 103,
   "graphics": 98,
@@ -23,148 +23,6 @@
   "activation": 1
  },
  "fixes": [
-  {
-   "cve": "CVE-2026-121680",
-   "title": "Windows NTLM Spoofing Vulnerability",
-   "component": "Windows NTLM",
-   "tags": [
-    "sign-in"
-   ],
-   "impact": "Spoofing",
-   "severity": {
-    "server-2016": "Important",
-    "server-2019": "Important",
-    "server-2022": "Important",
-    "win11-24h2": "Important",
-    "win11-25h2": "Important",
-    "win11-26h2": "Important",
-    "server-2025": "Important"
-   },
-   "customer_action_required": true,
-   "kbs": {
-    "server-2016": [
-     "KB5131291"
-    ],
-    "server-2019": [
-     "KB5131085"
-    ],
-    "server-2022": [
-     "KB5131090"
-    ],
-    "server-2025": [
-     "KB5131077",
-     "KB5131080"
-    ],
-    "win11-24h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-25h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-26h2": [
-     "KB5132043",
-     "KB5132061"
-    ]
-   },
-   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680"
-  },
-  {
-   "cve": "CVE-2026-119961",
-   "title": "Windows Internet Information Services Remote Code Execution Vulnerability",
-   "component": "Windows Internet Information Services",
-   "tags": [
-    "server-roles"
-   ],
-   "impact": "Remote Code Execution",
-   "severity": {
-    "server-2016": "Critical",
-    "server-2019": "Critical",
-    "server-2022": "Critical",
-    "win11-24h2": "Critical",
-    "win11-25h2": "Critical",
-    "win11-26h2": "Critical",
-    "server-2025": "Critical"
-   },
-   "customer_action_required": true,
-   "kbs": {
-    "server-2016": [
-     "KB5131291"
-    ],
-    "server-2019": [
-     "KB5131085"
-    ],
-    "server-2022": [
-     "KB5131090"
-    ],
-    "server-2025": [
-     "KB5131077",
-     "KB5131080"
-    ],
-    "win11-24h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-25h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-26h2": [
-     "KB5132043",
-     "KB5132061"
-    ]
-   },
-   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119961"
-  },
-  {
-   "cve": "CVE-2026-119914",
-   "title": "Windows Setup and Deployment Elevation of Privilege Vulnerability",
-   "component": "Windows Setup and Deployment",
-   "tags": [
-    "other"
-   ],
-   "impact": "Elevation of Privilege",
-   "severity": {
-    "server-2016": "Important",
-    "server-2019": "Important",
-    "server-2022": "Important",
-    "win11-24h2": "Important",
-    "win11-25h2": "Important",
-    "win11-26h2": "Important",
-    "server-2025": "Important"
-   },
-   "customer_action_required": true,
-   "kbs": {
-    "server-2016": [
-     "KB5131083",
-     "KB5131291"
-    ],
-    "server-2019": [
-     "KB5131085"
-    ],
-    "server-2022": [
-     "KB5131090"
-    ],
-    "server-2025": [
-     "KB5131077",
-     "KB5131080"
-    ],
-    "win11-24h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-25h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-26h2": [
-     "KB5132043",
-     "KB5132061"
-    ]
-   },
-   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119914"
-  },
   {
    "cve": "CVE-2026-100223",
    "title": "Windows NTFS Elevation of Privilege Vulnerability",
@@ -6385,6 +6243,25 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112731"
+  },
+  {
+   "cve": "CVE-2026-112732",
+   "title": "Microsoft Office Visio Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Visio",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112732"
   },
   {
    "cve": "CVE-2026-112733",
@@ -20000,6 +19877,54 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119913"
   },
   {
+   "cve": "CVE-2026-119914",
+   "title": "Windows Setup and Deployment Elevation of Privilege Vulnerability",
+   "component": "Windows Setup and Deployment",
+   "tags": [
+    "other"
+   ],
+   "impact": "Elevation of Privilege",
+   "severity": {
+    "server-2016": "Important",
+    "server-2019": "Important",
+    "server-2022": "Important",
+    "win11-24h2": "Important",
+    "win11-25h2": "Important",
+    "win11-26h2": "Important",
+    "server-2025": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "server-2016": [
+     "KB5131083",
+     "KB5131291"
+    ],
+    "server-2019": [
+     "KB5131085"
+    ],
+    "server-2022": [
+     "KB5131090"
+    ],
+    "server-2025": [
+     "KB5131077",
+     "KB5131080"
+    ],
+    "win11-24h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-25h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-26h2": [
+     "KB5132043",
+     "KB5132061"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119914"
+  },
+  {
    "cve": "CVE-2026-119916",
    "title": "Windows Input System Elevation of Privilege Vulnerability",
    "component": "Windows Input System",
@@ -21605,6 +21530,53 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119960"
   },
   {
+   "cve": "CVE-2026-119961",
+   "title": "Windows Internet Information Services Remote Code Execution Vulnerability",
+   "component": "Windows Internet Information Services",
+   "tags": [
+    "server-roles"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "server-2016": "Critical",
+    "server-2019": "Critical",
+    "server-2022": "Critical",
+    "win11-24h2": "Critical",
+    "win11-25h2": "Critical",
+    "win11-26h2": "Critical",
+    "server-2025": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "server-2016": [
+     "KB5131291"
+    ],
+    "server-2019": [
+     "KB5131085"
+    ],
+    "server-2022": [
+     "KB5131090"
+    ],
+    "server-2025": [
+     "KB5131077",
+     "KB5131080"
+    ],
+    "win11-24h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-25h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-26h2": [
+     "KB5132043",
+     "KB5132061"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119961"
+  },
+  {
    "cve": "CVE-2026-119962",
    "title": "Windows CredSSP Remote Code Execution Vulnerability",
    "component": "Windows Cred SSProvider Protocol",
@@ -22432,6 +22404,25 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120786"
   },
   {
+   "cve": "CVE-2026-120787",
+   "title": "Microsoft Office PowerPoint Remote Code Execution Vulnerability",
+   "component": "Microsoft Office PowerPoint",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-120787"
+  },
+  {
    "cve": "CVE-2026-120788",
    "title": "Microsoft Office Excel Remote Code Execution Vulnerability",
    "component": "Microsoft Office Excel",
@@ -22639,6 +22630,53 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121673"
+  },
+  {
+   "cve": "CVE-2026-121680",
+   "title": "Windows NTLM Spoofing Vulnerability",
+   "component": "Windows NTLM",
+   "tags": [
+    "sign-in"
+   ],
+   "impact": "Spoofing",
+   "severity": {
+    "server-2016": "Important",
+    "server-2019": "Important",
+    "server-2022": "Important",
+    "win11-24h2": "Important",
+    "win11-25h2": "Important",
+    "win11-26h2": "Important",
+    "server-2025": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "server-2016": [
+     "KB5131291"
+    ],
+    "server-2019": [
+     "KB5131085"
+    ],
+    "server-2022": [
+     "KB5131090"
+    ],
+    "server-2025": [
+     "KB5131077",
+     "KB5131080"
+    ],
+    "win11-24h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-25h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-26h2": [
+     "KB5132043",
+     "KB5132061"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-121680"
   },
   {
    "cve": "CVE-2026-121681",

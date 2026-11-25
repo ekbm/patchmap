@@ -2,7 +2,7 @@
  "kb": "KB5126649",
  "month": "2026-Oct",
  "released": "2026-10-13",
- "type": "Security Update",
+ "type": "Servicing Stack Update",
  "restart": "Yes",
  "catalog_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5126649",
  "versions": {
