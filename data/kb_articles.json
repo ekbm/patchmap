@@ -15,6 +15,9 @@
     "2026-Nov"
    ],
    "versions": [
+    "server-2016",
+    "server-2019",
+    "server-2025",
     "win11-24h2",
     "win11-25h2",
     "win11-26h2"
@@ -36,6 +39,27 @@
     "event 4021"
    ],
    "by_version": {
+    "server-2016": {
+     "caused_by": [
+      "KB5131291"
+     ],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/en-us/help/5135557#known-issue"
+    },
+    "server-2019": {
+     "caused_by": [
+      "KB5131085"
+     ],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/en-us/help/5135557#known-issue"
+    },
+    "server-2025": {
+     "caused_by": [
+      "KB5131080"
+     ],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/en-us/help/5135557#known-issue"
+    },
     "win11-24h2": {
      "caused_by": [
       "KB5132061"
@@ -59,6 +83,137 @@
     }
    },
    "found_on": "linked article"
+  },
+  {
+   "id": "msk-office-apps-might-crash-or-fail-to-install-with-error-msi-dl",
+   "origin": "microsoft",
+   "title": "Office apps might crash or fail to install with error \"msi.dll\" error on opening.",
+   "summary": "",
+   "areas": [
+    "install-update"
+   ],
+   "months": [
+    "2026-Nov"
+   ],
+   "versions": [
+    "win11-26h2",
+    "win11-25h2",
+    "win11-24h2"
+   ],
+   "status": "mitigated",
+   "ms_status": "Listed on the update's page",
+   "checked": "2026-11-27",
+   "sources": [
+    {
+     "name": "Microsoft: KB5132043 known issues",
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    }
+   ],
+   "keywords": [],
+   "by_version": {
+    "win11-26h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    },
+    "win11-25h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    },
+    "win11-24h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    }
+   },
+   "found_on": "update page"
+  },
+  {
+   "id": "msk-windows-server-update-services-wsus-does-not-display-error-d",
+   "origin": "microsoft",
+   "title": "Windows Server Update Services (WSUS) does not display error details",
+   "summary": "",
+   "areas": [
+    "management",
+    "server-roles"
+   ],
+   "months": [
+    "2026-Oct",
+    "2026-Nov"
+   ],
+   "versions": [
+    "server-2025",
+    "server-2022"
+   ],
+   "status": "open",
+   "ms_status": "Listed on the update's page",
+   "checked": "2026-11-27",
+   "sources": [
+    {
+     "name": "Microsoft: KB5126646 known issues",
+     "url": "https://support.microsoft.com/help/5126646#known-issues-in-this-update"
+    }
+   ],
+   "keywords": [],
+   "by_version": {
+    "server-2025": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5126646#known-issues-in-this-update"
+    },
+    "server-2022": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5126646#known-issues-in-this-update"
+    }
+   },
+   "found_on": "update page"
+  },
+  {
+   "id": "msk-you-might-be-unable-to-turn-on-smart-app-control",
+   "origin": "microsoft",
+   "title": "You might be unable to turn on Smart App Control",
+   "summary": "",
+   "areas": [
+    "install-update"
+   ],
+   "months": [
+    "2026-Oct"
+   ],
+   "versions": [
+    "win11-24h2",
+    "win11-25h2",
+    "win11-26h2"
+   ],
+   "status": "open",
+   "ms_status": "Listed on the update's page",
+   "checked": "2026-11-27",
+   "sources": [
+    {
+     "name": "Microsoft: KB5127648 known issues",
+     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
+    }
+   ],
+   "keywords": [],
+   "by_version": {
+    "win11-24h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
+    },
+    "win11-25h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
+    },
+    "win11-26h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
+    }
+   },
+   "found_on": "update page"
   }
  ]
 }

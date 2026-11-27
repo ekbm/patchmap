@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/server-roles/server-2025.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/server-roles/server-2025.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-11-27T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:msk-windows-server-update-services-wsus-does-not-display-error-d:open</id>
+    <title>Not fixed yet: Windows Server Update Services (WSUS) does not display error details</title>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2025&amp;q=Windows%20Server%20Update%20Services%20%28WSUS%29%20do"/>
+    <category term="known-problem"/>
+    <summary> Affects: Windows Server 2025. Source: https://support.microsoft.com/help/5126646#known-issues-in-this-update. From Microsoft release health.</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:server-roles:server-2025:2026-Nov</id>
     <title>Windows Server 2025: Server roles in the November 2026 update (58 fixes)</title>

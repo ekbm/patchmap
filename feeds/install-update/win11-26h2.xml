@@ -5,8 +5,24 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/install-update/win11-26h2.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/install-update/win11-26h2.xml</id>
-  <updated>2026-11-16T00:00:00Z</updated>
+  <updated>2026-11-27T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:msk-you-might-be-unable-to-turn-on-smart-app-control:open</id>
+    <title>Not fixed yet: You might be unable to turn on Smart App Control</title>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-26h2&amp;q=You%20might%20be%20unable%20to%20turn%20on%20Smart%20App"/>
+    <category term="known-problem"/>
+    <summary> Affects: Windows 11 26H2. Source: https://support.microsoft.com/help/5127648#known-issues-in-this-update. From Microsoft release health.</summary>
+  </entry>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:msk-office-apps-might-crash-or-fail-to-install-with-error-msi-dl:mitigated</id>
+    <title>Workaround available: Office apps might crash or fail to install with error "msi.dll" error on opening.</title>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-26h2&amp;q=Office%20apps%20might%20crash%20or%20fail%20to%20insta"/>
+    <category term="known-problem"/>
+    <summary> Affects: Windows 11 26H2. Source: https://support.microsoft.com/help/5132043#known-issues-in-this-update. From Microsoft release health.</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:2026-11-install-0x800f0993:fix-rolling-out</id>
     <title>Fix rolling out: November update fails to install (0x800f0993, 0x800f0989, 0x80070306)</title>
