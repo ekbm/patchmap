@@ -89,6 +89,11 @@ select:focus, input:focus { outline: none; border-color: var(--accent); box-shad
 .startfrom { margin: 10px 0 0; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .cmpbar { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 12px 14px; margin: 10px 0 0; }
 .cmpbar[hidden] { display: none; }
+.buildctx { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 8px 12px; margin: 12px 0; font-size: 14px; }
+.buildctx .linkbtn { padding: 0; margin-left: auto; font-size: 13px; }
+.pill.bs { background: var(--chip); color: var(--muted); }
+.pill.bs.ok { background: var(--ok-bg); color: var(--ok); }
+.pill.bs.bad { background: var(--danger-bg); color: var(--danger); }
 .clearall { margin-left: auto; font: inherit; font-size: 13px; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; color: var(--accent); cursor: pointer; }
 .clearall:hover { border-color: var(--accent); }
 .clearall[hidden] { display: none; }

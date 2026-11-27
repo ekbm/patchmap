@@ -122,16 +122,25 @@
     "win11-24h2": {
      "caused_by": [
       "KB5132043"
+     ],
+     "fixed_by": [
+      "KB5132061"
      ]
     },
     "win11-25h2": {
      "caused_by": [
       "KB5132043"
+     ],
+     "fixed_by": [
+      "KB5132061"
      ]
     },
     "win11-26h2": {
      "caused_by": [
       "KB5132043"
+     ],
+     "fixed_by": [
+      "KB5132061"
      ]
     }
    },

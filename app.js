@@ -15,10 +15,12 @@ function readHash() {
   state.q = h.get("q") || "";
   state.area = h.get("a") || "";
   state.sw = h.get("s") || "";
+  state.build = h.get("b") || "";   // the device's build (Build box): kept apart from the search, so both can be used together
 }
 function writeHash() {
   const h = new URLSearchParams();
   h.set("v", state.ver);
+  if (state.build) h.set("b", state.build);
   if (state.q) h.set("q", state.q);
   if (state.area) h.set("a", state.area);
   if (state.sw) h.set("s", state.sw);
@@ -85,6 +87,7 @@ async function init() {
   sel.value = state.ver;
   sel.onchange = () => {
     state.ver = sel.value;
+    state.build = "";   // a build belongs to its version
     // a build comparison belongs to the old version: clear it, or it would switch the version straight back
     if (parseBuildPair(state.q)) { state.q = ""; q.value = ""; }
     load();
@@ -94,10 +97,10 @@ async function init() {
   let t;
   q.oninput = () => { clearTimeout(t); t = setTimeout(() => { state.q = q.value.trim(); render(); }, 200); };
   setupSuggest();
+  // The Build box is its own filter: it no longer fills the search box, so you can pick a build AND search an error
   $("bld").onchange = () => {
-    const v = $("bld").value;
-    state.q = v ? v.replace(/^10\.0\./, "") : "";
-    $("q").value = state.q;
+    state.build = $("bld").value;
+    if (parseBuild(state.q) && !parseBuildPair(state.q)) { state.q = ""; $("q").value = ""; }   // an old typed build would clash
     render();
   };
   window.addEventListener("hashchange", () => { readHash(); sel.value = state.ver; q.value = state.q; $("sw").value = state.software[state.sw] ? state.sw : ""; load(); });
@@ -144,7 +147,7 @@ function render() {
   // the compare bar only stays open while the search holds a comparison (typing or picking something else closes it)
   if ($("cmpbar") && !$("cmpbar").hidden && $("cmpbar").dataset.ver === state.ver && !parseBuildPair(state.q)) closeCompare();
   if ($("cmpbar") && !$("cmpbar").hidden && $("cmpbar").dataset.ver !== state.ver) fillCompare(true);
-  if ($("clearall")) $("clearall").hidden = !(state.q || state.area || state.sw || sg.mode || ($("cmpbar") && !$("cmpbar").hidden));
+  if ($("clearall")) $("clearall").hidden = !(state.q || state.area || state.sw || state.build || sg.mode || ($("cmpbar") && !$("cmpbar").hidden));
   writeHash();
   syncBuildMenu();
   renderChips();
@@ -152,6 +155,7 @@ function render() {
   $("swinfo").innerHTML = sw ? `<details class="sw-card" id="swdetails"><summary><span class="l">${esc(sw.name)}: the ${sw.depends_on.length} parts of Windows it relies on</span><span class="r">show</span></summary>${swCard()}</details>` : "";
   renderIssues();
   const pair = parseBuildPair(state.q);
+  if (pair) $("buildctx").innerHTML = "";
   if (pair) {
     const [h1, h2] = [findBuild(pair[0]), findBuild(pair[1])];
     if (h1 && h2 && h1.version === h2.version && h1.version !== state.ver) { state.ver = h1.version; $("ver").value = h1.version; load(); return; }
@@ -162,7 +166,20 @@ function render() {
     if (res.months) renderMonths(res.months); else $("months").innerHTML = "";
     return;
   }
-  const b = parseBuild(state.q);
+  // A build typed into the search: if it's one of this version's listed builds, move it to the Build box (frees the search)
+  const typed = parseBuild(state.q);
+  if (typed && $("bld") && [...$("bld").options].some((o) => o.value === typed.text)) {
+    state.build = typed.text; state.q = ""; $("q").value = ""; render(); return;
+  }
+  const dev = state.build ? parseBuild(state.build) : null;
+  $("buildctx").innerHTML = dev && state.q ? buildContext(dev) : "";
+  if (dev && !state.q) {
+    $("issues").innerHTML = "";
+    $("results").innerHTML = buildCard(dev, findBuild(dev));
+    renderMonths();
+    return;
+  }
+  const b = typed;
   if (b) {
     const hit = findBuild(b);
     if (hit && hit.version !== state.ver) { state.ver = hit.version; $("ver").value = hit.version; load(); return; }
@@ -206,9 +223,9 @@ function fillBuilds() {
 function syncBuildMenu() {
   const sel = $("bld");
   if (!sel || !sel.options.length) return;
-  const b = parseBuild(state.q);
-  const want = b ? b.text : "";
+  const want = state.build || "";
   sel.value = [...sel.options].some((o) => o.value === want) ? want : "";
+  if (state.build && sel.value !== state.build) state.build = "";   // not a build of this version
 }
 
 // ---- Build number lookup (R1) ----
@@ -453,6 +470,29 @@ function patternHits(q) {
 
 function niceDate(d) { return new Date(d + "T00:00:00Z").toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }); }
 function daysAgo(d) { return Math.max(0, Math.round((Date.now() - Date.parse(d + "T00:00:00Z")) / 86400000)); }
+// "Your build" line shown above search results when a build is picked in the Build box
+function buildContext(dev) {
+  const x = state.builds.find((y) => y.version === state.ver && y.build === dev.text);
+  return `<div class="buildctx"><span>Your build: <b>${esc(dev.text.replace(/^10\.0\./, ""))}</b>` +
+    (x ? ` (${esc(x.kb)}, ${esc(monthName(x.month))})` : "") +
+    `. Known problems below say whether this build is affected.</span><button type="button" class="linkbtn" id="dropbuild">Remove build ✕</button></div>`;
+}
+document.addEventListener("click", (ev) => {
+  if (!ev.target.closest("#dropbuild")) return;
+  state.build = ""; render();
+});
+// For a picked build: does it have the update that started this problem, or the one that fixed it?
+function buildStatus(caused, fixedIn) {
+  if (!state.build) return "";
+  const dev = bparts(state.build)[3];
+  const rev = (kb) => { const x = state.builds.find((y) => y.kb === kb && y.version === state.ver); return x ? bparts(x.build)[3] : null; };
+  const has = (kbs) => kbs.map(rev).some((r) => r !== null && r <= dev);
+  const known = (kbs) => kbs.map(rev).some((r) => r !== null);
+  if (fixedIn.length && has(fixedIn)) return '<span class="pill bs ok">✓ Your build has the fix</span>';
+  if (caused.length && has(caused)) return '<span class="pill bs bad">⚠ Your build has the update that started this</span>';
+  if (caused.length && known(caused)) return '<span class="pill bs">Your build is older than the update that started this</span>';
+  return "";
+}
 function buildCard(b, hit) {
   if (!hit) {
     const other = { 19045: "Windows 10 22H2", 19044: "Windows 10 21H2 (LTSC 2021)", 22631: "Windows 11 23H2", 22621: "Windows 11 22H2",
@@ -542,7 +582,7 @@ function issueHTML(i) {
   // Link to "Thinking of removing it?" on the update's page, only for updates Patchmap has a page for (this version)
   const rmKb = i.status !== "fixed" && caused.find((k) => (state.builds || []).some((b) => b.kb === k && b.version === state.ver));
   const cost = rmKb ? `<a class="cost" href="/kb/${esc(rmKb)}/#remove">What does removing ${esc(rmKb)} cost? ›</a>` : "";
-  return `<div class="issue ${esc(i.status)}" data-issue="${esc(i.id)}"><span class="pill ${esc(i.status)}">${esc(st)}</span>` +
+  return `<div class="issue ${esc(i.status)}" data-issue="${esc(i.id)}"><span class="pill ${esc(i.status)}">${esc(st)}</span>` + buildStatus(caused, fixedIn) +
     `<span class="pill src">${i.origin === "microsoft" ? "Microsoft" : "Patchmap"}</span>` +
     `<span class="it">${esc(i.title)}</span>${todo ? `<div class="todo"><b>What to do:</b> ${todo}</div>` : ""}${cost ? `<div>${cost}</div>` : ""}` +
     `<details class="more"><summary><span class="l">More details and sources</span></summary>${body ? `<div>${esc(body)}</div>` : ""}` +
@@ -1006,7 +1046,7 @@ function clearAll() {
   const input = $("q");
   input.value = ""; input.placeholder = Q_HINT;
   hideSugg();
-  state.q = ""; state.area = ""; state.sw = "";
+  state.q = ""; state.area = ""; state.sw = ""; state.build = "";
   if ($("sw")) $("sw").value = "";
   if ($("bld")) $("bld").value = "";
   render();
