@@ -906,8 +906,13 @@ function renderSearch() {
     }
     if (hits.length) { total += hits.length; out.push([m, hits]); }
   }
-  const head = `<p class="muted">${total} fixes match “${esc(state.q)}” on ${esc(state.data.label)}${state.area ? " in " + esc(label(state.area)) : ""}.</p>`;
-  $("results").innerHTML = kbCard(state.q) + patternHits(state.q).join("") + issueHits.map(issueHTML).join("") + head + out.map(([m, hits]) =>
+  // The count line is about security fixes (CVEs). When nothing matched there but a problem, guide or update card
+  // did, leave it out: "0 fixes match" under a result reads as "nothing found".
+  const top = kbCard(state.q) + patternHits(state.q).join("") + issueHits.map(issueHTML).join("");
+  const where = `on ${esc(state.data.label)}${state.area ? " in " + esc(label(state.area)) : ""}`;
+  const head = total ? `<p class="muted">${total} security fix${total === 1 ? "" : "es"} match “${esc(state.q)}” ${where}.</p>`
+    : top ? "" : `<p class="muted">Nothing matches “${esc(state.q)}” ${where}. Try another word, an error code or an update number.</p>`;
+  $("results").innerHTML = top + head + out.map(([m, hits]) =>
     `<details class="month"${out[0][0] === m ? " open" : ""}><summary><span class="l">${monthName(m.month)} · ${m.updates.map((u) => `<span class="kb">${esc(u.kb)}</span>${kbBadge(u.kb)}`).join(" ")}</span><span class="r">${hits.length} matches</span></summary>${hits.slice(0, 300).map(fixHTML).join("")}</details>`
   ).join("");
 }
