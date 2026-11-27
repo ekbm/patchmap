@@ -1,0 +1,64 @@
+{
+ "about": "Collected by scripts/fetch_kb_articles.py from Microsoft's update pages and the Microsoft articles they link to: problems that aren't on the release health pages. Titles, codes and links only; follow the links for Microsoft's details.",
+ "checked": "2026-11-27",
+ "pages_unreadable": [],
+ "issues": [
+  {
+   "id": "msa-5135557",
+   "origin": "microsoft",
+   "title": "NTLM signing security improvements in Windows (known issue)",
+   "summary": "",
+   "areas": [
+    "sign-in"
+   ],
+   "months": [
+    "2026-Nov"
+   ],
+   "versions": [
+    "win11-24h2",
+    "win11-25h2",
+    "win11-26h2"
+   ],
+   "status": "mitigated",
+   "ms_status": "Listed in a Microsoft article",
+   "checked": "2026-11-27",
+   "sources": [
+    {
+     "name": "Microsoft: NTLM signing security improvements in Windows (KB5135557)",
+     "url": "https://support.microsoft.com/en-us/help/5135557"
+    }
+   ],
+   "keywords": [
+    "ClientAllowUnsignedNtlm",
+    "KB5135557",
+    "STATUS_LOGON_FAILURE",
+    "ServerRequireNtlmSign",
+    "event 4021"
+   ],
+   "by_version": {
+    "win11-24h2": {
+     "caused_by": [
+      "KB5132061"
+     ],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/en-us/help/5135557#known-issue"
+    },
+    "win11-25h2": {
+     "caused_by": [
+      "KB5132061"
+     ],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/en-us/help/5135557#known-issue"
+    },
+    "win11-26h2": {
+     "caused_by": [
+      "KB5132061"
+     ],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/en-us/help/5135557#known-issue"
+    }
+   },
+   "found_on": "linked article"
+  }
+ ]
+}

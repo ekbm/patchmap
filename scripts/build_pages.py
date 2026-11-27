@@ -343,7 +343,7 @@ def main():
     labels = index["labels"]
     tags = {k: v["label"] for k, v in load("area_tags.json")["tags"].items()}
     tags["other"] = "Other"
-    issues = load("known_issues.json", {"issues": []})["issues"] + load("release_health.json", {"issues": []})["issues"]
+    issues = load("known_issues.json", {"issues": []})["issues"] + load("release_health.json", {"issues": []})["issues"] + load("kb_articles.json", {"issues": []})["issues"]
     builds = load("builds.json", [])
     fix_by_cve, fix_released = {}, {}
     for m in index["months"]:

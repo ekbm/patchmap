@@ -129,7 +129,7 @@ def write_feed(path, title, self_url, items):
 
 def main():
     labels = load("index.json", {}).get("labels", {})
-    issues = load("known_issues.json", {"issues": []})["issues"] + load("release_health.json", {"issues": []})["issues"]
+    issues = load("known_issues.json", {"issues": []})["issues"] + load("release_health.json", {"issues": []})["issues"] + load("kb_articles.json", {"issues": []})["issues"]
     n = write_feed(ROOT / "feed.xml", "Verilay Patchmap: Windows updates and known problems",
                    SITE + "feed.xml", issue_items(issues, labels) + update_items(labels))
     print(f"feed.xml: {n} items")

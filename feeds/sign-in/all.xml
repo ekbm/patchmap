@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/sign-in/all.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/sign-in/all.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-11-27T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:msa-5135557:mitigated</id>
+    <title>Workaround available: NTLM signing security improvements in Windows (known issue)</title>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5132061"/>
+    <category term="known-problem"/>
+    <summary>Started with KB5132061. Affects: Windows 11 24H2, Windows 11 25H2, Windows 11 26H2. Source: https://support.microsoft.com/en-us/help/5135557#known-issue. From Microsoft release health.</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:sign-in:win11-26h2:2026-Nov</id>
     <title>Windows 11 26H2: Sign-in and identity in the November 2026 update (33 fixes)</title>
@@ -478,13 +486,5 @@
     <link href="https://patchmap.verilay.dev/#v=server-2025&amp;a=sign-in"/>
     <category term="area-update"/>
     <summary>KB5075899, KB5075942: 2 security fixes in Sign-in and identity. Biggest parts: Windows NTLM (1); Windows LDAP - Lightweight Directory Access Protocol (1).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:sign-in:server-2022:2026-Feb</id>
-    <title>Windows Server 2022: Sign-in and identity in the February 2026 update (2 fixes)</title>
-    <updated>2026-02-10T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;a=sign-in"/>
-    <category term="area-update"/>
-    <summary>KB5075906, KB5075943: 2 security fixes in Sign-in and identity. Biggest parts: Windows NTLM (1); Windows LDAP - Lightweight Directory Access Protocol (1).</summary>
   </entry>
 </feed>

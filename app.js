@@ -53,7 +53,7 @@ async function init() {
   }).catch(() => {});
   const softwareP = getJSON("data/software/index.json").catch(() => [])
     .then((ids) => Promise.all(ids.map((id) => getJSON(`data/software/${id}.json`).catch(() => null))));
-  const [index, tags, issues, ms, builds, files, kbinfo, hotpatch, tshoot, sw, kev] = await Promise.all([
+  const [index, tags, issues, ms, builds, files, kbinfo, hotpatch, tshoot, sw, kev, msArticles] = await Promise.all([
     indexP, getJSON("data/area_tags.json"), getJSON("data/known_issues.json"),
     getJSON("data/release_health.json").catch(() => ({ issues: [] })),
     getJSON("data/builds.json").catch(() => []),
@@ -63,6 +63,7 @@ async function init() {
     getJSON("data/troubleshooting.json").catch(() => null),
     softwareP,
     getJSON("data/kev.json").catch(() => ({})),
+    getJSON("data/kb_articles.json").catch(() => ({ issues: [] })),
   ]);
   Object.assign(state, { files, kbinfo, hotpatch, tshoot, kev });
   for (const x of sw) if (x && x.id) state.software[x.id] = x;
@@ -72,7 +73,8 @@ async function init() {
   ssel.value = state.sw;
   ssel.onchange = () => { state.sw = ssel.value; render(); };
   state.tags = tags.tags;
-  state.issues = issues.issues.concat(ms.issues);
+  // hand-written problems + release health + problems found on Microsoft's update pages and linked articles
+  state.issues = issues.issues.concat(ms.issues, msArticles.issues || []);
   state.builds = builds;
   state.labels = index.labels;
   state.generated = index.generated;
@@ -448,8 +450,11 @@ function kbCard(q) {
   const msLink = `<a href="https://support.microsoft.com/help/${esc(kb.slice(2))}" rel="noopener">Microsoft's page for ${esc(kb)}</a>`;
   const hasPage = state.builds.some((x) => x.kb === kb);
   const pageLink = hasPage ? `<a href="/kb/${esc(kb)}/">Full page for ${esc(kb)}</a> · ${msLink}` : msLink;
-  if (!ref) return `<div class="issue build"><span class="pill src">Update</span><span class="it">${esc(kb)}${kbBadge(kb)}</span>` +
-    (hasPage ? "" : `<div>Patchmap doesn't have this update. It covers the last 12 months of updates for the versions it lists, so older updates aren't included.</div>`) +
+  // Some KB numbers are Microsoft articles (guidance), not updates, e.g. KB5135557 about NTLM signing
+  const article = !hasPage && state.issues.find((i) => (i.keywords || []).includes(kb));
+  if (!ref) return `<div class="issue build"><span class="pill src">${article ? "Microsoft article" : "Update"}</span><span class="it">${esc(kb)}${article ? "" : kbBadge(kb)}</span>` +
+    (article ? `<div>This is a Microsoft article, not an update you install. It describes a change that came with Windows updates, and a known problem with it: see the problem below.</div>`
+      : hasPage ? "" : `<div>Patchmap doesn't have this update. It covers the last 12 months of updates for the versions it lists, so older updates aren't included.</div>`) +
     `<div class="is">${pageLink}</div></div>`;
   const hit = findBuild(parseBuild(ref.build));
   const newer = hit ? hit.later.filter((x) => bparts(x.build)[3] > bparts(ref.build)[3]) : [];
@@ -884,7 +889,7 @@ function renderSearch() {
   const out = [];
   let total = 0;
   const issueHits = state.issues.filter((i) => i.versions.includes(state.ver) &&
-    (i.title + " " + i.summary + " " + i.areas.join(" ")).toLowerCase().includes(q));
+    (i.title + " " + i.summary + " " + i.areas.join(" ") + " " + (i.keywords || []).join(" ")).toLowerCase().includes(q));
   for (const m of state.data.months) {
     const hits = [];
     const kbHit = m.updates.some((u) => u.kb.toLowerCase().includes(q));
@@ -957,7 +962,7 @@ function errorItems() {
   const codes = new Map();
   for (const i of state.issues) {
     if (!i.versions.includes(state.ver)) continue;
-    for (const c of (i.title + " " + (i.summary || "")).match(/0x[0-9a-f]{6,8}/gi) || []) if (!codes.has(c.toLowerCase())) codes.set(c.toLowerCase(), i.title);
+    for (const c of (i.title + " " + (i.summary || "") + " " + (i.keywords || []).join(" ")).match(/0x[0-9a-f]{6,8}|STATUS_[A-Z_]{4,}/gi) || []) if (!codes.has(c.toLowerCase())) codes.set(c.toLowerCase(), i.title);
   }
   for (const [c, t] of codes) out.push({ kind: "error", text: c, value: c, note: t.length > 40 ? t.slice(0, 40) + "…" : t });
   return out;
