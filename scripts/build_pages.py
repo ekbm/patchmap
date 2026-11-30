@@ -317,23 +317,6 @@ def files_section(kb, month, ver, tags):
             f'(x64, from Microsoft\'s file list; language files not counted).</p>' + "".join(parts))
 
 
-def software_section(kb, ver, fixes, software):
-    """Which print-management (etc.) software relies on parts of Windows this update changed."""
-    out = []
-    for sw in software:
-        rows = []
-        for d in sw["depends_on"]:
-            n = sum(1 for f in fixes if f["component"] in d["components"])
-            if n:
-                rows.append(f"<li>{e(d['name'])}: <b>{n} fix{'es' if n != 1 else ''}</b></li>")
-        if rows:
-            out.append(f'<li><a href="/#v={e(ver)}&amp;q={e(kb)}&amp;s={e(sw["id"])}">{e(sw["name"])}</a>'
-                       f'<ul>{"".join(rows)}</ul></li>')
-    if not out:
-        return ""
-    return ("<h2>Software that relies on parts this update changed</h2>"
-            '<p class="muted">Worth checking after installing, not a sign it will break.</p>'
-            f'<ul class="sw-list">{"".join(out)}</ul>')
 
 
 def main():
@@ -354,7 +337,6 @@ def main():
                 fix_released[f["cve"]] = md["released"]  # when the fix first came out
     kev = load("kev.json", {})
     updates = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (DATA / "updates").glob("KB*.json")}
-    software = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((DATA / "software").glob("*.json")) if p.stem != "index"]
     kbinfo = load("kb_titles.json", {})
     tshoot = load("troubleshooting.json", None)
     KIND = {"hotpatch": "Hotpatch", "baseline": "Baseline", "out-of-band": "Out-of-band", "preview": "Preview"}
@@ -436,7 +418,6 @@ def main():
                 + ("<h2>Known problems this update started</h2>" + "".join(issue_card(i, vers[0], purl(i)) for i in prob_c) if prob_c else "")
                 + ("<h2>Known problems this update fixed</h2>" + "".join(issue_card(i, vers[0], purl(i)) for i in prob_f) if prob_f else "")
                 + remove_section(kb, vers[0], fixes, prob_c, tags, kbinfo, by_ver.get(vers[0], []), kb_link)
-                + software_section(kb, vers[0], fixes, software)
                 + files_section(kb, u["month"], vers[0], tags)
                 + tshoot_section(kb, fixes, areas, tags, tshoot, kind == "hotpatch", full_alt)
                 + f"<h2>Security fixes by area</h2>{area_list or '<p>No security fixes listed.</p>'}"
@@ -502,9 +483,6 @@ def main():
         urls.append(page(f"version/{ver}", f"{name} updates and known problems",
                          f"{name}: every monthly security update for the last 12 months, build numbers, security fixes and known problems not fixed yet.", body, [e(name)]))
 
-    # ---- software list for the website's "My software" menu ----
-    sw_ids = sorted(p.stem for p in (DATA / "software").glob("*.json") if p.stem != "index")
-    (DATA / "software" / "index.json").write_text(json.dumps(sw_ids), encoding="utf-8")
 
     # ---- sitemap + robots ----
     today = dt.date.today().isoformat()

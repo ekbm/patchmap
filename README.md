@@ -16,10 +16,9 @@ Free and open source. Not affiliated with Microsoft.
 - Known problems from Microsoft and from news/vendor reports, with sources
 - Build number lookup and comparing two builds or two KBs
 - Files each update changed (from Microsoft's file lists, September 2026 onward)
-- "My software" filter for print management tools (PaperCut NG/MF, YSoft SafeQ)
 - Alert feeds: everything, per version, or per area and version (e.g. `feeds/print/server-2022.xml`)
 
-Ideas being considered (no dates): more print management products, alerts by email.
+Ideas being considered (no dates): alerts by email, more ways to search what Microsoft publishes.
 
 ## Help out
 

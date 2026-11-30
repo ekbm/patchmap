@@ -56,14 +56,6 @@ select:focus, input:focus { outline: none; border-color: var(--accent); box-shad
 .issue.fixed { border-left-color: var(--stripe-green); }
 .issue.build { border-left-color: var(--accent); }
 .issue.build > div { margin-top: 4px; }
-.sw-box { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 8px 14px; margin: 10px 0; background: var(--card); }
-.sw-h { font-weight: 600; font-size: 14px; margin-bottom: 2px; }
-.sw-box details { border-top: 1px solid var(--line); }
-.sw-box details:first-of-type { border-top: 0; }
-.sw-box summary { padding: 6px 0; font-size: 14px; }
-.sw-box .is { margin: 2px 0 6px 20px; }
-.sw-card { border: 0; margin: 8px 0 0; }
-.sw-card > summary { font-size: 14px; color: var(--accent); padding: 4px 0; }
 .sw-list { margin: 6px 0; padding-left: 20px; font-size: 14px; }
 .sw-list li { margin: 4px 0; }
 .files { margin: 6px 0; }
@@ -201,8 +193,6 @@ table.ups .kbc { font-family: var(--mono); font-size: 14px; }
 .bars details.area > summary { display: grid; grid-template-columns: 220px 1fr 48px; align-items: center; gap: 10px; padding: 6px 0; }
 .bars .bar { height: 12px; border-radius: 4px; background: var(--chip); overflow: hidden; }
 .bars .bar i { display: block; height: 100%; background: var(--accent); opacity: .75; border-radius: 4px; }
-.bars .l.pin { font-weight: 650; }
-.bars .l.pin + .bar i { background: var(--stripe-amber); opacity: 1; }
 .bars summary .r { text-align: right; }
 .linkbtn { background: none; border: 0; padding: 8px 0; font: inherit; font-size: 14px; color: var(--accent); cursor: pointer; text-decoration: underline; }
 .chip.more { color: var(--accent); }

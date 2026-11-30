@@ -1,5 +1,5 @@
 // Verilay Patchmap v0.1: reads data/*.json and draws the step-by-step drill-down.
-const state = { ver: "server-2022", q: "", area: "", sw: "", software: {}, data: null, tags: {}, issues: [] };
+const state = { ver: "server-2022", q: "", area: "", data: null, tags: {}, issues: [] };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // Escaped, because month names go straight into the page in several places (Verilay scan, 17 Nov 2026).
@@ -14,7 +14,6 @@ function readHash() {
   if (h.get("v") || last) state.ver = h.get("v") || last;
   state.q = h.get("q") || "";
   state.area = h.get("a") || "";
-  state.sw = h.get("s") || "";
   state.build = h.get("b") || "";   // the device's build (Build box): kept apart from the search, so both can be used together
 }
 function writeHash() {
@@ -23,7 +22,6 @@ function writeHash() {
   if (state.build) h.set("b", state.build);
   if (state.q) h.set("q", state.q);
   if (state.area) h.set("a", state.area);
-  if (state.sw) h.set("s", state.sw);
   history.replaceState(null, "", "#" + h.toString());
   try { localStorage.setItem("pm-ver", state.ver); } catch (e) {}
 }
@@ -51,9 +49,7 @@ async function init() {
     sel.innerHTML = index.scope.map((v) => `<option value="${esc(v)}">${esc(index.labels[v])}</option>`).join("");
     sel.value = index.scope.includes(state.ver) ? state.ver : index.scope[0];
   }).catch(() => {});
-  const softwareP = getJSON("data/software/index.json").catch(() => [])
-    .then((ids) => Promise.all(ids.map((id) => getJSON(`data/software/${id}.json`).catch(() => null))));
-  const [index, tags, issues, ms, builds, files, kbinfo, hotpatch, tshoot, sw, kev, msArticles] = await Promise.all([
+  const [index, tags, issues, ms, builds, files, kbinfo, hotpatch, tshoot, kev, msArticles] = await Promise.all([
     indexP, getJSON("data/area_tags.json"), getJSON("data/known_issues.json"),
     getJSON("data/release_health.json").catch(() => ({ issues: [] })),
     getJSON("data/builds.json").catch(() => []),
@@ -61,17 +57,10 @@ async function init() {
     getJSON("data/kb_titles.json").catch(() => ({})),
     getJSON("data/files/hotpatch_index.json").catch(() => ({})),
     getJSON("data/troubleshooting.json").catch(() => null),
-    softwareP,
     getJSON("data/kev.json").catch(() => ({})),
     getJSON("data/kb_articles.json").catch(() => ({ issues: [] })),
   ]);
   Object.assign(state, { files, kbinfo, hotpatch, tshoot, kev });
-  for (const x of sw) if (x && x.id) state.software[x.id] = x;
-  const ssel = $("sw");
-  ssel.innerHTML = '<option value="">No filter</option>' + Object.values(state.software).map((x) => `<option value="${esc(x.id)}">${esc(x.name)}</option>`).join("");
-  if (!state.software[state.sw]) state.sw = "";
-  ssel.value = state.sw;
-  ssel.onchange = () => { state.sw = ssel.value; render(); };
   state.tags = tags.tags;
   // hand-written problems + release health + problems found on Microsoft's update pages and linked articles
   state.issues = issues.issues.concat(ms.issues, msArticles.issues || []);
@@ -105,7 +94,7 @@ async function init() {
     if (parseBuild(state.q) && !parseBuildPair(state.q)) { state.q = ""; $("q").value = ""; }   // an old typed build would clash
     render();
   };
-  window.addEventListener("hashchange", () => { readHash(); sel.value = state.ver; q.value = state.q; $("sw").value = state.software[state.sw] ? state.sw : ""; load(); });
+  window.addEventListener("hashchange", () => { readHash(); sel.value = state.ver; q.value = state.q; load(); });
   await load();
 }
 
@@ -149,12 +138,10 @@ function render() {
   // the compare bar only stays open while the search holds a comparison (typing or picking something else closes it)
   if ($("cmpbar") && !$("cmpbar").hidden && $("cmpbar").dataset.ver === state.ver && !parseBuildPair(state.q)) closeCompare();
   if ($("cmpbar") && !$("cmpbar").hidden && $("cmpbar").dataset.ver !== state.ver) fillCompare(true);
-  if ($("clearall")) $("clearall").hidden = !(state.q || state.area || state.sw || state.build || sg.mode || ($("cmpbar") && !$("cmpbar").hidden));
+  if ($("clearall")) $("clearall").hidden = !(state.q || state.area || state.build || sg.mode || ($("cmpbar") && !$("cmpbar").hidden));
   writeHash();
   syncBuildMenu();
   renderChips();
-  const sw = state.software[state.sw];
-  $("swinfo").innerHTML = sw ? `<details class="sw-card" id="swdetails"><summary><span class="l">${esc(sw.name)}: the ${sw.depends_on.length} parts of Windows it relies on</span><span class="r">show</span></summary>${swCard()}</details>` : "";
   renderIssues();
   const pair = parseBuildPair(state.q);
   if (pair) $("buildctx").innerHTML = "";
@@ -634,7 +621,6 @@ function renderMonths(only) {
     const facts = [`${m.updates.length} update${m.updates.length === 1 ? "" : "s"}`,
       `${n.toLocaleString()} fixes${state.area ? " in " + esc(label(state.area)) : ""}`,
       ex ? `<span class="xp-txt">${ex} exploited</span>` : "",
-      swCount(m) !== null ? `<b>${swCount(m)} in ${esc(state.software[state.sw].name)}'s parts</b>` : "",
       ki ? `<span class="xp-txt">${ki} not fixed yet</span>` : ""].filter(Boolean).join(" · ");
     return `<details class="month" data-i="${idx}"${idx === firstShown ? " open" : ""}><summary><span class="l">${monthName(m.month)}</span>` +
       `<span class="r">${facts}</span></summary></details>`;
@@ -646,63 +632,20 @@ function renderMonths(only) {
   });
 }
 
-// ---- "My software" filter (R5) ----
-function swFixes(m, dep) {
-  // fixes this month in the Windows parts one dependency lists (no duplicates)
-  const seen = new Map();
-  for (const a of Object.values(m.areas)) for (const c of dep.components) for (const f of a.components[c] || []) seen.set(f.cve, f);
-  return [...seen.values()];
-}
-function swCount(m) {
-  const sw = state.software[state.sw];
-  if (!sw) return null;
-  return new Set(sw.depends_on.flatMap((d) => swFixes(m, d).map((f) => f.cve))).size;
-}
-function swBlock(m) {
-  const sw = state.software[state.sw];
-  if (!sw) return "";
-  const rows = sw.depends_on.map((d) => {
-    const fx = swFixes(m, d);
-    return `<details class="sw-dep"><summary><span class="l">${esc(d.name)}</span><span class="r">${fx.length ? `<b>${fx.length} fix${fx.length === 1 ? "" : "es"}</b>` : "no change"}</span></summary>` +
-      `<p class="is">${esc(d.why)}</p>${fx.map(fixHTML).join("")}</details>`;
-  }).join("");
-  return `<div class="sw-box"><div class="sw-h">Parts of Windows ${esc(sw.name)} relies on, changed in ${monthName(m.month)}</div>${rows}` +
-    `<p class="is">"Relies on" means worth checking, not "will break". ${sw.basis === "support-experience" ? "Based on support experience. " : "Based on the vendor's public documentation. "}<a href="#" data-swinfo="1">About this list</a></p></div>`;
-}
-function swCard() {
-  const sw = state.software[state.sw];
-  if (!sw) return "";
-  const deps = sw.depends_on.map((d) => {
-    const src = (d.sources || []).map((s) => `<a href="${esc(s.url)}" rel="noopener">${esc(s.name)}</a>`).join(", ");
-    return `<li><b>${esc(d.name)}</b>: ${esc(d.why)}${src ? ` <span class="is">Sources: ${src}</span>` : ""}</li>`;
-  }).join("");
-  const past = (sw.past_problems || []).map((p) => `<li>${esc(p.when)}: <a href="${esc(p.url)}" rel="noopener">${esc(p.what)}</a></li>`).join("");
-  return `<div class="issue build" id="swcard"><span class="pill src">${sw.basis === "support-experience" ? "From support experience" : "From vendor docs"}</span><span class="it">${esc(sw.name)}: what it relies on in Windows</span>` +
-    `<div>${esc(sw.about)}</div><ul class="sw-list">${deps}</ul>${past ? `<div class="is">Past Windows update problems the vendor documented:</div><ul class="sw-list">${past}</ul>` : ""}` +
-    `<div class="is">${esc(sw.note)} Checked ${esc(sw.checked)}. <a href="https://github.com/ekbm/patchmap/blob/main/data/software/${esc(sw.id)}.json">Suggest a correction</a></div></div>`;
-}
-
 // ---- Files changed per update (R6) ----
 const fileCache = {};
 const loadFiles = (path) => (fileCache[path] = fileCache[path] || getJSON(path));
 function filesInfo(m) { return ((state.files || {})[state.ver] || {})[m.month]; }
-function swFileTags() {
-  const sw = state.software[state.sw];
-  return sw ? [...new Set(sw.depends_on.flatMap((d) => d.file_tags || []))] : null;
-}
 const FILE_TAG_LABEL = { rpc: "Remote Procedure Call (RPC)", other: "Other files" };
 const fileTagLabel = (t) => FILE_TAG_LABEL[t] || label(t);
 function filesBlock(m) {
   const fi = filesInfo(m);
   if (!fi) return "";
-  const sw = state.software[state.sw];
-  const swTags = swFileTags();
-  const swN = swTags ? swTags.reduce((n, t) => n + (fi.by_tag[t] || 0), 0) : 0;
   const hps = ((state.hotpatch || {})[state.ver] || {})[m.month] || [];
   const hpBlocks = hps.map((h) => `<details class="files hp" data-hppath="${esc(h.path)}"><summary><span class="l">Hotpatch ${esc(h.kb)} patches files in memory</span>` +
-    `<span class="r">${h.count} files${swTags ? ` · <b>${swTags.reduce((n, t) => n + (h.by_tag[t] || 0), 0)} in ${esc(sw.name)}'s parts</b>` : ""}</span></summary><div class="files-body"><p class="muted">Loading…</p></div></details>`).join("");
+    `<span class="r">${h.count} files</span></summary><div class="files-body"><p class="muted">Loading…</p></div></details>`).join("");
   return hpBlocks + `<details class="files" data-path="${esc(fi.path)}"><summary><span class="l">Files changed by ${esc(fi.kb)}</span>` +
-    `<span class="r">${fi.changed.toLocaleString()} files${sw ? ` · <b>${swN} in ${esc(sw.name)}'s parts</b>` : ""}</span></summary><div class="files-body"><p class="muted">Loading…</p></div></details>`;
+    `<span class="r">${fi.changed.toLocaleString()} files</span></summary><div class="files-body"><p class="muted">Loading…</p></div></details>`;
 }
 function fileRow(f) {
   return `<div class="fix"><span class="cve">${esc(f.n)}</span><span class="muted">${f.o ? `${esc(f.o)} → ` : "new · "}${esc(f.v)}</span></div>`;
@@ -711,23 +654,21 @@ async function fillFiles(el) {
   const r = await loadFiles(el.dataset.path);
   const groups = {};
   for (const f of r.changed.concat(r.added)) for (const t of (f.t.length ? f.t : ["other"])) (groups[t] = groups[t] || []).push(f);
-  const swTags = swFileTags() || [];
-  const order = Object.keys(groups).sort((a, b) => (swTags.includes(b) - swTags.includes(a)) || (a === "other") - (b === "other") || groups[b].length - groups[a].length);
+  const order = Object.keys(groups).sort((a, b) => (a === "other") - (b === "other") || groups[b].length - groups[a].length);
   el.querySelector(".files-body").innerHTML =
     `<p class="is">Compared with ${esc(r.compared_with)}: ${r.counts.changed.toLocaleString()} files with a new version, ${r.counts.added.toLocaleString()} new files` +
     `${r.counts.language_files ? ` (plus ${r.counts.language_files.toLocaleString()} language files, not listed)` : ""}. x64 files from Microsoft's file list for ${esc(r.kb)}.</p>` +
-    order.map((t) => `<details${swTags.includes(t) ? " open" : ""}><summary><span class="l">${esc(fileTagLabel(t))}${swTags.includes(t) ? ' <span class="pill src">your software</span>' : ""}</span><span class="r">${groups[t].length} files</span></summary>` +
+    order.map((t) => `<details><summary><span class="l">${esc(fileTagLabel(t))}</span><span class="r">${groups[t].length} files</span></summary>` +
       (t === "other" && groups[t].length > 400 ? groups[t].slice(0, 400).map(fileRow).join("") + `<p class="is">…and ${groups[t].length - 400} more. Search a file name to see its history.</p>` : groups[t].map(fileRow).join("")) + `</details>`).join("");
 }
 async function fillHotpatch(el) {
   const r = await loadFiles(el.dataset.hppath);
   const groups = {};
   for (const f of r.patches) for (const t of (f.t.length ? f.t : ["other"])) (groups[t] = groups[t] || []).push(f);
-  const swTags = swFileTags() || [];
-  const order = Object.keys(groups).sort((a, b) => (swTags.includes(b) - swTags.includes(a)) || (a === "other") - (b === "other") || groups[b].length - groups[a].length);
+  const order = Object.keys(groups).sort((a, b) => (a === "other") - (b === "other") || groups[b].length - groups[a].length);
   el.querySelector(".files-body").innerHTML =
     `<p class="is">Only on devices enrolled in hotpatching: these Windows files were patched in memory, without a restart. The files on disk keep the last full or baseline update's version.</p>` +
-    order.map((t) => `<details${swTags.includes(t) ? " open" : ""}><summary><span class="l">${esc(fileTagLabel(t))}</span><span class="r">${groups[t].length} files</span></summary>` +
+    order.map((t) => `<details><summary><span class="l">${esc(fileTagLabel(t))}</span><span class="r">${groups[t].length} files</span></summary>` +
       groups[t].map((f) => `<div class="fix"><span class="cve">${esc(f.n)}</span><span class="muted">via ${esc(f.hp)} ${esc(f.v)}</span></div>`).join("") + `</details>`).join("");
 }
 document.addEventListener("toggle", (ev) => {
@@ -848,13 +789,12 @@ function monthBody(m) {
     (isWin ? `<th>Build (see <code>winver</code>)</th>` : "") + `<th></th></tr>${rows}</table></div>` : "";
   const probs = `<h3 class="mh">Known problems</h3>` + (list.length ? issuesBlock(list) : `<p class="muted">None listed for this update${state.area ? " in " + esc(label(state.area)) : ""}.</p>`);
   const xfix = exploitedBlock(m);
-  const files = swBlock(m) + filesBlock(m);
-  // Areas as bars, biggest first; your software's areas pinned on top; only the top 6 until you ask for more
-  const pins = swFileTags() || [];
+  const files = filesBlock(m);
+  // Areas as bars, biggest first; only the top 6 until you ask for more
   const areas = Object.entries(m.areas).filter(([t]) => !state.area || t === state.area)
-    .sort((a, b) => (pins.includes(b[0]) - pins.includes(a[0])) || ((b[0] === "print") - (a[0] === "print")) * pins.includes(a[0]) || b[1].count - a[1].count);
+    .sort((a, b) => b[1].count - a[1].count);
   const max = Math.max(1, ...areas.map(([, a]) => a.count));
-  const bar = ([t, a]) => `<details class="area" data-t="${esc(t)}"><summary><span class="l${pins.includes(t) ? " pin" : ""}">${esc(label(t))}</span>` +
+  const bar = ([t, a]) => `<details class="area" data-t="${esc(t)}"><summary><span class="l">${esc(label(t))}</span>` +
     `<span class="bar"><i style="width:${Math.max(2, Math.round(a.count / max * 100))}%"></i></span><span class="r">${a.count}</span></summary></details>`;
   const SHOW = 6;
   const total = state.area ? (m.areas[state.area] || { count: 0 }).count : m.fix_count;
@@ -862,7 +802,7 @@ function monthBody(m) {
     `<div class="bars">${areas.slice(0, SHOW).map(bar).join("")}` +
     (areas.length > SHOW ? `<div class="more-areas" hidden>${areas.slice(SHOW).map(bar).join("")}</div>` +
       `<button type="button" class="linkbtn" data-moreareas="${areas.length}">Show all ${areas.length} areas ›</button>` : "") + `</div>` +
-    `<p class="muted">${pins.length ? "Areas your software relies on are pinned first. " : ""}Click an area to see its fixes.</p>`;
+    `<p class="muted">Click an area to see its fixes.</p>`;
   return `<div class="mbody"><p class="meta">Released ${esc(niceDate(m.released))}</p>${tiles}${ups}${probs}${xfix}${files ? `<h3 class="mh">Files changed</h3>${files}` : ""}${areaHTML}</div>`;
 }
 document.addEventListener("click", (ev) => {
@@ -937,11 +877,6 @@ document.addEventListener("click", (ev) => {
     }
     return;
   }
-  const t = ev.target.closest("[data-swinfo]");
-  if (!t) return;
-  ev.preventDefault();
-  const d = $("swdetails");
-  if (d) { d.open = true; d.scrollIntoView({ behavior: "smooth", block: "start" }); }
 });
 
 
@@ -1056,8 +991,7 @@ function clearAll() {
   const input = $("q");
   input.value = ""; input.placeholder = Q_HINT;
   hideSugg();
-  state.q = ""; state.area = ""; state.sw = ""; state.build = "";
-  if ($("sw")) $("sw").value = "";
+  state.q = ""; state.area = ""; state.build = "";
   if ($("bld")) $("bld").value = "";
   render();
   window.scrollTo({ top: 0, behavior: "smooth" });

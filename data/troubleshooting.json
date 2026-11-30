@@ -121,11 +121,11 @@
     "Check that the client and the print server have the same month's updates, and that RPC (port 135 plus the dynamic range) isn't blocked.",
     "Print management vendors documented workarounds at the time; prefer updating over registry workarounds that weaken security."
    ],
-   "basis": "PaperCut's PrintNightmare notes and firewall ports article.",
+   "basis": "Microsoft's article on the printer RPC binding changes (KB4599464, CVE-2021-1678).",
    "sources": [
     {
-     "name": "PaperCut: PrintNightmare impact",
-     "url": "https://www.papercut.com/kb/Main/PrintNightmareCVE2021"
+     "name": "Microsoft: printer RPC binding changes (KB4599464)",
+     "url": "https://support.microsoft.com/help/4599464"
     }
    ],
    "files": [

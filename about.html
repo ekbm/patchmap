@@ -36,8 +36,8 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
     <figcaption>A month at a glance: the numbers first, which update you have, then known problems with what to do.</figcaption>
   </figure>
   <figure class="shot">
-    <img src="images/month-areas.png" width="720" height="372" loading="lazy" alt="What it changed: bars for each area, with Printing and scanning, Sign-in and identity and File sharing pinned first in amber because PaperCut NG/MF is picked under My software">
-    <figcaption>What each update changed, by area. Pick your software under My software and the areas it relies on are pinned first.</figcaption>
+    <img src="images/month-areas.png" width="700" height="337" loading="lazy" alt="What it changed: a bar for each area of Windows, biggest first, such as Kernel and drivers, Graphics and display, and Network">
+    <figcaption>What each update changed, by area, biggest first. Click an area to see its fixes, or pick an area such as Printing and scanning above to follow just that part of Windows.</figcaption>
   </figure>
   <p>Or type in the search box: an area (<a href="./#v=server-2022&amp;q=print">print</a>), a part of Windows (<a href="./#v=server-2022&amp;q=kerberos">Kerberos</a>), an update number (KB5131090), a fix number (CVE-2026-…) or an error code (<a href="./#v=server-2022&amp;q=0x80041008">0x80041008</a>). The area buttons narrow everything to one area.</p>
   <h2>Four ways in</h2>
@@ -61,9 +61,6 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
 
   <h2>Files changed</h2>
   <p>Open a month and choose <b>Files changed</b> to see which Windows files that update changed (old version → new version), grouped by area such as printing or sign-in. Search a file name, for example <a href="./#v=server-2022&amp;q=localspl.dll">localspl.dll</a> or <a href="./#v=server-2022&amp;q=spoolsv.exe">spoolsv.exe</a>, to see in which months it changed. File lists come from Microsoft's own list for each update (x64 files); Patchmap compares each month with the one before. They start from September 2026 and grow every month. For <b>hotpatch</b> updates, Patchmap also shows which files were patched in memory (for example <code>localspl.dll</code> via <code>localspl_hotpatch.dll</code>); on hotpatched devices the file on disk keeps the last full or baseline update's version.</p>
-
-  <h2>My software filter</h2>
-  <p>Pick your print management software under <b>My software</b> (for now: PaperCut NG/MF and YSoft SafeQ). Each month then shows which parts of Windows that software relies on were changed (for example the Print Spooler, file sharing or Active Directory sign-in) and how many fixes touched each. "Relies on" means worth checking after updating, not "this will break". Each product's list says whether it comes from the vendor's public documentation or from support experience. <a href="https://github.com/ekbm/patchmap/tree/main/data/software">Suggest another product or a correction</a>.</p>
 
   <h2 id="alerts">Get alerts</h2>
   <div class="picker">
@@ -128,7 +125,6 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
     <tr><td>Exploited fixes</td><td>Microsoft Security Update Guide (exploited, publicly disclosed, exploitability) and <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities</a></td><td>Automatically, every Wednesday</td></tr>
     <tr><td>Update types (hotpatch, baseline, out-of-band, preview)</td><td>Microsoft's <a href="https://learn.microsoft.com/windows/release-health/windows11-release-information">Windows 11</a> and <a href="https://learn.microsoft.com/windows/release-health/windows-server-release-info">Windows Server</a> release information pages</td><td>Automatically, every Wednesday</td></tr>
     <tr><td>Troubleshooting steps</td><td>Patchmap, <a href="https://github.com/ekbm/patchmap/blob/main/data/troubleshooting.json">open to edit</a></td><td>By hand</td></tr>
-    <tr><td>What print software relies on</td><td>Vendor public documentation, or support experience (each list says which), <a href="https://github.com/ekbm/patchmap/tree/main/data/software">open to edit</a></td><td>By hand</td></tr>
   </table>
   <p class="muted" id="gen"></p>
 
@@ -136,7 +132,7 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
   <p>Windows 11 24H2, 25H2 and 26H2, Windows Server 2016, 2019, 2022 and 2025, plus Exchange Server (2016, 2019, Subscription Edition), SQL Server (2017 to 2025) and Microsoft 365 Apps and Office (2016 to LTSC 2024), for the last 12 months of security updates. Build lookup and file lists are for Windows only.</p>
 
   <h2>Ideas being considered</h2>
-  <p>No dates yet: more print management products in the <b>My software</b> filter, and alerts by email. Tell us what would help you: email <a href="mailto:moses@verilay.dev?subject=Patchmap%20feedback">moses@verilay.dev</a>, or <a href="https://github.com/ekbm/patchmap/issues/new">open an issue on GitHub</a>.</p>
+  <p>No dates yet: alerts by email, and more ways to search what Microsoft publishes. Tell us what would help you: email <a href="mailto:moses@verilay.dev?subject=Patchmap%20feedback">moses@verilay.dev</a>, or <a href="https://github.com/ekbm/patchmap/issues/new">open an issue on GitHub</a>.</p>
 
   <h2>Limits</h2>
   <ul>
@@ -153,7 +149,7 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
   <p>No account, no cookies. Patchmap counts anonymous page visits with <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a> (which pages are opened, and roughly from which country and website) to see whether it's useful. It doesn't record who you are, what you type into the search, or follow you to other sites. Your Windows version and dark mode choice are remembered in your own browser only.</p>
 
   <h2>Licences</h2>
-  <p>Code: <a href="https://github.com/ekbm/patchmap/blob/main/LICENSE">MIT</a>. Patchmap's own data (known problems, troubleshooting guides, area and file tags, software maps): <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, free to reuse with credit to "Verilay Patchmap (Moses Ekbote)" and a link here. Microsoft's data remains Microsoft's (<a href="https://github.com/ekbm/patchmap/blob/main/LICENSE-DATA.md">details</a>). Windows is a trademark of Microsoft Corporation.</p>
+  <p>Code: <a href="https://github.com/ekbm/patchmap/blob/main/LICENSE">MIT</a>. Patchmap's own data (known problems, troubleshooting guides, area and file tags): <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, free to reuse with credit to "Verilay Patchmap (Moses Ekbote)" and a link here. Microsoft's data remains Microsoft's (<a href="https://github.com/ekbm/patchmap/blob/main/LICENSE-DATA.md">details</a>). Windows is a trademark of Microsoft Corporation.</p>
 </main>
 
 <footer class="wrap foot">
