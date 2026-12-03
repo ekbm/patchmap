@@ -4411,6 +4411,7 @@
         "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
+         "KB5132043",
          "KB5132061"
         ]
        },
@@ -6350,6 +6351,7 @@
         "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
+         "KB5132043",
          "KB5132061"
         ]
        }
@@ -7758,7 +7760,7 @@
        {
         "cve": "CVE-2026-119382",
         "title": "Windows TPM Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
+        "impact": "Denial of Service",
         "severity": "Critical",
         "kbs": [
          "KB5132043",

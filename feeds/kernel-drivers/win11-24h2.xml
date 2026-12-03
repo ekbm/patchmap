@@ -117,7 +117,7 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;a=kernel-drivers"/>
     <category term="area-update"/>
-    <summary>KB5077181, KB5077212: 13 security fixes in Kernel and drivers. Biggest parts: Role: Windows Hyper-V (4); Windows Kernel (4); Windows Ancillary Function Driver for WinSock (3); Windows Subsystem for Linux (2).</summary>
+    <summary>KB5077181, KB5077212: 13 security fixes in Kernel and drivers. Biggest parts: Windows Kernel (4); Role: Windows Hyper-V (4); Windows Ancillary Function Driver for WinSock (3); Windows Subsystem for Linux (2).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:ms-3760:fixed</id>

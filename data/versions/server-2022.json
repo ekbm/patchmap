@@ -7147,7 +7147,7 @@
        {
         "cve": "CVE-2026-119382",
         "title": "Windows TPM Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
+        "impact": "Denial of Service",
         "severity": "Critical",
         "kbs": [
          "KB5131090"
@@ -35310,7 +35310,7 @@
        {
         "cve": "CVE-2026-34336",
         "title": "Windows DWM Core Library Elevation of Privilege Vulnerability",
-        "impact": "Information Disclosure",
+        "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
          "KB5087424",
@@ -35740,7 +35740,7 @@
   {
    "month": "2026-Apr",
    "released": "2026-04-14",
-   "fix_count": 114,
+   "fix_count": 115,
    "exploited_count": 2,
    "updates": [
     {
@@ -37026,6 +37026,54 @@
       ]
      }
     },
+    "remote-access": {
+     "count": 4,
+     "components": {
+      "Windows Remote Desktop": [
+       {
+        "cve": "CVE-2026-26151",
+        "title": "Remote Desktop Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "KB5082142"
+        ],
+        "likely": true
+       }
+      ],
+      "Windows Remote Desktop Licensing Service": [
+       {
+        "cve": "CVE-2026-26159",
+        "title": "Remote Desktop Licensing Service Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5082142"
+        ]
+       },
+       {
+        "cve": "CVE-2026-26160",
+        "title": "Remote Desktop Licensing Service Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5082142"
+        ]
+       }
+      ],
+      "Remote Desktop Client": [
+       {
+        "cve": "CVE-2026-32157",
+        "title": "Remote Desktop Client Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5082142"
+        ]
+       }
+      ]
+     }
+    },
     "server-roles": {
      "count": 4,
      "components": {
@@ -37063,43 +37111,6 @@
         "cve": "CVE-2026-32149",
         "title": "Windows Hyper-V Remote Code Execution Vulnerability",
         "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5082142"
-        ]
-       }
-      ]
-     }
-    },
-    "remote-access": {
-     "count": 3,
-     "components": {
-      "Windows Remote Desktop": [
-       {
-        "cve": "CVE-2026-26151",
-        "title": "Remote Desktop Spoofing Vulnerability",
-        "impact": "Spoofing",
-        "severity": "Important",
-        "kbs": [
-         "KB5082142"
-        ],
-        "likely": true
-       }
-      ],
-      "Windows Remote Desktop Licensing Service": [
-       {
-        "cve": "CVE-2026-26159",
-        "title": "Remote Desktop Licensing Service Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5082142"
-        ]
-       },
-       {
-        "cve": "CVE-2026-26160",
-        "title": "Remote Desktop Licensing Service Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
          "KB5082142"
@@ -37889,11 +37900,11 @@
     "kernel-drivers": {
      "count": 12,
      "components": {
-      "Role: Windows Hyper-V": [
+      "Windows Kernel": [
        {
-        "cve": "CVE-2026-21248",
-        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
+        "cve": "CVE-2026-21222",
+        "title": "Windows Kernel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
          "KB5075906",
@@ -37901,50 +37912,19 @@
         ]
        },
        {
-        "cve": "CVE-2026-21247",
-        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ]
-       },
-       {
-        "cve": "CVE-2026-21255",
-        "title": "Windows Hyper-V Security Feature Bypass Vulnerability",
-        "impact": "Security Feature Bypass",
-        "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ]
-       },
-       {
-        "cve": "CVE-2026-21244",
-        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ]
-       }
-      ],
-      "Windows Subsystem for Linux": [
-       {
-        "cve": "CVE-2026-21242",
-        "title": "Windows Subsystem for Linux Elevation of Privilege Vulnerability",
+        "cve": "CVE-2026-21231",
+        "title": "Windows Kernel Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
          "KB5075906",
          "KB5075943"
-        ]
+        ],
+        "likely": true
        },
        {
-        "cve": "CVE-2026-21237",
-        "title": "Windows Subsystem for Linux Elevation of Privilege Vulnerability",
+        "cve": "CVE-2026-21239",
+        "title": "Windows Kernel Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
@@ -37965,7 +37945,7 @@
         ]
        },
        {
-        "cve": "CVE-2026-21241",
+        "cve": "CVE-2026-21238",
         "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
@@ -37976,7 +37956,7 @@
         "likely": true
        },
        {
-        "cve": "CVE-2026-21238",
+        "cve": "CVE-2026-21241",
         "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
@@ -37987,10 +37967,10 @@
         "likely": true
        }
       ],
-      "Windows Kernel": [
+      "Windows Subsystem for Linux": [
        {
-        "cve": "CVE-2026-21239",
-        "title": "Windows Kernel Elevation of Privilege Vulnerability",
+        "cve": "CVE-2026-21237",
+        "title": "Windows Subsystem for Linux Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
@@ -37999,35 +37979,19 @@
         ]
        },
        {
-        "cve": "CVE-2026-21231",
-        "title": "Windows Kernel Elevation of Privilege Vulnerability",
+        "cve": "CVE-2026-21242",
+        "title": "Windows Subsystem for Linux Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ],
-        "likely": true
-       },
-       {
-        "cve": "CVE-2026-21222",
-        "title": "Windows Kernel Information Disclosure Vulnerability",
-        "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
          "KB5075906",
          "KB5075943"
         ]
        }
-      ]
-     }
-    },
-    "server-roles": {
-     "count": 5,
-     "components": {
+      ],
       "Role: Windows Hyper-V": [
        {
-        "cve": "CVE-2026-21248",
+        "cve": "CVE-2026-21244",
         "title": "Windows Hyper-V Remote Code Execution Vulnerability",
         "impact": "Remote Code Execution",
         "severity": "Important",
@@ -38047,6 +38011,16 @@
         ]
        },
        {
+        "cve": "CVE-2026-21248",
+        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ]
+       },
+       {
         "cve": "CVE-2026-21255",
         "title": "Windows Hyper-V Security Feature Bypass Vulnerability",
         "impact": "Security Feature Bypass",
@@ -38055,11 +38029,48 @@
          "KB5075906",
          "KB5075943"
         ]
-       },
+       }
+      ]
+     }
+    },
+    "server-roles": {
+     "count": 5,
+     "components": {
+      "Role: Windows Hyper-V": [
        {
         "cve": "CVE-2026-21244",
         "title": "Windows Hyper-V Remote Code Execution Vulnerability",
         "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ]
+       },
+       {
+        "cve": "CVE-2026-21247",
+        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ]
+       },
+       {
+        "cve": "CVE-2026-21248",
+        "title": "Windows Hyper-V Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ]
+       },
+       {
+        "cve": "CVE-2026-21255",
+        "title": "Windows Hyper-V Security Feature Bypass Vulnerability",
+        "impact": "Security Feature Bypass",
         "severity": "Important",
         "kbs": [
          "KB5075906",
@@ -38098,19 +38109,16 @@
         ]
        }
       ],
-      "MSHTML Framework": [
+      "Windows Cluster Client Failover": [
        {
-        "cve": "CVE-2026-21513",
-        "title": "MSHTML Framework Security Feature Bypass Vulnerability",
-        "impact": "Security Feature Bypass",
+        "cve": "CVE-2026-21251",
+        "title": "Cluster Client Failover (CCF) Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
          "KB5075906",
          "KB5075943"
-        ],
-        "exploited": true,
-        "disclosed": true,
-        "kev": "2026-02-10"
+        ]
        }
       ],
       "Mailslot File System": [
@@ -38126,16 +38134,19 @@
         "likely": true
        }
       ],
-      "Windows Cluster Client Failover": [
+      "MSHTML Framework": [
        {
-        "cve": "CVE-2026-21251",
-        "title": "Cluster Client Failover (CCF) Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
+        "cve": "CVE-2026-21513",
+        "title": "MSHTML Framework Security Feature Bypass Vulnerability",
+        "impact": "Security Feature Bypass",
         "severity": "Important",
         "kbs": [
          "KB5075906",
          "KB5075943"
-        ]
+        ],
+        "exploited": true,
+        "disclosed": true,
+        "kev": "2026-02-10"
        }
       ]
      }
@@ -38155,7 +38166,7 @@
         ]
        },
        {
-        "cve": "CVE-2026-21241",
+        "cve": "CVE-2026-21238",
         "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
@@ -38166,7 +38177,7 @@
         "likely": true
        },
        {
-        "cve": "CVE-2026-21238",
+        "cve": "CVE-2026-21241",
         "title": "Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
@@ -38194,20 +38205,6 @@
     "graphics": {
      "count": 3,
      "components": {
-      "Desktop Window Manager": [
-       {
-        "cve": "CVE-2026-21519",
-        "title": "Desktop Window Manager Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ],
-        "exploited": true,
-        "kev": "2026-02-10"
-       }
-      ],
       "Microsoft Graphics Component": [
        {
         "cve": "CVE-2026-21235",
@@ -38229,32 +38226,13 @@
          "KB5075943"
         ]
        }
-      ]
-     }
-    },
-    "remote-access": {
-     "count": 2,
-     "components": {
-      "Windows Remote Desktop": [
+      ],
+      "Desktop Window Manager": [
        {
-        "cve": "CVE-2026-21533",
-        "title": "Windows Remote Desktop Services Elevation of Privilege Vulnerability",
+        "cve": "CVE-2026-21519",
+        "title": "Desktop Window Manager Elevation of Privilege Vulnerability",
         "impact": "Elevation of Privilege",
         "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ],
-        "exploited": true,
-        "kev": "2026-02-10"
-       }
-      ],
-      "Windows Remote Access Connection Manager": [
-       {
-        "cve": "CVE-2026-21525",
-        "title": "Windows Remote Access Connection Manager Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Moderate",
         "kbs": [
          "KB5075906",
          "KB5075943"
@@ -38268,6 +38246,18 @@
     "sign-in": {
      "count": 2,
      "components": {
+      "Windows LDAP - Lightweight Directory Access Protocol": [
+       {
+        "cve": "CVE-2026-21243",
+        "title": "Windows Lightweight Directory Access Protocol (LDAP) Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ]
+       }
+      ],
       "Windows NTLM": [
        {
         "cve": "CVE-2026-21249",
@@ -38279,12 +38269,67 @@
          "KB5075943"
         ]
        }
-      ],
-      "Windows LDAP - Lightweight Directory Access Protocol": [
+      ]
+     }
+    },
+    "remote-access": {
+     "count": 2,
+     "components": {
+      "Windows Remote Access Connection Manager": [
        {
-        "cve": "CVE-2026-21243",
-        "title": "Windows Lightweight Directory Access Protocol (LDAP) Denial of Service Vulnerability",
+        "cve": "CVE-2026-21525",
+        "title": "Windows Remote Access Connection Manager Denial of Service Vulnerability",
         "impact": "Denial of Service",
+        "severity": "Moderate",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ],
+        "exploited": true,
+        "kev": "2026-02-10"
+       }
+      ],
+      "Windows Remote Desktop": [
+       {
+        "cve": "CVE-2026-21533",
+        "title": "Windows Remote Desktop Services Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ],
+        "exploited": true,
+        "kev": "2026-02-10"
+       }
+      ]
+     }
+    },
+    "print": {
+     "count": 1,
+     "components": {
+      "Windows GDI+": [
+       {
+        "cve": "CVE-2026-20846",
+        "title": "GDI+ Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5075906",
+         "KB5075943"
+        ]
+       }
+      ]
+     }
+    },
+    "storage": {
+     "count": 1,
+     "components": {
+      "Windows Storage": [
+       {
+        "cve": "CVE-2026-21508",
+        "title": "Windows Storage Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
          "KB5075906",
@@ -38310,40 +38355,6 @@
         "exploited": true,
         "disclosed": true,
         "kev": "2026-02-10"
-       }
-      ]
-     }
-    },
-    "storage": {
-     "count": 1,
-     "components": {
-      "Windows Storage": [
-       {
-        "cve": "CVE-2026-21508",
-        "title": "Windows Storage Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ]
-       }
-      ]
-     }
-    },
-    "print": {
-     "count": 1,
-     "components": {
-      "Windows GDI+": [
-       {
-        "cve": "CVE-2026-20846",
-        "title": "GDI+ Denial of Service Vulnerability",
-        "impact": "Denial of Service",
-        "severity": "Important",
-        "kbs": [
-         "KB5075906",
-         "KB5075943"
-        ]
        }
       ]
      }

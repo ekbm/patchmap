@@ -761,7 +761,7 @@
    "tags": [
     "graphics"
    ],
-   "impact": "Information Disclosure",
+   "impact": "Elevation of Privilege",
    "severity": {
     "server-2019": "Important",
     "server-2022": "Important",
@@ -2586,7 +2586,7 @@
   {
    "cve": "CVE-2026-41096",
    "title": "Windows DNS Client Remote Code Execution Vulnerability",
-   "component": "Microsoft Windows DNS",
+   "component": "Windows DNS",
    "tags": [
     "network"
    ],

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27 11:53 UTC",
+ "generated": "2026-12-03 01:20 UTC",
  "source": "https://api.msrc.microsoft.com/cvrf/v3.0",
  "scope": [
   "win11-24h2",
@@ -112,17 +112,17 @@
    "released": "2026-02-10",
    "fix_count": 31,
    "by_tag": {
-    "graphics": 3,
-    "server-roles": 5,
+    "print": 1,
     "kernel-drivers": 13,
-    "other": 4,
     "network": 6,
-    "remote-access": 2,
-    "email": 1,
-    "apps-desktop": 1,
-    "storage": 1,
+    "other": 4,
+    "graphics": 3,
     "sign-in": 2,
-    "print": 1
+    "server-roles": 5,
+    "storage": 1,
+    "apps-desktop": 1,
+    "remote-access": 2,
+    "email": 1
    },
    "kbs": [
     "KB5074992",
@@ -186,14 +186,14 @@
   {
    "month": "2026-Apr",
    "released": "2026-04-14",
-   "fix_count": 132,
+   "fix_count": 133,
    "by_tag": {
     "other": 5,
     "apps-desktop": 30,
     "management": 4,
     "security": 10,
     "kernel-drivers": 27,
-    "remote-access": 3,
+    "remote-access": 4,
     "server-roles": 4,
     "sign-in": 8,
     "activation": 2,

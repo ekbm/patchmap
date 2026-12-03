@@ -5,12 +5,12 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/server-2019.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/server-2019.xml</id>
-  <updated>2026-11-27T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msa-5135557:mitigated</id>
     <title>Workaround available: NTLM signing security improvements in Windows (known issue)</title>
-    <updated>2026-11-27T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=KB5131085"/>
     <category term="known-problem"/>
     <summary>Started with KB5131085. Affects: Windows Server 2019. Source: https://support.microsoft.com/en-us/help/5135557#known-issue. From Microsoft release health.</summary>
@@ -149,7 +149,7 @@
     <updated>2026-04-14T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=KB5082123"/>
     <category term="monthly-update"/>
-    <summary>KB5082123 (build 10.0.17763.8644). 104 security fixes, 2 being exploited (Microsoft/CISA). Biggest areas: network 31, apps-desktop 26, kernel-drivers 22, security 8, sign-in 7.</summary>
+    <summary>KB5082123 (build 10.0.17763.8644). 105 security fixes, 2 being exploited (Microsoft/CISA). Biggest areas: network 31, apps-desktop 26, kernel-drivers 22, security 8, sign-in 7.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:ms-3404:fixed</id>

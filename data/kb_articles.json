@@ -1,6 +1,6 @@
 {
  "about": "Collected by scripts/fetch_kb_articles.py from Microsoft's update pages and the Microsoft articles they link to: problems that aren't on the release health pages. Titles, codes and links only; follow the links for Microsoft's details.",
- "checked": "2026-11-27",
+ "checked": "2026-12-03",
  "pages_unreadable": [],
  "issues": [
   {
@@ -24,7 +24,7 @@
    ],
    "status": "mitigated",
    "ms_status": "Listed in a Microsoft article",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "sources": [
     {
      "name": "Microsoft: NTLM signing security improvements in Windows (KB5135557)",
@@ -85,6 +85,51 @@
    "found_on": "linked article"
   },
   {
+   "id": "msk-files-synced-through-autodesk-desktop-connector-might-become",
+   "origin": "microsoft",
+   "title": "Files synced through Autodesk Desktop Connector might become unreadable",
+   "summary": "",
+   "areas": [
+    "other"
+   ],
+   "months": [
+    "2026-Nov"
+   ],
+   "versions": [
+    "win11-26h2",
+    "win11-25h2",
+    "win11-24h2"
+   ],
+   "status": "mitigated",
+   "ms_status": "Listed on the update's page",
+   "checked": "2026-12-03",
+   "sources": [
+    {
+     "name": "Microsoft: KB5132043 known issues",
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    }
+   ],
+   "keywords": [],
+   "by_version": {
+    "win11-26h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    },
+    "win11-25h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    },
+    "win11-24h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    }
+   },
+   "found_on": "update page"
+  },
+  {
    "id": "msk-office-apps-might-crash-or-fail-to-install-with-error-msi-dl",
    "origin": "microsoft",
    "title": "Office apps might crash or fail to install with error \"msi.dll\" error on opening.",
@@ -102,7 +147,7 @@
    ],
    "status": "mitigated",
    "ms_status": "Listed on the update's page",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "sources": [
     {
      "name": "Microsoft: KB5132043 known issues",
@@ -148,7 +193,7 @@
    ],
    "status": "open",
    "ms_status": "Listed on the update's page",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "sources": [
     {
      "name": "Microsoft: KB5126646 known issues",
@@ -188,7 +233,7 @@
    ],
    "status": "open",
    "ms_status": "Listed on the update's page",
-   "checked": "2026-11-27",
+   "checked": "2026-12-03",
    "sources": [
     {
      "name": "Microsoft: KB5127648 known issues",

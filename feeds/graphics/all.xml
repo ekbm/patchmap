@@ -469,7 +469,7 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;a=graphics"/>
     <category term="area-update"/>
-    <summary>KB5077181, KB5077212: 2 security fixes in Graphics and display. Biggest parts: Desktop Window Manager (1); Microsoft Graphics Component (1).</summary>
+    <summary>KB5077181, KB5077212: 2 security fixes in Graphics and display. Biggest parts: Microsoft Graphics Component (1); Desktop Window Manager (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:graphics:win11-24h2:2026-Feb</id>
@@ -477,7 +477,7 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;a=graphics"/>
     <category term="area-update"/>
-    <summary>KB5077181, KB5077212: 2 security fixes in Graphics and display. Biggest parts: Desktop Window Manager (1); Microsoft Graphics Component (1).</summary>
+    <summary>KB5077181, KB5077212: 2 security fixes in Graphics and display. Biggest parts: Microsoft Graphics Component (1); Desktop Window Manager (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:graphics:server-2025:2026-Feb</id>
@@ -485,6 +485,6 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2025&amp;a=graphics"/>
     <category term="area-update"/>
-    <summary>KB5075899, KB5075942: 2 security fixes in Graphics and display. Biggest parts: Desktop Window Manager (1); Microsoft Graphics Component (1).</summary>
+    <summary>KB5075899, KB5075942: 2 security fixes in Graphics and display. Biggest parts: Microsoft Graphics Component (1); Desktop Window Manager (1).</summary>
   </entry>
 </feed>

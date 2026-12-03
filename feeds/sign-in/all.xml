@@ -5,12 +5,12 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/sign-in/all.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/sign-in/all.xml</id>
-  <updated>2026-11-27T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msa-5135557:mitigated</id>
     <title>Workaround available: NTLM signing security improvements in Windows (known issue)</title>
-    <updated>2026-11-27T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2016&amp;q=KB5131291"/>
     <category term="known-problem"/>
     <summary>Started with KB5131291. Affects: Windows Server 2016, Windows Server 2019, Windows Server 2025, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2. Source: https://support.microsoft.com/en-us/help/5135557#known-issue. From Microsoft release health.</summary>
@@ -485,6 +485,6 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2025&amp;a=sign-in"/>
     <category term="area-update"/>
-    <summary>KB5075899, KB5075942: 2 security fixes in Sign-in and identity. Biggest parts: Windows NTLM (1); Windows LDAP - Lightweight Directory Access Protocol (1).</summary>
+    <summary>KB5075899, KB5075942: 2 security fixes in Sign-in and identity. Biggest parts: Windows LDAP - Lightweight Directory Access Protocol (1); Windows NTLM (1).</summary>
   </entry>
 </feed>

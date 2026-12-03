@@ -85,7 +85,7 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2022&amp;a=sign-in"/>
     <category term="area-update"/>
-    <summary>KB5075906, KB5075943: 2 security fixes in Sign-in and identity. Biggest parts: Windows NTLM (1); Windows LDAP - Lightweight Directory Access Protocol (1).</summary>
+    <summary>KB5075906, KB5075943: 2 security fixes in Sign-in and identity. Biggest parts: Windows LDAP - Lightweight Directory Access Protocol (1); Windows NTLM (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:ms-3760:fixed</id>

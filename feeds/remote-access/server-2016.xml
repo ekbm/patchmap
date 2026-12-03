@@ -65,11 +65,11 @@
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:remote-access:server-2016:2026-Apr</id>
-    <title>Windows Server 2016: Remote Desktop in the April 2026 update (3 fixes)</title>
+    <title>Windows Server 2016: Remote Desktop in the April 2026 update (4 fixes)</title>
     <updated>2026-04-14T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=remote-access"/>
     <category term="area-update"/>
-    <summary>KB5082198: 3 security fixes in Remote Desktop. Biggest parts: Windows Remote Desktop Licensing Service (2); Windows Remote Desktop (1).</summary>
+    <summary>KB5082198: 4 security fixes in Remote Desktop. Biggest parts: Windows Remote Desktop Licensing Service (2); Windows Remote Desktop (1); Remote Desktop Client (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:remote-access:server-2016:2026-Mar</id>
@@ -85,7 +85,7 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=remote-access"/>
     <category term="area-update"/>
-    <summary>KB5075999: 2 security fixes in Remote Desktop. Biggest parts: Windows Remote Desktop (1); Windows Remote Access Connection Manager (1).</summary>
+    <summary>KB5075999: 2 security fixes in Remote Desktop. Biggest parts: Windows Remote Access Connection Manager (1); Windows Remote Desktop (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:remote-access:server-2016:2026-Jan</id>

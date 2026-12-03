@@ -9265,15 +9265,19 @@
    "customer_action_required": true,
    "kbs": {
     "server-2025": [
+     "KB5131077",
      "KB5131080"
     ],
     "win11-24h2": [
+     "KB5132043",
      "KB5132061"
     ],
     "win11-25h2": [
+     "KB5132043",
      "KB5132061"
     ],
     "win11-26h2": [
+     "KB5132043",
      "KB5132061"
     ]
    },
@@ -15519,7 +15523,7 @@
    "tags": [
     "security"
    ],
-   "impact": "Elevation of Privilege",
+   "impact": "Denial of Service",
    "severity": {
     "server-2016": "Critical",
     "server-2019": "Critical",
@@ -21276,12 +21280,15 @@
      "KB5131080"
     ],
     "win11-24h2": [
+     "KB5132043",
      "KB5132061"
     ],
     "win11-25h2": [
+     "KB5132043",
      "KB5132061"
     ],
     "win11-26h2": [
+     "KB5132043",
      "KB5132061"
     ]
    },

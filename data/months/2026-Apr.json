@@ -1,7 +1,7 @@
 {
  "month": "2026-Apr",
  "released": "2026-04-14",
- "fix_count": 132,
+ "fix_count": 133,
  "by_tag": {
   "network": 32,
   "apps-desktop": 30,
@@ -12,9 +12,9 @@
   "sign-in": 8,
   "other": 5,
   "management": 4,
+  "remote-access": 4,
   "server-roles": 4,
   "print": 4,
-  "remote-access": 3,
   "database": 3,
   "activation": 2,
   "install-update": 1,
@@ -3551,6 +3551,45 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32156"
+  },
+  {
+   "cve": "CVE-2026-32157",
+   "title": "Remote Desktop Client Remote Code Execution Vulnerability",
+   "component": "Remote Desktop Client",
+   "tags": [
+    "remote-access"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "server-2019": "Critical",
+    "server-2022": "Critical",
+    "server-2025": "Critical",
+    "win11-25h2": "Critical",
+    "win11-24h2": "Critical",
+    "server-2016": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "server-2016": [
+     "KB5082198"
+    ],
+    "server-2019": [
+     "KB5082123"
+    ],
+    "server-2022": [
+     "KB5082142"
+    ],
+    "server-2025": [
+     "KB5082063"
+    ],
+    "win11-24h2": [
+     "KB5083769"
+    ],
+    "win11-25h2": [
+     "KB5083769"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32157"
   },
   {
    "cve": "CVE-2026-32158",

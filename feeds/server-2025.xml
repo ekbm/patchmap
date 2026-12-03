@@ -5,12 +5,12 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/server-2025.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/server-2025.xml</id>
-  <updated>2026-11-27T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msk-windows-server-update-services-wsus-does-not-display-error-d:open</id>
     <title>Not fixed yet: Windows Server Update Services (WSUS) does not display error details</title>
-    <updated>2026-11-27T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2025&amp;q=Windows%20Server%20Update%20Services%20%28WSUS%29%20do"/>
     <category term="known-problem"/>
     <summary> Affects: Windows Server 2025. Source: https://support.microsoft.com/help/5126646#known-issues-in-this-update. From Microsoft release health.</summary>
@@ -18,7 +18,7 @@
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msa-5135557:mitigated</id>
     <title>Workaround available: NTLM signing security improvements in Windows (known issue)</title>
-    <updated>2026-11-27T00:00:00Z</updated>
+    <updated>2026-12-03T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2025&amp;q=KB5131080"/>
     <category term="known-problem"/>
     <summary>Started with KB5131080. Affects: Windows Server 2025. Source: https://support.microsoft.com/en-us/help/5135557#known-issue. From Microsoft release health.</summary>
@@ -181,7 +181,7 @@
     <updated>2026-04-14T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2025&amp;q=KB5082063"/>
     <category term="monthly-update"/>
-    <summary>KB5082063 (build 10.0.26100.32690). 122 security fixes, 2 being exploited (Microsoft/CISA). Biggest areas: network 31, apps-desktop 29, kernel-drivers 26, storage 11, security 9.</summary>
+    <summary>KB5082063 (build 10.0.26100.32690). 123 security fixes, 2 being exploited (Microsoft/CISA). Biggest areas: network 31, apps-desktop 29, kernel-drivers 26, storage 11, security 9.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:ms-3404:fixed</id>
@@ -205,7 +205,7 @@
     <updated>2026-02-10T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2025&amp;q=KB5075899"/>
     <category term="monthly-update"/>
-    <summary>KB5075899 (build 10.0.26100.32370), KB5075942 (build 10.0.26100.32313). 29 security fixes, 5 being exploited (Microsoft/CISA). Biggest areas: kernel-drivers 13, network 6, server-roles 5, other 4, graphics 2.</summary>
+    <summary>KB5075899 (build 10.0.26100.32370), KB5075942 (build 10.0.26100.32313). 29 security fixes, 5 being exploited (Microsoft/CISA). Biggest areas: kernel-drivers 13, network 6, server-roles 5, other 4, sign-in 2.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:ms-3760:fixed</id>
