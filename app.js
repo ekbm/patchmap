@@ -49,7 +49,7 @@ async function init() {
     sel.innerHTML = index.scope.map((v) => `<option value="${esc(v)}">${esc(index.labels[v])}</option>`).join("");
     sel.value = index.scope.includes(state.ver) ? state.ver : index.scope[0];
   }).catch(() => {});
-  const [index, tags, issues, ms, builds, files, kbinfo, hotpatch, tshoot, kev, msArticles] = await Promise.all([
+  const [index, tags, issues, ms, builds, files, kbinfo, hotpatch, tshoot, kev, msArticles, rel] = await Promise.all([
     indexP, getJSON("data/area_tags.json"), getJSON("data/known_issues.json"),
     getJSON("data/release_health.json").catch(() => ({ issues: [] })),
     getJSON("data/builds.json").catch(() => []),
@@ -59,12 +59,20 @@ async function init() {
     getJSON("data/troubleshooting.json").catch(() => null),
     getJSON("data/kev.json").catch(() => ({})),
     getJSON("data/kb_articles.json").catch(() => ({ issues: [] })),
+    getJSON("data/release_info.json").catch(() => ({ dates: {}, extra: [] })),
   ]);
   Object.assign(state, { files, kbinfo, hotpatch, tshoot, kev });
   state.tags = tags.tags;
   // hand-written problems + release health + problems found on Microsoft's update pages and linked articles
   state.issues = issues.issues.concat(ms.issues, msArticles.issues || []);
-  state.builds = builds;
+  // Real release dates (Microsoft's release information pages): the security data only gives each month's Patch Tuesday.
+  // Updates without security fixes (optional previews, some out-of-band fixes) join the list too, so build lookup,
+  // compare, the month view and date search know them.
+  state.reldates = rel.dates || {};
+  const KIND_TYPE = { preview: "Preview, optional", "out-of-band": "Out-of-band", hotpatch: "Hotpatch", standard: "Update" };
+  state.builds = builds.map((x) => Object.assign({}, x, { released: relDate(x.kb, x.build) || x.released, dated: !!relDate(x.kb, x.build) }))
+    .concat((rel.extra || []).map((x) => ({ version: x.version, kb: x.kb, build: x.build, month: x.month, released: x.released,
+      dated: true, type: KIND_TYPE[x.kind] || "Update", extra: true })));
   state.labels = index.labels;
   state.generated = index.generated;
   $("gen").textContent = `Data updated ${index.generated}.`;
@@ -156,6 +164,12 @@ function render() {
     return;
   }
   // A build typed into the search: if it's one of this version's listed builds, move it to the Build box (frees the search)
+  const dq = !pair && parseDateQ(state.q);
+  if (dq) {
+    $("buildctx").innerHTML = ""; $("issues").innerHTML = ""; $("months").innerHTML = "";
+    $("results").innerHTML = dateCard(dq);
+    return;
+  }
   const typed = parseBuild(state.q);
   if (typed && $("bld") && [...$("bld").options].some((o) => o.value === typed.text)) {
     state.build = typed.text; state.q = ""; $("q").value = ""; render(); return;
@@ -314,7 +328,7 @@ function compareCard(pair, h1, h2) {
   // Each update in between, with its type and a link to its page
   const upList = upKbs.map((k) => {
     const x = ups.find((u) => u.kb === k);
-    return `<li><b>${esc(k)}</b> · build ${esc(x.build.replace(/^10\.0\./, ""))} · ${updateType(x)}` +
+    return `<li><b>${esc(k)}</b> · build ${esc(x.build.replace(/^10\.0\./, ""))} · ${x.dated ? "released " + esc(niceDate(x.released)) + " · " : ""}${updateType(x)}` +
       (state.builds.some((y) => y.kb === k) ? ` · <a href="/kb/${esc(k)}/">Details ›</a>` : "") + `</li>`;
   }).join("");
   const sameMonth = !between.length && rb ? monthName(rb.month) : "";
@@ -367,6 +381,7 @@ function kbFixStats(kb, month) {
            areas: Object.entries(areas).map(([t, set]) => [t, set.size]).sort((a, b) => b[1] - a[1]) };
 }
 function exploitLine(st, kb) {
+  if (!st.total) return `<div class="is">No security fixes listed for ${esc(kb)}: it's an optional preview or a non-security fix.</div>`;
   const where = Object.entries(st.exAreas).sort((a, b) => (b[0] === "print") - (a[0] === "print") || b[1] - a[1]).map(([t, n]) => `${n} in ${label(t)}`).join(", ");
   if (st.exploited) return `<div class="xp-line"><b>${st.exploited} of its ${st.total} fixes ${st.exploited === 1 ? "is" : "are"} being exploited</b>${where ? ` (${esc(where)})` : ""}${st.ransomware ? `, ${st.ransomware} used in ransomware` : ""}. Attackers are using ${st.exploited === 1 ? "this weakness" : "these weaknesses"}: don't stay without ${esc(kb)} for long.</div>`;
   return `<div class="is">None of its ${st.total} fixes are known to be exploited (Microsoft and CISA, as of ${esc(state.generated)})${st.likely ? `; Microsoft rates ${st.likely} as more likely to be exploited` : ""}.</div>`;
@@ -461,6 +476,66 @@ function patternHits(q) {
 }
 
 function niceDate(d) { return new Date(d + "T00:00:00Z").toLocaleDateString("en-AU", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }); }
+// The real release date of an update on a build, from Microsoft's release information pages (or null)
+function relDate(kb, build) {
+  const d = (state.reldates || {})[kb];
+  return d ? d[String(build || "").replace(/^10\.0\./, "")] || Object.values(d)[0] || null : null;
+}
+// Second Tuesday of a month: Microsoft's regular monthly release ("Patch Tuesday")
+function patchTuesday(y, m) {   // m: 0-11
+  const first = new Date(Date.UTC(y, m, 1)).getUTCDay();
+  return new Date(Date.UTC(y, m, 1 + ((2 - first + 7) % 7) + 7)).toISOString().slice(0, 10);
+}
+// "3 Dec", "Dec 3", "3 December 2026", "2026-12-03", "December", "Dec 2026" -> a date range, or null
+const MON3 = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+function parseDateQ(q) {
+  const t = String(q || "").trim().toLowerCase().replace(/,/g, " ").replace(/\s+/g, " ");
+  const today = new Date().toISOString().slice(0, 10);
+  const mon = (w) => { const i = MON3.indexOf(w.slice(0, 3)); return i >= 0 && (w.length === 3 || "january february march april may june july august september october november december".split(" ").some((f) => f.startsWith(w))) ? i : -1; };
+  const iso = (y, m, d) => `${y}-${String(m + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+  const valid = (y, m, d) => { const x = new Date(Date.UTC(y, m, d)); return x.getUTCMonth() === m && x.getUTCDate() === d; };
+  // without a year, the most recent such date that isn't in the future
+  const pickYear = (m, d) => { const y = +today.slice(0, 4); return iso(y, m, d || 1) > today ? y - 1 : y; };
+  let m;
+  if ((m = t.match(/^(\d{4})-(\d{2})-(\d{2})$/)) && valid(+m[1], +m[2] - 1, +m[3])) { const d = iso(+m[1], +m[2] - 1, +m[3]); return { from: d, to: d, day: true }; }
+  if ((m = t.match(/^(\d{1,2}) ([a-z]+)(?: (\d{4}))?$/)) || (m = t.match(/^([a-z]+) (\d{1,2})(?: (\d{4}))?$/))) {
+    const [dd, ww] = /^\d/.test(m[1]) ? [+m[1], m[2]] : [+m[2], m[1]];
+    const mi = mon(ww);
+    if (mi >= 0) { const y = m[3] ? +m[3] : pickYear(mi, dd); if (valid(y, mi, dd)) { const d = iso(y, mi, dd); return { from: d, to: d, day: true }; } }
+  }
+  if ((m = t.match(/^([a-z]+)(?: (\d{4}))?$/)) && mon(m[1]) >= 0 && m[1].length >= 3) {
+    const mi = mon(m[1]), y = m[2] ? +m[2] : pickYear(mi, 1);
+    return { from: iso(y, mi, 1), to: new Date(Date.UTC(y, mi + 1, 0)).toISOString().slice(0, 10), day: false };
+  }
+  return null;
+}
+// What came out on a day (or in a month), for every version Patchmap covers
+function dateCard(r) {
+  const inRange = state.builds.filter((x) => x.dated && x.released >= r.from && x.released <= r.to);
+  const byKb = new Map();
+  for (const x of inRange) (byKb.get(x.kb) || byKb.set(x.kb, []).get(x.kb)).push(x);
+  const what = r.day ? niceDate(r.from) : monthName(`${r.from.slice(0, 4)}-${MON3[+r.from.slice(5, 7) - 1].replace(/^./, (c) => c.toUpperCase())}`);
+  const line = (kb, xs) => `<li><b>${esc(kb)}</b> · ${updateType(xs[0])} · ${r.day ? "" : esc(niceDate(xs[0].released)) + " · "}` +
+    `${esc([...new Set(xs.map((x) => state.labels[x.version]))].join(", "))}` +
+    ` · build ${esc([...new Set(xs.map((x) => x.build.replace(/^10\.0\./, "")))].join(", "))} · <a href="/kb/${esc(kb)}/">Details ›</a></li>`;
+  const sorted = [...byKb.entries()].sort((a, b) => a[1][0].released.localeCompare(b[1][0].released));
+  let body;
+  if (sorted.length) {
+    body = `<div><b>${sorted.length} update${sorted.length === 1 ? "" : "s"}</b> released ${r.day ? "on" : "in"} ${esc(what)}:</div><ul class="cmp-ups">${sorted.map(([k, xs]) => line(k, xs)).join("")}</ul>`;
+  } else {
+    const dated = state.builds.filter((x) => x.dated);
+    const before = dated.filter((x) => x.released < r.from).sort((a, b) => b.released.localeCompare(a.released))[0];
+    const after = dated.filter((x) => x.released > r.to).sort((a, b) => a.released.localeCompare(b.released))[0];
+    const today = new Date().toISOString().slice(0, 10);
+    let pt = patchTuesday(+r.to.slice(0, 4), +r.to.slice(5, 7) - 1);
+    if (pt <= r.to) pt = patchTuesday(+r.to.slice(0, 4) + (r.to.slice(5, 7) === "12" ? 1 : 0), r.to.slice(5, 7) === "12" ? 0 : +r.to.slice(5, 7));
+    const near = (x, word) => x ? `<li>${word}: <b>${esc(x.kb)}</b> · ${updateType(x)} · ${esc(niceDate(x.released))} · <a href="/kb/${esc(x.kb)}/">Details ›</a></li>` : "";
+    body = `<div><b>No updates released ${r.day ? "on" : "in"} ${esc(what)}</b> for the versions Patchmap covers.</div><ul class="cmp-ups">` +
+      near(before, "Last before") + (after ? near(after, "Next after") : pt >= today ? `<li>Next expected: Patch Tuesday, <b>${esc(niceDate(pt))}</b> (Microsoft's regular monthly release)</li>` : "") + `</ul>`;
+  }
+  return `<div class="issue build"><span class="pill src">Released ${r.day ? "on a date" : "in a month"}</span><span class="it">Windows updates ${r.day ? "on" : "in"} ${esc(what)}</span>${body}` +
+    `<div class="is">Dates are Microsoft's release dates. Out-of-band fixes can come out any day and can't be predicted.</div></div>`;
+}
 function daysAgo(d) { return Math.max(0, Math.round((Date.now() - Date.parse(d + "T00:00:00Z")) / 86400000)); }
 // "Your build" line shown above search results when a build is picked in the Build box
 function buildContext(dev) {
@@ -498,7 +573,7 @@ function buildCard(b, hit) {
   const ref = hit.exact[0] || hit.nearest;
   let head, note = "";
   if (hit.exact.length) {
-    const kbs = hit.exact.map((x) => `${x.kb}${x.type && x.type !== "Security Update" ? ` (${x.type})` : ""}`).join(" and ");
+    const kbs = hit.exact.map((x) => `${x.kb}${x.type && x.type !== "Security Update" && !x.extra ? ` (${x.type})` : ""}`).join(" and ");
     const maxOfMonth = hit.list.filter((x) => x.month === ref.month).slice(-1)[0];
     const when = ref.month === oldest && maxOfMonth.build !== ref.build ? `${monthName(ref.month)} or earlier` : `${monthName(ref.month)}, released ${niceDate(ref.released)} (${daysAgo(ref.released)} days ago)`;
     head = `Build ${esc(b.text)} is ${esc(label)}, update ${esc(kbs)}${kbBadge(ref.kb)}`;
@@ -782,10 +857,15 @@ function monthBody(m) {
     tile(withFix, `problem${withFix === 1 ? "" : "s"} with a fix or workaround`, withFix ? "amber" : "") +
     tile(ex, `fix${ex === 1 ? "" : "es"} being exploited${state.area ? " in " + esc(label(state.area)) : ""}`, ex ? "red" : "green") + `</div>`;
   const isWin = m.updates.some((u) => /^10\.0\./.test(u.build || ""));
-  const rows = m.updates.map((u) => `<tr><td class="kbc">${esc(u.kb)}</td><td>${updateType(u)}</td>` +
+  // this month's updates plus the ones without security fixes (previews, some out-of-band fixes), oldest first
+  const extra = state.builds.filter((x) => x.extra && x.version === state.ver && x.month === m.month && !m.updates.some((u) => u.kb === x.kb));
+  const allUps = m.updates.map((u) => Object.assign({}, u, { released: relDate(u.kb, u.build) }))
+    .concat(extra.map((x) => ({ kb: x.kb, build: x.build, released: x.released, extra: true })))
+    .sort((a, b) => (a.released || "9").localeCompare(b.released || "9") || (a.build || "").localeCompare(b.build || ""));
+  const rows = allUps.map((u) => `<tr><td class="kbc">${esc(u.kb)}</td><td>${esc(u.released ? niceDate(u.released) : "not listed")}</td><td>${updateType(u)}${u.extra ? ' <span class="is">no security fixes</span>' : ""}</td>` +
     (isWin ? `<td class="kbc">${esc((u.build || "").replace(/^10\.0\./, ""))}</td>` : "") +
     `<td>${/^KB\d+$/.test(u.kb) ? `<a href="/kb/${esc(u.kb)}/">Details</a>` : ""}</td></tr>`).join("");
-  const ups = m.updates.length ? `<h3 class="mh">Which update do you have?</h3><div class="tablewrap"><table class="ups"><tr><th>Update</th><th>Type</th>` +
+  const ups = allUps.length ? `<h3 class="mh">Which update do you have?</h3><div class="tablewrap"><table class="ups"><tr><th>Update</th><th>Released</th><th>Type</th>` +
     (isWin ? `<th>Build (see <code>winver</code>)</th>` : "") + `<th></th></tr>${rows}</table></div>` : "";
   const probs = `<h3 class="mh">Known problems</h3>` + (list.length ? issuesBlock(list) : `<p class="muted">None listed for this update${state.area ? " in " + esc(label(state.area)) : ""}.</p>`);
   const xfix = exploitedBlock(m);
@@ -803,7 +883,7 @@ function monthBody(m) {
     (areas.length > SHOW ? `<div class="more-areas" hidden>${areas.slice(SHOW).map(bar).join("")}</div>` +
       `<button type="button" class="linkbtn" data-moreareas="${areas.length}">Show all ${areas.length} areas ›</button>` : "") + `</div>` +
     `<p class="muted">Click an area to see its fixes.</p>`;
-  return `<div class="mbody"><p class="meta">Released ${esc(niceDate(m.released))}</p>${tiles}${ups}${probs}${xfix}${files ? `<h3 class="mh">Files changed</h3>${files}` : ""}${areaHTML}</div>`;
+  return `<div class="mbody"><p class="meta">Patch Tuesday: ${esc(niceDate(m.released))}. Each update's own release date is in the table.</p>${tiles}${ups}${probs}${xfix}${files ? `<h3 class="mh">Files changed</h3>${files}` : ""}${areaHTML}</div>`;
 }
 document.addEventListener("click", (ev) => {
   const b = ev.target.closest("[data-moreareas]");

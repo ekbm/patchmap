@@ -338,6 +338,13 @@ def main():
     kev = load("kev.json", {})
     updates = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in (DATA / "updates").glob("KB*.json")}
     kbinfo = load("kb_titles.json", {})
+    # real release dates, and updates without security fixes (previews, some out-of-band fixes)
+    rel = load("release_info.json", {"dates": {}, "extra": []})
+    real_date = lambda kb, fallback: min(rel["dates"][kb].values()) if rel["dates"].get(kb) else fallback
+    extras = defaultdict(list)
+    for x in rel.get("extra", []):
+        if x["kb"] not in updates and x["version"] in index["labels"]:
+            extras[x["kb"]].append(x)
     tshoot = load("troubleshooting.json", None)
     KIND = {"hotpatch": "Hotpatch", "baseline": "Baseline", "out-of-band": "Out-of-band", "preview": "Preview"}
     urls = []
@@ -369,7 +376,7 @@ def main():
     for ver, lst in by_ver.items():
         for a, b in zip(lst, lst[1:]):
             replaced_by.setdefault(a["kb"], {})[ver] = b["kb"]
-    kb_link = lambda k: f'<a href="/kb/{e(k)}/">{e(k)}</a>' if k in updates else e(k)
+    kb_link = lambda k: f'<a href="/kb/{e(k)}/">{e(k)}</a>' if k in updates or k in extras else e(k)
 
     # ---- update pages ----
     for kb, u in updates.items():
@@ -407,7 +414,7 @@ def main():
         body = (f"<h1>{e(kb)}{f' <span class=\"pill src\">{kind_label}</span>' if kind_label else ''}</h1>"
                 + (f'<p class="is">This is a <b>hotpatch</b>: Windows is patched in memory, without a restart.'
                    + (f" The full update for the same month is {full_alt}, which replaces the files on disk." if full_alt else "") + "</p>" if kind == "hotpatch" else "")
-                + f'<p class="lead">{e(kind_label or u.get("type") or "Update")} for {e(names)}, {e(month_name(u["month"]))} (released {e(u["released"])}). '
+                + f'<p class="lead">{e(kind_label or u.get("type") or "Update")} for {e(names)}, {e(month_name(u["month"]))} (released {e(real_date(kb, u["released"]))}). '
                 f'It includes {len(fixes)} security fixes{": most in " + e(top) if top else ""}.</p>'
                 + xline(fixes, kb)
                 + exploited_section(kb, fixes, kev, fix_released) +
@@ -427,6 +434,32 @@ def main():
         desc = f"{kb}: {names} {month_name(u['month'])} update. {len(fixes)} security fixes{', most in ' + top if top else ''}; known problems and what it replaced."
         urls.append(page(f"kb/{kb}", f"{kb}: {names}, {month_name(u['month'])}", desc, body,
                          [f'<a href="/version/{vers[0]}/">{e(labels[vers[0]])}</a>', e(kb)]))
+
+    # ---- pages for updates without security fixes (optional previews, some out-of-band fixes) ----
+    XKIND = {"preview": "Preview (optional)", "out-of-band": "Out-of-band", "hotpatch": "Hotpatch", "standard": "Update"}
+    for kb, xs in extras.items():
+        xs.sort(key=lambda x: x["version"])
+        x0 = xs[0]
+        names = ", ".join(dict.fromkeys(labels[x["version"]] for x in xs))
+        kind = XKIND.get(x0["kind"], "Update")
+        rows = "".join(f'<tr><td>{e(labels[x["version"]])}</td><td>{e(x["build"])}</td></tr>' for x in xs)
+        prob_c, prob_f = kb_problems[kb]["caused"], kb_problems[kb]["fixed"]
+        what = ("An optional preview: it brings the next month's non-security changes early. Install it only if you need one of "
+                "its fixes; next month's Patch Tuesday update includes it." if x0["kind"] == "preview" else
+                "An out-of-band update: Microsoft released it outside Patch Tuesday, usually to fix a problem quickly."
+                if x0["kind"] == "out-of-band" else "")
+        body = (f'<h1>{e(kb)} <span class="pill src">{e(kind)}</span></h1>'
+                f'<p class="lead">{e(kind)} for {e(names)}, released {e(x0["released"])}. Microsoft lists no security fixes in it.</p>'
+                + (f"<p>{e(what)}</p>" if what else "")
+                + f'<table class="src-table"><tr><th>Windows version</th><th>Build after installing</th></tr>{rows}</table>'
+                + ("<h2>Known problems this update started</h2>" + "".join(issue_card(i, x0["version"], purl(i)) for i in prob_c) if prob_c else "")
+                + ("<h2>Known problems this update fixed</h2>" + "".join(issue_card(i, x0["version"], purl(i)) for i in prob_f) if prob_f else "")
+                + f'<h2>Links</h2><ul><li><a href="/#v={e(x0["version"])}&amp;b={e(x0["build"])}">Open build {e(x0["build"])} in the Patchmap explorer</a></li>'
+                f'<li><a href="https://support.microsoft.com/help/{e(kb[2:])}" rel="noopener">Microsoft\'s page for {e(kb)}</a></li></ul>'
+                '<p class="muted">From Microsoft\'s Windows release information pages. Not Microsoft advice: check Microsoft\'s page before acting.</p>')
+        desc = f"{kb}: {kind} for {names}, released {x0['released']}. No security fixes; build numbers and known problems."
+        urls.append(page(f"kb/{kb}", f"{kb}: {names}, {x0['released']}", desc, body,
+                         [f'<a href="/version/{x0["version"]}/">{e(labels[x0["version"]])}</a>', e(kb)]))
 
     # ---- problem pages ----
     for i in issues:
