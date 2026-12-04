@@ -1,11 +1,11 @@
 {
  "month": "2026-Sep",
  "released": "2026-09-08",
- "fix_count": 888,
+ "fix_count": 890,
  "by_tag": {
   "storage": 110,
+  "office-apps": 109,
   "network": 108,
-  "office-apps": 107,
   "kernel-drivers": 105,
   "sign-in": 105,
   "apps-desktop": 91,
@@ -17,12 +17,32 @@
   "management": 41,
   "remote-access": 36,
   "graphics": 35,
-  "email": 16,
+  "email": 18,
   "file-sharing": 15,
   "install-update": 6,
   "activation": 4
  },
  "fixes": [
+  {
+   "cve": "CVE-2026-100208",
+   "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Outlook",
+   "tags": [
+    "email",
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-100208"
+  },
   {
    "cve": "CVE-2026-47297",
    "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
@@ -19449,6 +19469,26 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70124"
+  },
+  {
+   "cve": "CVE-2026-70125",
+   "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Outlook",
+   "tags": [
+    "email",
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70125"
   },
   {
    "cve": "CVE-2026-70145",

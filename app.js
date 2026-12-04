@@ -74,6 +74,7 @@ async function init() {
     .concat((rel.extra || []).map((x) => ({ version: x.version, kb: x.kb, build: x.build, month: x.month, released: x.released,
       dated: true, type: KIND_TYPE[x.kind] || "Update", extra: true })));
   state.labels = index.labels;
+  state.scope = index.scope;
   state.generated = index.generated;
   $("gen").textContent = `Data updated ${index.generated}.`;
   // Same date, near the top where people actually see it: "Data updated 18 Nov 2026 · refreshed every Wednesday"
@@ -107,8 +108,11 @@ async function init() {
 }
 
 async function load() {
+  // a link or saved choice naming a version Patchmap doesn't have (old, mistyped) opens the first version instead
+  if (state.scope && !state.scope.includes(state.ver)) { state.ver = state.scope[0]; $("ver").value = state.ver; }
   $("months").innerHTML = '<p class="muted">Loading…</p>';
-  state.data = await getJSON(`data/versions/${state.ver}.json`);
+  try { state.data = await getJSON(`data/versions/${state.ver}.json`); }
+  catch (e) { $("months").innerHTML = '<p class="muted">This version\'s data couldn\'t be loaded. Refresh the page to try again.</p>'; return; }
   fillBuilds();
   render();
 }
@@ -226,8 +230,10 @@ function fillBuilds() {
 function syncBuildMenu() {
   const sel = $("bld");
   if (!sel || !sel.options.length) return;
-  const want = state.build || "";
+  // links may carry the short form people see in winver (26200.9974) as well as 10.0.26200.9974
+  const want = /^\d{5}\.\d+$/.test(state.build || "") ? "10.0." + state.build : state.build || "";
   sel.value = [...sel.options].some((o) => o.value === want) ? want : "";
+  if (sel.value) state.build = sel.value;
   if (state.build && sel.value !== state.build) state.build = "";   // not a build of this version
 }
 
@@ -650,10 +656,23 @@ function issueHTML(i) {
   const rmKb = i.status !== "fixed" && caused.find((k) => (state.builds || []).some((b) => b.kb === k && b.version === state.ver));
   const cost = rmKb ? `<a class="cost" href="/kb/${esc(rmKb)}/#remove">What does removing ${esc(rmKb)} cost? ›</a>` : "";
   return `<div class="issue ${esc(i.status)}" data-issue="${esc(i.id)}"><span class="pill ${esc(i.status)}">${esc(st)}</span>` + buildStatus(caused, fixedIn) +
-    `<span class="pill src">${i.origin === "microsoft" ? "Microsoft" : "Patchmap"}</span>` +
+    evidencePill(i) +
     `<span class="it">${esc(i.title)}</span>${todo ? `<div class="todo"><b>What to do:</b> ${todo}</div>` : ""}${cost ? `<div>${cost}</div>` : ""}` +
     `<details class="more"><summary><span class="l">More details and sources</span></summary>${body ? `<div>${esc(body)}</div>` : ""}` +
+    `<div class="is"><b>${esc(EVIDENCE[evidenceOf(i)][0])}:</b> ${esc(EVIDENCE[evidenceOf(i)][1])}</div>` +
     `<div class="is">${kbs ? esc(kbs) + " · " : ""}Sources: ${src} · checked ${esc(i.checked)}</div></details></div>`;
+}
+// How sure each problem is: Microsoft confirmed it, others reported it, or Patchmap worked it out itself.
+// Problems from Microsoft's pages are "microsoft"; Patchmap's own write-ups say which in data/known_issues.json.
+const EVIDENCE = {
+  microsoft: ["Confirmed by Microsoft", "Microsoft lists this problem on its own pages (release health, update page or support article)."],
+  reported: ["Reported, not confirmed by Microsoft", "Reported by news sites or vendors. Microsoft hasn't listed it (yet)."],
+  inferred: ["Patchmap's inference", "Patchmap worked this out from Microsoft's data (for example, which files an update changed). Microsoft hasn't confirmed it."],
+};
+const evidenceOf = (i) => (EVIDENCE[i.evidence] ? i.evidence : i.origin === "microsoft" ? "microsoft" : "reported");
+function evidencePill(i) {
+  const k = evidenceOf(i);
+  return `<span class="pill ev ev-${k}" title="${esc(EVIDENCE[k][1])}">${esc(EVIDENCE[k][0])}</span>`;
 }
 function issuesBlock(list) {
   const active = list.filter((i) => i.status !== "fixed");
@@ -732,7 +751,7 @@ async function fillFiles(el) {
   const order = Object.keys(groups).sort((a, b) => (a === "other") - (b === "other") || groups[b].length - groups[a].length);
   el.querySelector(".files-body").innerHTML =
     `<p class="is">Compared with ${esc(r.compared_with)}: ${r.counts.changed.toLocaleString()} files with a new version, ${r.counts.added.toLocaleString()} new files` +
-    `${r.counts.language_files ? ` (plus ${r.counts.language_files.toLocaleString()} language files, not listed)` : ""}. x64 files from Microsoft's file list for ${esc(r.kb)}.</p>` +
+    `${r.counts.language_files ? ` (plus ${r.counts.language_files.toLocaleString()} language files, not listed)` : ""}. x64 files from Microsoft's file list for ${esc(r.kb)}; the groups below are Patchmap's, by file name.</p>` +
     order.map((t) => `<details><summary><span class="l">${esc(fileTagLabel(t))}</span><span class="r">${groups[t].length} files</span></summary>` +
       (t === "other" && groups[t].length > 400 ? groups[t].slice(0, 400).map(fileRow).join("") + `<p class="is">…and ${groups[t].length - 400} more. Search a file name to see its history.</p>` : groups[t].map(fileRow).join("")) + `</details>`).join("");
 }
@@ -882,7 +901,8 @@ function monthBody(m) {
     `<div class="bars">${areas.slice(0, SHOW).map(bar).join("")}` +
     (areas.length > SHOW ? `<div class="more-areas" hidden>${areas.slice(SHOW).map(bar).join("")}</div>` +
       `<button type="button" class="linkbtn" data-moreareas="${areas.length}">Show all ${areas.length} areas ›</button>` : "") + `</div>` +
-    `<p class="muted">Click an area to see its fixes.</p>`;
+    `<p class="muted">Click an area to see its fixes. The fixes and their count are Microsoft's; the areas are ` +
+    `<a href="/about.html#data">Patchmap's grouping</a> of Microsoft's part names, so one fix can sit in more than one area.</p>`;
   return `<div class="mbody"><p class="meta">Patch Tuesday: ${esc(niceDate(m.released))}. Each update's own release date is in the table.</p>${tiles}${ups}${probs}${xfix}${files ? `<h3 class="mh">Files changed</h3>${files}` : ""}${areaHTML}</div>`;
 }
 document.addEventListener("click", (ev) => {

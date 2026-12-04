@@ -125,6 +125,11 @@ a.issue.banner:hover { border-color: var(--stripe-red); }
 .pill.mitigated, .pill.fix-rolling-out, .pill.fix-available { background: var(--warn-bg); color: var(--warn); }
 .pill.fixed { background: var(--ok-bg); color: var(--ok); }
 .pill.src { background: var(--chip); color: var(--muted); font-weight: 400; }
+/* how sure a problem is: confirmed (plain), reported (grey outline), Patchmap's inference (dashed amber outline) */
+.pill.ev { font-weight: 400; }
+.pill.ev-microsoft { background: var(--chip); color: var(--text, inherit); }
+.pill.ev-reported { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--muted); }
+.pill.ev-inferred { background: transparent; color: var(--warn); outline: 1px dashed var(--warn); outline-offset: -1px; }
 .fixed-list { margin: 6px 0 10px; }
 .fixed-list summary { font-size: 14px; color: var(--muted); }
 .fixed-list .issue { margin-left: 18px; }

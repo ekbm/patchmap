@@ -1,11 +1,12 @@
 {
  "month": "2026-Apr",
  "released": "2026-04-14",
- "fix_count": 133,
+ "fix_count": 144,
  "by_tag": {
   "network": 32,
   "apps-desktop": 30,
   "kernel-drivers": 27,
+  "office-apps": 12,
   "storage": 11,
   "security": 10,
   "graphics": 9,
@@ -17,8 +18,7 @@
   "print": 4,
   "database": 3,
   "activation": 2,
-  "install-update": 1,
-  "office-apps": 1
+  "install-update": 1
  },
  "fixes": [
   {
@@ -184,6 +184,25 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20930"
+  },
+  {
+   "cve": "CVE-2026-23657",
+   "title": "Microsoft Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-23657"
   },
   {
    "cve": "CVE-2026-23670",
@@ -3976,6 +3995,44 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32183"
   },
   {
+   "cve": "CVE-2026-32188",
+   "title": "Microsoft Excel Information Disclosure Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32188"
+  },
+  {
+   "cve": "CVE-2026-32189",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32189"
+  },
+  {
    "cve": "CVE-2026-32190",
    "title": "Microsoft Office Remote Code Execution Vulnerability",
    "component": "Microsoft Office",
@@ -3989,10 +4046,87 @@
    "customer_action_required": true,
    "kbs": {
     "m365-apps": [
+     "Click-to-Run update",
      "KB5002859"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32190"
+  },
+  {
+   "cve": "CVE-2026-32197",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32197"
+  },
+  {
+   "cve": "CVE-2026-32198",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32198"
+  },
+  {
+   "cve": "CVE-2026-32199",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32199"
+  },
+  {
+   "cve": "CVE-2026-32200",
+   "title": "Microsoft PowerPoint Remote Code Execution Vulnerability",
+   "component": "Microsoft Office PowerPoint",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32200"
   },
   {
    "cve": "CVE-2026-32202",
@@ -4396,6 +4530,25 @@
    "likely": true
   },
   {
+   "cve": "CVE-2026-33095",
+   "title": "Microsoft Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33095"
+  },
+  {
    "cve": "CVE-2026-33096",
    "title": "HTTP.sys Denial of Service Vulnerability",
    "component": "Windows HTTP.sys",
@@ -4608,6 +4761,44 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33104"
   },
   {
+   "cve": "CVE-2026-33114",
+   "title": "Microsoft Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33114"
+  },
+  {
+   "cve": "CVE-2026-33115",
+   "title": "Microsoft Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33115"
+  },
+  {
    "cve": "CVE-2026-33120",
    "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
    "component": "SQL Server",
@@ -4625,6 +4816,25 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33120"
+  },
+  {
+   "cve": "CVE-2026-33822",
+   "title": "Microsoft Word Information Disclosure Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33822"
   },
   {
    "cve": "CVE-2026-33824",

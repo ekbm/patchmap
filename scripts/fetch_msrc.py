@@ -187,9 +187,11 @@ def process_month(month, rules, refresh):
         fix_kbs = defaultdict(set)  # our version -> KB numbers that fix this
         for r in v.get("Remediations", []):
             kb = str(r.get("Description", {}).get("Value", ""))
-            if r.get("Type") == 2 and kb == "Release Notes":
+            if r.get("Type") == 2 and kb in ("Release Notes", "Click to Run"):
                 # Microsoft 365 Apps and Office 2021/2024 update through Click-to-Run: no KB number,
                 # just a link to the release notes. Count it as that month's Office update.
+                # Microsoft labels these either "Release Notes" or "Click to Run" (both seen in 2026);
+                # reading only the first missed ~270 Office fixes (found by the count check, 4 Dec 2026).
                 for pid in r.get("ProductID", []):
                     if pid in pid_to_ver:
                         fix_kbs[pid_to_ver[pid]].add(C2R)
@@ -321,12 +323,22 @@ def main():
     rules = load_tag_rules()
     KEV.update(load_kev())
     print(f"CISA known-exploited list: {len(KEV)} entries")
-    months = pick_months(args.months)
+    # One month more than needed: Microsoft opens the next month's file a few days early with only non-Windows
+    # fixes (Edge etc.). Such a month has nothing for the products here, so it's skipped and doesn't push a
+    # real month off the end of the 12 (seen 4 Dec 2026: an early "2026-Dec" pushed out December 2025).
+    months = pick_months(args.months + 1)
     print(f"Fetching {len(months)} months: {months[0]['ID']} .. {months[-1]['ID']}")
-
-    all_kbs, components, index, month_results = {}, {}, [], []
+    results = []
     for m in months:
         res = process_month(m, rules, args.refresh)
+        if res["fixes"]:
+            results.append(res)
+        else:
+            print(f"  {res['month']}: no fixes for the products here yet; skipped")
+    results = results[-args.months:]
+
+    all_kbs, components, index, month_results = {}, {}, [], []
+    for res in results:
         by_tag = defaultdict(int)
         for f in res["fixes"]:
             for t in f["tags"]:

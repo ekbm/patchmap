@@ -1,11 +1,11 @@
 {
  "month": "2026-Oct",
  "released": "2026-10-13",
- "fix_count": 1298,
+ "fix_count": 1299,
  "by_tag": {
   "kernel-drivers": 256,
   "network": 168,
-  "office-apps": 162,
+  "office-apps": 163,
   "apps-desktop": 151,
   "server-roles": 122,
   "storage": 118,
@@ -45660,6 +45660,25 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97773"
+  },
+  {
+   "cve": "CVE-2026-97774",
+   "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+   "component": "Microsoft Office Click-To-Run",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Elevation of Privilege",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-97774"
   },
   {
    "cve": "CVE-2026-97775",

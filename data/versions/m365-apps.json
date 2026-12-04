@@ -1837,7 +1837,7 @@
   {
    "month": "2026-Oct",
    "released": "2026-10-13",
-   "fix_count": 163,
+   "fix_count": 164,
    "exploited_count": 0,
    "updates": [
     {
@@ -1849,7 +1849,7 @@
    ],
    "areas": {
     "office-apps": {
-     "count": 162,
+     "count": 163,
      "components": {
       "Microsoft Office Excel": [
        {
@@ -3305,6 +3305,15 @@
         "kbs": [
          "Click-to-Run update"
         ]
+       },
+       {
+        "cve": "CVE-2026-97774",
+        "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
        }
       ],
       "Microsoft Office OneNote": [
@@ -3456,9 +3465,49 @@
   {
    "month": "2026-Sep",
    "released": "2026-09-08",
-   "fix_count": 105,
+   "fix_count": 107,
    "exploited_count": 0,
    "updates": [
+    {
+     "kb": "KB4011160",
+     "build": "16.0.5569.1002",
+     "type": "Security Update",
+     "supersedes": [
+      "KB3213551"
+     ]
+    },
+    {
+     "kb": "KB5002898",
+     "build": "16.0.5569.1002",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5002748"
+     ]
+    },
+    {
+     "kb": "KB5002904",
+     "build": "16.0.5569.1003",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5002857"
+     ]
+    },
+    {
+     "kb": "KB5002913",
+     "build": "16.0.5569.1002",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5002832"
+     ]
+    },
+    {
+     "kb": "KB5002916",
+     "build": "16.0.5569.1000",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5002897"
+     ]
+    },
     {
      "kb": "Click-to-Run update",
      "build": null,
@@ -3468,8 +3517,92 @@
    ],
    "areas": {
     "office-apps": {
-     "count": 104,
+     "count": 106,
      "components": {
+      "Microsoft Office Outlook": [
+       {
+        "cve": "CVE-2026-100208",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-69629",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70125",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-78509",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-78519",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-78520",
+        "title": "Microsoft Office Outlook Information Disclosure Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-78525",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-80073",
+        "title": "Microsoft Office Outlook Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-80084",
+        "title": "Microsoft Office Outlook Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update",
+         "KB5002898"
+        ]
+       }
+      ],
       "Microsoft Office": [
        {
         "cve": "CVE-2026-69285",
@@ -3972,72 +4105,6 @@
         ]
        }
       ],
-      "Microsoft Office Outlook": [
-       {
-        "cve": "CVE-2026-69629",
-        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Important",
-        "kbs": [
-         "Click-to-Run update"
-        ]
-       },
-       {
-        "cve": "CVE-2026-78509",
-        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
-        "kbs": [
-         "Click-to-Run update"
-        ]
-       },
-       {
-        "cve": "CVE-2026-78519",
-        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
-        "kbs": [
-         "Click-to-Run update"
-        ]
-       },
-       {
-        "cve": "CVE-2026-78520",
-        "title": "Microsoft Office Outlook Information Disclosure Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
-        "kbs": [
-         "Click-to-Run update"
-        ]
-       },
-       {
-        "cve": "CVE-2026-78525",
-        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
-        "impact": "Remote Code Execution",
-        "severity": "Critical",
-        "kbs": [
-         "Click-to-Run update"
-        ]
-       },
-       {
-        "cve": "CVE-2026-80073",
-        "title": "Microsoft Office Outlook Information Disclosure Vulnerability",
-        "impact": "Information Disclosure",
-        "severity": "Important",
-        "kbs": [
-         "Click-to-Run update"
-        ]
-       },
-       {
-        "cve": "CVE-2026-80084",
-        "title": "Microsoft Office Outlook Information Disclosure Vulnerability",
-        "impact": "Information Disclosure",
-        "severity": "Important",
-        "kbs": [
-         "Click-to-Run update",
-         "KB5002898"
-        ]
-       }
-      ],
       "Microsoft Office PowerPoint": [
        {
         "cve": "CVE-2026-69678",
@@ -4475,11 +4542,29 @@
      }
     },
     "email": {
-     "count": 7,
+     "count": 9,
      "components": {
       "Microsoft Office Outlook": [
        {
+        "cve": "CVE-2026-100208",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
         "cve": "CVE-2026-69629",
+        "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70125",
         "title": "Microsoft Office Outlook Remote Code Execution Vulnerability",
         "impact": "Remote Code Execution",
         "severity": "Important",
@@ -4567,7 +4652,7 @@
   {
    "month": "2026-Aug",
    "released": "2026-08-11",
-   "fix_count": 13,
+   "fix_count": 90,
    "exploited_count": 0,
    "updates": [
     {
@@ -4599,19 +4684,199 @@
      "build": "16.0.5565.1001",
      "type": "Security Update",
      "supersedes": []
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 13,
+     "count": 90,
      "components": {
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2026-58651",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63518",
+        "title": "Microsoft Office Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63521",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63525",
+        "title": "Microsoft Office Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63527",
+        "title": "Microsoft Office Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63528",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63530",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63531",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64905",
+        "title": "Microsoft Office Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64907",
+        "title": "Microsoft Office Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64915",
+        "title": "Microsoft Office Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64917",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-66806",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-66810",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70105",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70310",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70311",
+        "title": "Microsoft Office Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70319",
+        "title": "Microsoft Office Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
       "Microsoft Office": [
+       {
+        "cve": "CVE-2026-62842",
+        "title": "Microsoft Office Graphics Component Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
        {
         "cve": "CVE-2026-63513",
         "title": "Microsoft Office Graphics Component Remote Code Execution Vulnerability",
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
         ]
        },
@@ -4621,6 +4886,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002902"
         ]
        },
@@ -4630,7 +4896,17 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
+        ]
+       },
+       {
+        "cve": "CVE-2026-63519",
+        "title": "Microsoft Office Graphics Component Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
         ]
        },
        {
@@ -4639,6 +4915,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
         ]
        },
@@ -4648,6 +4925,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
         ]
        },
@@ -4657,6 +4935,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
         ]
        },
@@ -4666,6 +4945,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
         ]
        },
@@ -4675,7 +4955,17 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64898",
+        "title": "Microsoft Office Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
         ]
        },
        {
@@ -4684,6 +4974,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
         ]
        },
@@ -4693,7 +4984,17 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64904",
+        "title": "Microsoft Office Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        },
        {
@@ -4702,7 +5003,44 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64910",
+        "title": "Microsoft Office Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64911",
+        "title": "Microsoft Office Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-65656",
+        "title": "Microsoft Office Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-65657",
+        "title": "Microsoft Office Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
         ]
        },
        {
@@ -4711,10 +5049,74 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002791",
          "KB5002795",
          "KB5002897",
          "KB5002900"
+        ]
+       },
+       {
+        "cve": "CVE-2026-65664",
+        "title": "Microsoft Office Graphics Component Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-66807",
+        "title": "Microsoft Office Graphics Component Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-66809",
+        "title": "Microsoft Office Graphics Component Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68792",
+        "title": "Microsoft Office Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70130",
+        "title": "Microsoft Office Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70314",
+        "title": "Microsoft Office Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70315",
+        "title": "Microsoft Office Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        },
        {
@@ -4723,7 +5125,437 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002897"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70323",
+        "title": "Microsoft Office Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Outlook": [
+       {
+        "cve": "CVE-2026-62882",
+        "title": "Microsoft Outlook Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70329",
+        "title": "Microsoft Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Access": [
+       {
+        "cve": "CVE-2026-64906",
+        "title": "Microsoft Access Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64908",
+        "title": "Microsoft Access Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64912",
+        "title": "Microsoft Access Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64914",
+        "title": "Microsoft Access Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64919",
+        "title": "Microsoft Access Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-64920",
+        "title": "Microsoft Access Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-65807",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68793",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68794",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68795",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68796",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68797",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68798",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68799",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68800",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68801",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68802",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68803",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68804",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68805",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68806",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68807",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68808",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68810",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68811",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68812",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68813",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68814",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68815",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68816",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-68817",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70318",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70327",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70328",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office PowerPoint": [
+       {
+        "cve": "CVE-2026-68809",
+        "title": "Powerpoint Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70312",
+        "title": "Powerpoint Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70313",
+        "title": "Microsoft PowerPoint Remote Code Execution Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70316",
+        "title": "Powerpoint Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70320",
+        "title": "Powerpoint Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70322",
+        "title": "Powerpoint Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70325",
+        "title": "Powerpoint Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ]
+     }
+    },
+    "email": {
+     "count": 2,
+     "components": {
+      "Microsoft Office Outlook": [
+       {
+        "cve": "CVE-2026-62882",
+        "title": "Microsoft Outlook Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-70329",
+        "title": "Microsoft Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        }
       ]
@@ -4734,7 +5566,7 @@
   {
    "month": "2026-Jul",
    "released": "2026-07-14",
-   "fix_count": 27,
+   "fix_count": 78,
    "exploited_count": 0,
    "updates": [
     {
@@ -4768,11 +5600,17 @@
      "supersedes": [
       "KB5002878"
      ]
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 27,
+     "count": 78,
      "components": {
       "Microsoft Office": [
        {
@@ -4781,6 +5619,7 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002273"
         ]
        },
@@ -4790,6 +5629,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4799,6 +5639,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4808,6 +5649,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4817,6 +5659,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4826,6 +5669,7 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002273"
         ]
        },
@@ -4835,6 +5679,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4844,6 +5689,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4853,6 +5699,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4862,6 +5709,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4871,6 +5719,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4880,6 +5729,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4889,6 +5739,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4898,6 +5749,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4907,6 +5759,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4916,6 +5769,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4925,6 +5779,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002748"
         ]
        },
@@ -4934,6 +5789,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4943,6 +5799,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4952,6 +5809,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4961,6 +5819,7 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4970,6 +5829,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4979,6 +5839,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -4988,6 +5849,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002748",
          "KB5002830"
         ]
@@ -4998,6 +5860,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -5007,6 +5870,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
         ]
        },
@@ -5016,7 +5880,475 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002887"
+        ]
+       }
+      ],
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-47642",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-48580",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-50408",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-50675",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-50678",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-54131",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-54988",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55024",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55025",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55029",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55031",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55036",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55037",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55039",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55041",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55044",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55046",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55048",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55053",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55054",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55058",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55122",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55131",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55136",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55137",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55138",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55141",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55898",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55899",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55947",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55948",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55949",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-56156",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-58618",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-62870",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2026-55032",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55033",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55038",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55050",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55055",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55124",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55127",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55128",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55130",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55132",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55134",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55142",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office PowerPoint": [
+       {
+        "cve": "CVE-2026-55043",
+        "title": "Microsoft PowerPoint Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55120",
+        "title": "Microsoft PowerPoint Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-55123",
+        "title": "Microsoft PowerPoint Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office OneNote": [
+       {
+        "cve": "CVE-2026-55133",
+        "title": "Microsoft OneNote Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        }
       ]
@@ -5027,7 +6359,7 @@
   {
    "month": "2026-Jun",
    "released": "2026-06-09",
-   "fix_count": 10,
+   "fix_count": 28,
    "exploited_count": 0,
    "updates": [
     {
@@ -5045,12 +6377,92 @@
      "supersedes": [
       "KB5002866"
      ]
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 10,
+     "count": 28,
      "components": {
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-44817",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-44818",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-44820",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-44822",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-44823",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45455",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45459",
+        "title": "Microsoft Excel Security Feature Bypass Vulnerability",
+        "impact": "Security Feature Bypass",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45469",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
       "Microsoft Office": [
        {
         "cve": "CVE-2026-44819",
@@ -5058,6 +6470,7 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5067,6 +6480,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5076,7 +6490,35 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45456",
+        "title": "Microsoft Outlook and Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45458",
+        "title": "Microsoft Outlook and Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45460",
+        "title": "Microsoft Office Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
         ]
        },
        {
@@ -5085,6 +6527,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5094,6 +6537,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5103,6 +6547,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5112,6 +6557,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5121,6 +6567,7 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5130,6 +6577,7 @@
         "impact": "Information Disclosure",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002878"
         ]
        },
@@ -5139,7 +6587,75 @@
         "impact": "Remote Code Execution",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002852"
+        ]
+       },
+       {
+        "cve": "CVE-2026-47635",
+        "title": "Microsoft Outlook and Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2026-45457",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45466",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45471",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45486",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-45643",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Click-To-Run": [
+       {
+        "cve": "CVE-2026-47293",
+        "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        }
       ]
@@ -5150,7 +6666,7 @@
   {
    "month": "2026-May",
    "released": "2026-05-12",
-   "fix_count": 3,
+   "fix_count": 16,
    "exploited_count": 0,
    "updates": [
     {
@@ -5168,12 +6684,95 @@
      "supersedes": [
       "KB5002859"
      ]
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 2,
+     "count": 15,
      "components": {
+      "Microsoft Office Click-To-Run": [
+       {
+        "cve": "CVE-2026-35436",
+        "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40418",
+        "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40420",
+        "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2026-35440",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40364",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ],
+        "likely": true
+       },
+       {
+        "cve": "CVE-2026-40366",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40367",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40421",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
       "Microsoft Office": [
        {
         "cve": "CVE-2026-40358",
@@ -5181,8 +6780,19 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002866"
         ]
+       },
+       {
+        "cve": "CVE-2026-40361",
+        "title": "Microsoft Outlook and Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ],
+        "likely": true
        },
        {
         "cve": "CVE-2026-40363",
@@ -5190,7 +6800,46 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002866"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40419",
+        "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-40359",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40360",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-40362",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        }
       ]
@@ -5206,6 +6855,7 @@
         "impact": "Elevation of Privilege",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002578"
         ]
        }
@@ -5217,7 +6867,7 @@
   {
    "month": "2026-Apr",
    "released": "2026-04-14",
-   "fix_count": 1,
+   "fix_count": 12,
    "exploited_count": 0,
    "updates": [
     {
@@ -5227,12 +6877,112 @@
      "supersedes": [
       "KB5002838"
      ]
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 1,
+     "count": 12,
      "components": {
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2026-23657",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-33095",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-33114",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-33115",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-33822",
+        "title": "Microsoft Word Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-32188",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-32189",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-32197",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-32198",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-32199",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
       "Microsoft Office": [
        {
         "cve": "CVE-2026-32190",
@@ -5240,7 +6990,19 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002859"
+        ]
+       }
+      ],
+      "Microsoft Office PowerPoint": [
+       {
+        "cve": "CVE-2026-32200",
+        "title": "Microsoft PowerPoint Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        }
       ]
@@ -5251,7 +7013,7 @@
   {
    "month": "2026-Mar",
    "released": "2026-03-10",
-   "fix_count": 2,
+   "fix_count": 7,
    "exploited_count": 0,
    "updates": [
     {
@@ -5269,12 +7031,65 @@
      "supersedes": [
       "KB5002839"
      ]
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 2,
+     "count": 7,
      "components": {
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-26107",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-26108",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-26109",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-26112",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-26144",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
       "Microsoft Office": [
        {
         "cve": "CVE-2026-26110",
@@ -5282,6 +7097,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002838"
         ]
        },
@@ -5291,6 +7107,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002848"
         ]
        }
@@ -5300,9 +7117,120 @@
    }
   },
   {
+   "month": "2026-Feb",
+   "released": "2026-02-10",
+   "fix_count": 6,
+   "exploited_count": 1,
+   "updates": [
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
+    }
+   ],
+   "areas": {
+    "office-apps": {
+     "count": 6,
+     "components": {
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-21258",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-21259",
+        "title": "Microsoft Excel Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-21261",
+        "title": "Microsoft Excel Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Outlook": [
+       {
+        "cve": "CVE-2026-21260",
+        "title": "Microsoft Outlook Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-21511",
+        "title": "Microsoft Outlook Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ],
+        "likely": true
+       }
+      ],
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2026-21514",
+        "title": "Microsoft Word Security Feature Bypass Vulnerability",
+        "impact": "Security Feature Bypass",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ],
+        "exploited": true,
+        "disclosed": true,
+        "kev": "2026-02-10"
+       }
+      ]
+     }
+    },
+    "email": {
+     "count": 2,
+     "components": {
+      "Microsoft Office Outlook": [
+       {
+        "cve": "CVE-2026-21260",
+        "title": "Microsoft Outlook Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-21511",
+        "title": "Microsoft Outlook Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ],
+        "likely": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
    "month": "2026-Jan",
    "released": "2026-01-13",
-   "fix_count": 4,
+   "fix_count": 12,
    "exploited_count": 1,
    "updates": [
     {
@@ -5320,11 +7248,17 @@
      "supersedes": [
       "KB5002819"
      ]
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 4,
+     "count": 12,
      "components": {
       "Microsoft Office": [
        {
@@ -5342,6 +7276,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002826"
         ]
        },
@@ -5351,6 +7286,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002826"
         ]
        },
@@ -5360,10 +7296,87 @@
         "impact": "Security Feature Bypass",
         "severity": "Important",
         "kbs": [
+         "Click-to-Run update",
          "KB5002713"
         ],
         "exploited": true,
         "kev": "2026-01-26"
+       }
+      ],
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2026-20944",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-20948",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2026-20946",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-20949",
+        "title": "Microsoft Excel Security Feature Bypass Vulnerability",
+        "impact": "Security Feature Bypass",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-20950",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-20955",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-20956",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2026-20957",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "Click-to-Run update"
+        ]
        }
       ]
      }
@@ -5373,7 +7386,7 @@
   {
    "month": "2025-Dec",
    "released": "2025-12-09",
-   "fix_count": 2,
+   "fix_count": 13,
    "exploited_count": 0,
    "updates": [
     {
@@ -5383,12 +7396,96 @@
      "supersedes": [
       "KB5002809"
      ]
+    },
+    {
+     "kb": "Click-to-Run update",
+     "build": null,
+     "type": "Microsoft 365 Apps / Office 2021-2024",
+     "supersedes": []
     }
    ],
    "areas": {
     "office-apps": {
-     "count": 2,
+     "count": 13,
      "components": {
+      "Microsoft Office Excel": [
+       {
+        "cve": "CVE-2025-62561",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2025-62563",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2025-62564",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2025-62553",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2025-62556",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2025-62560",
+        "title": "Microsoft Excel Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Outlook": [
+       {
+        "cve": "CVE-2025-62562",
+        "title": "Microsoft Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
+      "Microsoft Office Access": [
+       {
+        "cve": "CVE-2025-62552",
+        "title": "Microsoft Access Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ],
       "Microsoft Office": [
        {
         "cve": "CVE-2025-62554",
@@ -5396,6 +7493,7 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002819"
         ]
        },
@@ -5405,7 +7503,53 @@
         "impact": "Remote Code Execution",
         "severity": "Critical",
         "kbs": [
+         "Click-to-Run update",
          "KB5002819"
+        ]
+       }
+      ],
+      "Microsoft Office Word": [
+       {
+        "cve": "CVE-2025-62555",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2025-62558",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       },
+       {
+        "cve": "CVE-2025-62559",
+        "title": "Microsoft Word Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
+        ]
+       }
+      ]
+     }
+    },
+    "email": {
+     "count": 1,
+     "components": {
+      "Microsoft Office Outlook": [
+       {
+        "cve": "CVE-2025-62562",
+        "title": "Microsoft Outlook Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "Click-to-Run update"
         ]
        }
       ]

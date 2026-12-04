@@ -107,13 +107,20 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
     <div class="issue fixed"><span class="pill fixed">Fixed</span><span class="it">A later update fixed it. Shown folded under the month it started.</span></div>
   </div>
   <p>Each card starts with a short <b>What to do</b> line. For problems Patchmap tracks by hand, it's written from the sources; for Microsoft's own problems it points to Microsoft's page, so Patchmap never makes up advice. The red line at the top of the page jumps to any problem in the latest update that isn't fixed yet.</p>
-  <p>The grey label shows where each problem comes from:</p>
+  <p>A second label says how sure it is:</p>
   <ul>
-    <li><span class="pill src">Microsoft</span> collected automatically from Microsoft's own Windows release health pages.</li>
-    <li><span class="pill src">Patchmap</span> problems Microsoft hasn't listed publicly (yet), added by hand from news and vendor reports. Every one links its sources and shows the date it was last checked.</li>
+    <li><span class="pill ev ev-microsoft">Confirmed by Microsoft</span> Microsoft lists it on its own pages: release health, the update's page, or a support article. Most are collected automatically.</li>
+    <li><span class="pill ev ev-reported">Reported, not confirmed by Microsoft</span> news sites or vendors report it, but Microsoft hasn't listed it (yet). Added by hand.</li>
+    <li><span class="pill ev ev-inferred">Patchmap's inference</span> Patchmap worked it out from Microsoft's data, for example from which files an update changed. Useful as a lead, but Microsoft hasn't confirmed it.</li>
+  </ul>
+  <p>Every problem links its sources and shows the date it was last checked. When no source names the update that started a problem, its page lists that month's updates and says so.</p>
+  <h3 id="confirmed">What Microsoft states, and what Patchmap works out</h3>
+  <ul>
+    <li><b>Straight from Microsoft:</b> security fixes and their count, which update fixes each one, build numbers, release dates, exploited flags (with CISA's list), the files each update changed, and problems Microsoft lists.</li>
+    <li><b>Patchmap's own work:</b> the areas (printing, sign-in…) a fix or file is grouped into, problems marked <i>Patchmap's inference</i>, the troubleshooting steps, and comparisons between builds (worked out from Microsoft's lists). Each is labelled where it appears.</li>
   </ul>
 
-  <h2>Where the data comes from</h2>
+  <h2 id="data">Where the data comes from</h2>
   <table class="src-table">
     <tr><th>What</th><th>Source</th><th>Updated</th></tr>
     <tr><td>Security fixes, update numbers, build numbers</td><td><a href="https://msrc.microsoft.com/update-guide">Microsoft Security Update Guide</a></td><td>Automatically, every Wednesday</td></tr>
@@ -129,7 +136,8 @@ document.addEventListener("click", (ev) => { const a = ev.target.closest && ev.t
   <p class="muted" id="gen"></p>
 
   <h2>What's covered</h2>
-  <p>Windows 11 24H2, 25H2 and 26H2, Windows Server 2016, 2019, 2022 and 2025, plus Exchange Server (2016, 2019, Subscription Edition), SQL Server (2017 to 2025) and Microsoft 365 Apps and Office (2016 to LTSC 2024), for the last 12 months of security updates. Build lookup and file lists are for Windows only.</p>
+  <p>Windows 11 24H2, 25H2 and 26H2 (x64), Windows Server 2016, 2019, 2022 and 2025 (including Server Core), plus Exchange Server (2016, 2019, Subscription Edition), SQL Server (2016 to 2025) and Microsoft 365 Apps and Office for Windows (2016 to LTSC 2024), for the last 12 months of security updates. Build lookup and file lists are for Windows only.</p>
+  <p><b>Not covered (yet):</b> Windows 11 on ARM64, .NET Framework updates (Microsoft ships them as separate updates), media add-ons from the Microsoft Store (HEVC, HEIF, Raw Image, Web Media Extensions), Windows Server 2022 23H2 Edition, and Office for Mac or Android. A month only appears once Microsoft has published its fixes for these products.</p>
 
   <h2>Ideas being considered</h2>
   <p>No dates yet: alerts by email, and more ways to search what Microsoft publishes. Tell us what would help you: email <a href="mailto:moses@verilay.dev?subject=Patchmap%20feedback">moses@verilay.dev</a>, or <a href="https://github.com/ekbm/patchmap/issues/new">open an issue on GitHub</a>.</p>

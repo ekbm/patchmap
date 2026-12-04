@@ -173,7 +173,7 @@
     <updated>2026-09-08T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=graphics"/>
     <category term="area-update"/>
-    <summary>Click-to-Run update: 1 security fixes in Graphics and display. Biggest parts: Microsoft Graphics Component (1).</summary>
+    <summary>KB4011160, KB5002898, KB5002904, KB5002913, KB5002916, Click-to-Run update: 1 security fixes in Graphics and display. Biggest parts: Microsoft Graphics Component (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:graphics:win11-25h2:2026-Aug</id>

@@ -1,6 +1,6 @@
 {
  "about": "Real release dates, and updates without security fixes (previews, some out-of-band fixes), from Microsoft's Windows release information pages, collected by scripts/fetch_kb_titles.py.",
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "dates": {
   "KB3176495": {
    "14393.51": "2016-08-09"

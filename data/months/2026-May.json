@@ -1,10 +1,11 @@
 {
  "month": "2026-May",
  "released": "2026-05-12",
- "fix_count": 71,
+ "fix_count": 84,
  "by_tag": {
   "kernel-drivers": 18,
   "network": 18,
+  "office-apps": 15,
   "graphics": 11,
   "security": 7,
   "storage": 6,
@@ -13,7 +14,6 @@
   "server-roles": 3,
   "sign-in": 2,
   "print": 2,
-  "office-apps": 2,
   "management": 1,
   "database": 1,
   "remote-access": 1,
@@ -84,6 +84,7 @@
    "customer_action_required": true,
    "kbs": {
     "m365-apps": [
+     "Click-to-Run update",
      "KB5002578"
     ],
     "server-2016": [
@@ -1689,6 +1690,44 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-35424"
   },
   {
+   "cve": "CVE-2026-35436",
+   "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+   "component": "Microsoft Office Click-To-Run",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Elevation of Privilege",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-35436"
+  },
+  {
+   "cve": "CVE-2026-35440",
+   "title": "Microsoft Word Information Disclosure Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-35440"
+  },
+  {
    "cve": "CVE-2026-40358",
    "title": "Microsoft Office Remote Code Execution Vulnerability",
    "component": "Microsoft Office",
@@ -1702,10 +1741,88 @@
    "customer_action_required": true,
    "kbs": {
     "m365-apps": [
+     "Click-to-Run update",
      "KB5002866"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40358"
+  },
+  {
+   "cve": "CVE-2026-40359",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40359"
+  },
+  {
+   "cve": "CVE-2026-40360",
+   "title": "Microsoft Excel Information Disclosure Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40360"
+  },
+  {
+   "cve": "CVE-2026-40361",
+   "title": "Microsoft Outlook and Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40361",
+   "likely": true
+  },
+  {
+   "cve": "CVE-2026-40362",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40362"
   },
   {
    "cve": "CVE-2026-40363",
@@ -1721,10 +1838,69 @@
    "customer_action_required": true,
    "kbs": {
     "m365-apps": [
+     "Click-to-Run update",
      "KB5002866"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40363"
+  },
+  {
+   "cve": "CVE-2026-40364",
+   "title": "Microsoft Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40364",
+   "likely": true
+  },
+  {
+   "cve": "CVE-2026-40366",
+   "title": "Microsoft Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40366"
+  },
+  {
+   "cve": "CVE-2026-40367",
+   "title": "Microsoft Word Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40367"
   },
   {
    "cve": "CVE-2026-40369",
@@ -2480,6 +2656,82 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40415"
+  },
+  {
+   "cve": "CVE-2026-40418",
+   "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+   "component": "Microsoft Office Click-To-Run",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Elevation of Privilege",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40418"
+  },
+  {
+   "cve": "CVE-2026-40419",
+   "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+   "component": "Microsoft Office",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Elevation of Privilege",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40419"
+  },
+  {
+   "cve": "CVE-2026-40420",
+   "title": "Microsoft Office Click-To-Run Elevation of Privilege Vulnerability",
+   "component": "Microsoft Office Click-To-Run",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Elevation of Privilege",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40420"
+  },
+  {
+   "cve": "CVE-2026-40421",
+   "title": "Microsoft Word Information Disclosure Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-40421"
   },
   {
    "cve": "CVE-2026-41088",

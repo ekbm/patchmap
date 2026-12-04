@@ -1,11 +1,12 @@
 {
  "month": "2026-Mar",
  "released": "2026-03-10",
- "fix_count": 50,
+ "fix_count": 55,
  "by_tag": {
   "network": 10,
   "kernel-drivers": 10,
   "apps-desktop": 7,
+  "office-apps": 7,
   "graphics": 6,
   "storage": 5,
   "other": 4,
@@ -15,7 +16,6 @@
   "sign-in": 3,
   "remote-access": 3,
   "print": 2,
-  "office-apps": 2,
   "management": 1
  },
  "fixes": [
@@ -1712,6 +1712,63 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-25190"
   },
   {
+   "cve": "CVE-2026-26107",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26107"
+  },
+  {
+   "cve": "CVE-2026-26108",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26108"
+  },
+  {
+   "cve": "CVE-2026-26109",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26109"
+  },
+  {
    "cve": "CVE-2026-26110",
    "title": "Microsoft Office Remote Code Execution Vulnerability",
    "component": "Microsoft Office",
@@ -1725,6 +1782,7 @@
    "customer_action_required": true,
    "kbs": {
     "m365-apps": [
+     "Click-to-Run update",
      "KB5002838"
     ]
    },
@@ -1776,6 +1834,25 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26111"
   },
   {
+   "cve": "CVE-2026-26112",
+   "title": "Microsoft Excel Remote Code Execution Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26112"
+  },
+  {
    "cve": "CVE-2026-26113",
    "title": "Microsoft Office Remote Code Execution Vulnerability",
    "component": "Microsoft Office",
@@ -1789,6 +1866,7 @@
    "customer_action_required": true,
    "kbs": {
     "m365-apps": [
+     "Click-to-Run update",
      "KB5002848"
     ]
    },
@@ -1920,6 +1998,25 @@
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26132",
    "likely": true
+  },
+  {
+   "cve": "CVE-2026-26144",
+   "title": "Microsoft Excel Information Disclosure Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26144"
   }
  ]
 }

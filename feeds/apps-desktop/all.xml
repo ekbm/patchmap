@@ -405,7 +405,7 @@
     <updated>2026-05-12T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=apps-desktop"/>
     <category term="area-update"/>
-    <summary>KB5002578, KB5002866: 1 security fixes in Desktop and apps. Biggest parts: Windows Rich Text Edit (1).</summary>
+    <summary>KB5002578, KB5002866, Click-to-Run update: 1 security fixes in Desktop and apps. Biggest parts: Windows Rich Text Edit (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:apps-desktop:win11-25h2:2026-Apr</id>

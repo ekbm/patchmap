@@ -88,12 +88,29 @@ document.addEventListener("click", (ev) => {{ const a = ev.target.closest && ev.
     return url
 
 
+# How sure each problem is (same words as app.js): Microsoft confirmed it, others reported it, or Patchmap inferred it.
+EVIDENCE = {
+    "microsoft": ("Confirmed by Microsoft", "Microsoft lists this problem on its own pages (release health, update page or support article)."),
+    "reported": ("Reported, not confirmed by Microsoft", "Reported by news sites or vendors. Microsoft hasn't listed it (yet)."),
+    "inferred": ("Patchmap's inference", "Patchmap worked this out from Microsoft's data (for example, which files an update changed). Microsoft hasn't confirmed it."),
+}
+
+
+def evidence_of(i):
+    return i["evidence"] if i.get("evidence") in EVIDENCE else "microsoft" if i.get("origin") == "microsoft" else "reported"
+
+
+def evidence_pill(i):
+    k = evidence_of(i)
+    return f'<span class="pill ev ev-{k}" title="{e(EVIDENCE[k][1])}">{e(EVIDENCE[k][0])}</span>'
+
+
 def issue_card(i, ver=None, problem_url=None):
     pv = (i.get("by_version") or {}).get(ver, {}) if ver else {}
     st = STATUS.get(i["status"], i["status"])
     title = f'<a href="{problem_url}">{e(i["title"])}</a>' if problem_url else e(i["title"])
     return (f'<div class="issue {e(i["status"])}"><span class="pill {e(i["status"])}">{e(st)}</span>'
-            f'<span class="pill src">{"Microsoft" if i.get("origin") == "microsoft" else "Patchmap"}</span>'
+            + evidence_pill(i) +
             f'<span class="it">{title}</span></div>')
 
 
@@ -470,9 +487,12 @@ def main():
         rows = ""
         for v in vers:
             pv = (i.get("by_version") or {}).get(v, {})
-            caused = pv.get("caused_by") or ([] if i.get("by_version") else
+            named = pv.get("caused_by") or i.get("caused_by")
+            caused = named or ([] if i.get("by_version") else
                      sorted(k for k, u in updates.items() if u["month"] in i.get("months", []) and v in u["versions"]))
             c = ", ".join(kb_link(k) for k in caused) or "–"
+            if caused and not named:   # nobody named the update: Patchmap lists that month's updates for the version
+                c += ' <span class="muted">(that month\'s updates: no source names one)</span>'
             f = ", ".join(kb_link(k) for k in pv.get("fixed_by", [])) or "–"
             rows += f'<tr><td><a href="/version/{v}/">{e(labels[v])}</a></td><td>{c}</td><td>{f}</td></tr>'
         codes = sorted(set(c.lower() for c in ERR.findall(" ".join([i["title"], i.get("summary", ""), i.get("status_note", "")]))))
@@ -483,8 +503,9 @@ def main():
                 srcs += f'<li><a href="{e(u)}" rel="noopener">Microsoft release health ({e(labels[v])})</a></li>'
         about = e(i.get("summary")) or "Microsoft lists this problem on its Windows release health pages. Follow the source link for Microsoft's description and any workaround."
         body = (f'<h1>{e(i["title"])}</h1>'
-                f'<p><span class="pill {e(i["status"])}">{e(st)}</span><span class="pill src">{"From Microsoft" if i.get("origin") == "microsoft" else "From news and vendor reports"}</span> '
+                f'<p><span class="pill {e(i["status"])}">{e(st)}</span>{evidence_pill(i)} '
                 f'<span class="muted">checked {e(i.get("checked"))}</span></p>'
+                f'<p class="muted"><b>{e(EVIDENCE[evidence_of(i)][0])}:</b> {e(EVIDENCE[evidence_of(i)][1])}</p>'
                 f"<p>{about}</p>" + (f'<p>{e(i["status_note"])}</p>' if i.get("status_note") else "")
                 + f'<h2>Windows versions</h2><table class="src-table"><tr><th>Version</th><th>Started with</th><th>Fixed in</th></tr>{rows}</table>'
                 + (f"<h2>Error codes</h2><p>{', '.join(f'<a href=\"/error/{c}/\">{c}</a>' for c in codes)}</p>" if codes else "")

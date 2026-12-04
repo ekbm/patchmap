@@ -1,19 +1,20 @@
 {
  "month": "2026-Feb",
  "released": "2026-02-10",
- "fix_count": 31,
+ "fix_count": 37,
  "by_tag": {
   "kernel-drivers": 13,
   "network": 6,
+  "office-apps": 6,
   "server-roles": 5,
   "other": 4,
   "graphics": 3,
+  "email": 3,
   "sign-in": 2,
   "remote-access": 2,
   "print": 1,
   "storage": 1,
-  "apps-desktop": 1,
-  "email": 1
+  "apps-desktop": 1
  },
  "fixes": [
   {
@@ -945,6 +946,83 @@
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21255"
   },
   {
+   "cve": "CVE-2026-21258",
+   "title": "Microsoft Excel Information Disclosure Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21258"
+  },
+  {
+   "cve": "CVE-2026-21259",
+   "title": "Microsoft Excel Elevation of Privilege Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Elevation of Privilege",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21259"
+  },
+  {
+   "cve": "CVE-2026-21260",
+   "title": "Microsoft Outlook Spoofing Vulnerability",
+   "component": "Microsoft Office Outlook",
+   "tags": [
+    "email",
+    "office-apps"
+   ],
+   "impact": "Spoofing",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21260"
+  },
+  {
+   "cve": "CVE-2026-21261",
+   "title": "Microsoft Excel Information Disclosure Vulnerability",
+   "component": "Microsoft Office Excel",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Information Disclosure",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21261"
+  },
+  {
    "cve": "CVE-2026-21508",
    "title": "Windows Storage Elevation of Privilege Vulnerability",
    "component": "Windows Storage",
@@ -1034,6 +1112,27 @@
    "kev": "2026-02-10"
   },
   {
+   "cve": "CVE-2026-21511",
+   "title": "Microsoft Outlook Spoofing Vulnerability",
+   "component": "Microsoft Office Outlook",
+   "tags": [
+    "email",
+    "office-apps"
+   ],
+   "impact": "Spoofing",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21511",
+   "likely": true
+  },
+  {
    "cve": "CVE-2026-21513",
    "title": "MSHTML Framework Security Feature Bypass Vulnerability",
    "component": "MSHTML Framework",
@@ -1075,6 +1174,28 @@
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21513",
+   "exploited": true,
+   "disclosed": true,
+   "kev": "2026-02-10"
+  },
+  {
+   "cve": "CVE-2026-21514",
+   "title": "Microsoft Word Security Feature Bypass Vulnerability",
+   "component": "Microsoft Office Word",
+   "tags": [
+    "office-apps"
+   ],
+   "impact": "Security Feature Bypass",
+   "severity": {
+    "m365-apps": "Important"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "m365-apps": [
+     "Click-to-Run update"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21514",
    "exploited": true,
    "disclosed": true,
    "kev": "2026-02-10"

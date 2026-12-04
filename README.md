@@ -38,6 +38,16 @@ py -m http.server 8765            # then open http://localhost:8765
 On macOS/Linux use `python3` instead of `py`. The data refreshes automatically every Wednesday via
 GitHub Actions ([.github/workflows/site.yml](.github/workflows/site.yml)).
 
+### Checks before every publish
+
+```
+py scripts\check_data.py          # counts add up, links hold, recount against Microsoft's raw files
+py -m pip install playwright
+py tests\test_frontend.py         # opens the site headless, tries the main features, fails on any JS error
+```
+
+If either fails on GitHub, nothing is saved or published and the live site keeps its last good data.
+
 ## What's in `data/`
 
 | File | What's in it |

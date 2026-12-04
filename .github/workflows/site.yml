@@ -26,7 +26,6 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
-        if: github.event_name != 'push'
         with:
           python-version: "3.12"
 
@@ -41,6 +40,11 @@ jobs:
           python scripts/fetch_kb_titles.py
           python scripts/fetch_files.py
           python scripts/build_feed.py
+
+      # Stops here if a count doesn't add up or a file is broken: nothing is saved or published,
+      # the live site keeps last week's data, and GitHub emails the owner that the run failed.
+      - name: Check the data (counts, links, recount against Microsoft's files)
+        run: python scripts/check_data.py
 
       - name: Weekly note on GitHub (new problems found, or pages that couldn't be read)
         if: github.event_name != 'push' && hashFiles('cache/new_problems.md') != ''
@@ -57,9 +61,20 @@ jobs:
           git add data feed.xml feeds
           git diff --cached --quiet || (git commit -m "Refresh Microsoft data" && git push)
 
+      - name: Build pages
+        run: python scripts/build_pages.py
+
+      # Opens the site in a headless browser and tries the main features; fails on any JavaScript error.
+      - name: Frontend check
+        env:
+          PATCHMAP_BROWSER: chromium
+        run: |
+          pip install --quiet playwright
+          python -m playwright install --with-deps chromium
+          python tests/test_frontend.py
+
       - name: Build site folder
         run: |
-          python3 scripts/build_pages.py
           mkdir _site
           cp -r kb problem error version sitemap.xml robots.txt _site/
           cp index.html about.html app.js style.css LICENSE LICENSE-DATA.md _site/

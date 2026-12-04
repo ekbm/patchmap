@@ -41,6 +41,12 @@
   "ransomware": false,
   "desc": "Microsoft MSHTML Framework contains a protection mechanism failure vulnerability that could allow an unauthorized attacker to bypass a security feature over a network."
  },
+ "CVE-2026-21514": {
+  "added": "2026-02-10",
+  "due": "2026-03-03",
+  "ransomware": false,
+  "desc": "Microsoft Office Word contains a reliance on untrusted inputs in a security decision vulnerability that could allow an authorized attacker to elevate privileges locally."
+ },
  "CVE-2026-21519": {
   "added": "2026-02-10",
   "due": "2026-03-03",

@@ -23,6 +23,7 @@
    ],
    "applies_note": "Reported for Windows 10 and later, and Windows Server 2016 and later.",
    "status": "open",
+   "evidence": "reported",
    "status_note": "Confirmed by Microsoft. No fix date announced.",
    "checked": "2026-11-16",
    "sources": [
@@ -57,6 +58,7 @@
     "win11-26h2"
    ],
    "status": "fix-rolling-out",
+   "evidence": "reported",
    "status_note": "Microsoft says a fix is rolling out for devices using Windows Update. Sources disagree on whether it has fully shipped.",
    "checked": "2026-11-16",
    "sources": [
@@ -89,6 +91,7 @@
     "server-2025"
    ],
    "status": "fix-available",
+   "evidence": "microsoft",
    "status_note": "Reported fixed by an out-of-band update on 13 Nov 2026. Server packages are in the Microsoft Update Catalog only. Check Microsoft's KB page for your version.",
    "checked": "2026-11-16",
    "sources": [
@@ -145,6 +148,7 @@
     }
    },
    "status": "mitigated",
+   "evidence": "inferred",
    "status_note": "Reported by a support engineer on one Windows 11 25H2 device; not confirmed by Microsoft. Workaround that worked: install the full November cumulative update KB5132061 (build .9974) and restart. It replaces localspl.dll on disk with 10.0.26100.9974, so no Spooler hotpatch is needed. Removing KB5132043 also works but leaves the November security fixes off until you install KB5132061.",
    "checked": "2026-11-17",
    "sources": [
