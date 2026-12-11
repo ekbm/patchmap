@@ -44,7 +44,17 @@ jobs:
       # Stops here if a count doesn't add up or a file is broken: nothing is saved or published,
       # the live site keeps last week's data, and GitHub emails the owner that the run failed.
       - name: Check the data (counts, links, recount against Microsoft's files)
-        run: python scripts/check_data.py
+        run: python scripts/check_data.py 2>&1 | tee check_output.txt; exit ${PIPESTATUS[0]}
+        shell: bash
+
+      # The check's findings as a GitHub issue: readable without signing in, and GitHub emails the owner.
+      - name: Report failed data check on GitHub
+        if: failure() && hashFiles('check_output.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "The weekly refresh stopped before publishing: the data check found a problem. The live site keeps its last good data."; echo; echo '```'; tail -n 80 check_output.txt; echo '```'; } > check_issue.md
+          gh issue create --repo "${{ github.repository }}" --title "Patchmap data check failed ($(date -u +%F))" --body-file check_issue.md
 
       - name: Weekly note on GitHub (new problems found, or pages that couldn't be read)
         if: github.event_name != 'push' && hashFiles('cache/new_problems.md') != ''

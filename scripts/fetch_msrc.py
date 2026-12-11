@@ -380,6 +380,19 @@ def main():
         key=lambda x: (x["version"], [int(p) if p.isdigit() else 0 for p in x["build"].split(".")]),
     )
     write_json(DATA / "builds.json", builds)
+    # A month that drops off the 12 leaves its month file and its updates' files behind: remove them, so the site
+    # (and scripts/check_data.py) only see the 12 months shown. First happened on 9 Dec 2026, when December 2026
+    # came in and December 2025 dropped off; the data check stopped that refresh until this was added.
+    keep_months = {r["month"] for r in month_results}
+    for p in (DATA / "months").glob("*.json"):
+        if p.stem not in keep_months:
+            p.unlink()
+            print(f"  removed old month file {p.name}")
+    old = [p for p in (DATA / "updates").glob("KB*.json") if p.stem not in all_kbs]
+    for p in old:
+        p.unlink()
+    if old:
+        print(f"  removed {len(old)} update files from months no longer covered")
     print(f"Done: {len(all_kbs)} update files, {len(components)} Windows components -> {DATA}")
 
 
