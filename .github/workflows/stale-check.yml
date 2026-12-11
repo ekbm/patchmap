@@ -1,0 +1,44 @@
+# Stale-data alarm: every day, looks at the live site's "Data updated" date. If it's more than 9 days old
+# (the weekly refresh was skipped, failed quietly, or didn't publish), it opens a GitHub issue, so GitHub
+# emails the owner. When the data is fresh again, it closes that issue by itself. Separate from the weekly
+# job on purpose, so it still runs if that job breaks.
+name: Stale data alarm
+
+on:
+  schedule:
+    - cron: "30 6 * * *"   # every day 06:30 UTC
+  workflow_dispatch:         # "Run workflow" button on GitHub
+
+permissions:
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the live site's data date
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MAX_DAYS: "9"
+          TITLE: "Patchmap data is out of date"
+        run: |
+          set -u
+          gen=$(curl -fsS --retry 3 "https://patchmap.verilay.dev/data/index.json?nocache=$(date +%s)" | python3 -c "import json,sys; print(json.load(sys.stdin)['generated'][:10])") || gen=""
+          open=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"$TITLE\"" --json number --jq '.[0].number')
+          if [ -z "$gen" ]; then
+            age="unknown"; msg="The live site's data file couldn't be read (site down or address changed)."
+          else
+            age=$(( ( $(date -u +%s) - $(date -u -d "$gen" +%s) ) / 86400 ))
+            msg="The live site's data was last updated on $gen ($age days ago). It should update every Wednesday."
+          fi
+          echo "$msg"
+          if [ "$age" = "unknown" ] || [ "$age" -gt "$MAX_DAYS" ]; then
+            if [ -z "$open" ]; then
+              printf '%s\n\nCheck the latest "Refresh data and publish site" run under Actions, and any "Patchmap data check failed" issue. The site keeps showing its last good data meanwhile.\n\nThis issue closes by itself once the data is fresh again.\n' "$msg" > body.md
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE ($age days)" --body-file body.md
+            else
+              echo "An issue is already open (#$open); not opening another."
+            fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --repo "$GITHUB_REPOSITORY" --comment "Fresh again: $msg"
+          fi

@@ -79,8 +79,10 @@ async function init() {
   $("gen").textContent = `Data updated ${index.generated}.`;
   // Same date, near the top where people actually see it: "Data updated 18 Nov 2026 · refreshed every Wednesday"
   const g = String(index.generated || "").match(/^(\d{4})-(\d{2})-(\d{2})/);
-  if (g) $("gentop").innerHTML = `<span class="freshbadge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>` +
-    `<span><b>Data updated ${+g[3]} ${"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[+g[2] - 1]} ${g[1]}</b> · refreshed every Wednesday</span></span>`;
+  // more than 9 days old = a weekly refresh was missed: say so instead of looking fresh
+  const stale = g && (Date.now() - Date.UTC(+g[1], +g[2] - 1, +g[3])) / 864e5 > 9;
+  if (g) $("gentop").innerHTML = `<span class="freshbadge${stale ? " stale" : ""}"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.5V8l2.5 1.5"/></svg>` +
+    `<span><b>Data updated ${+g[3]} ${"Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[+g[2] - 1]} ${g[1]}</b> · ${stale ? "may be out of date: the weekly refresh is late" : "refreshed every Wednesday"}</span></span>`;
   const sel = $("ver");
   sel.innerHTML = index.scope.map((v) => `<option value="${esc(v)}">${esc(index.labels[v])}</option>`).join("");
   if (!index.scope.includes(state.ver)) state.ver = index.scope[0];
