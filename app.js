@@ -924,12 +924,22 @@ function wireAreas(monthEl) {
   }));
 }
 
+// Short names admins (and the news) use for parts of Windows that Microsoft writes out in full, so searching
+// "iis" also finds "Internet Information Services" (missed an exploited IIS fix, 11 Dec 2026).
+const SHORT_NAMES = [
+  [/internet information services/, "iis"], [/remote desktop/, "rdp rds"], [/server message block|\bsmb/, "smb file sharing"],
+  [/lightweight directory access protocol/, "ldap"], [/local security authority/, "lsa lsass"],
+  [/server update service/, "wsus"], [/remote procedure call/, "rpc"], [/network file system/, "nfs"],
+  [/domain name system|\bdns server/, "dns"], [/hyper-v/, "hyperv hyper v"], [/routing and remote access/, "rras"],
+  [/message queuing/, "msmq"], [/active directory/, "ad"], [/print spooler/, "spooler printnightmare"],
+];
+const withShortNames = (s) => { const t = s.toLowerCase(); return t + SHORT_NAMES.filter(([rx]) => rx.test(t)).map(([, n]) => " " + n).join(""); };
 function renderSearch() {
   const q = state.q.toLowerCase();
   const out = [];
   let total = 0;
   const issueHits = state.issues.filter((i) => i.versions.includes(state.ver) &&
-    (i.title + " " + i.summary + " " + i.areas.join(" ") + " " + (i.keywords || []).join(" ")).toLowerCase().includes(q));
+    withShortNames(i.title + " " + i.summary + " " + i.areas.join(" ") + " " + (i.keywords || []).join(" ")).includes(q));
   for (const m of state.data.months) {
     const hits = [];
     const kbHit = m.updates.some((u) => u.kb.toLowerCase().includes(q));
@@ -938,7 +948,7 @@ function renderSearch() {
       const areaHit = label(t).toLowerCase().includes(q) || t.includes(q);
       for (const [c, fixes] of Object.entries(a.components)) {
         for (const f of fixes) {
-          if (kbHit || areaHit || (c + " " + f.title + " " + f.cve + " " + (f.kbs || []).join(" ") + (f.exploited ? " exploited zero-day zero day" : "") + (f.disclosed ? " publicly disclosed" : "") + (f.ransomware ? " ransomware" : "")).toLowerCase().includes(q)) {
+          if (kbHit || areaHit || withShortNames(c + " " + f.title + " " + f.cve + " " + (f.kbs || []).join(" ") + (f.exploited ? " exploited zero-day zero day" : "") + (f.disclosed ? " publicly disclosed" : "") + (f.ransomware ? " ransomware" : "")).includes(q)) {
             if (!hits.some((h) => h.cve === f.cve)) hits.push(f);
           }
         }

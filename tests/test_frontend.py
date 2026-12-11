@@ -122,6 +122,12 @@ def main():
         step("month search", f"v={v}&q=November", r"Windows updates in")
         step("area", f"v={v}&a=print", r"Printing", where="#results")
         step("nothing found", f"v={v}&q=zzqqzz", r"Nothing matches")
+        # short names: "iis" must also find fixes Microsoft titles "Internet Information Services"
+        long_iis = [(s, f["cve"]) for s in ex["scope"] for mo in j(f"versions/{s}.json")["months"]
+                    for a in mo["areas"].values() for c, fx in a["components"].items() for f in fx
+                    if "internet information services" in (c + f["title"]).lower() and "iis" not in (c + f["title"]).lower()]
+        if long_iis:
+            step("short name search (iis)", f"v={long_iis[0][0]}&q=iis", re.escape(long_iis[0][1]))
         labels = {"microsoft": "Confirmed by Microsoft", "reported": "Reported, not confirmed", "inferred": "Patchmap's inference"}
         seen = set()
         for ver_, code, prob in ex["coded"]:
