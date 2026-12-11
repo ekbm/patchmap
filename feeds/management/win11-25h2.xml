@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/management/win11-25h2.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/management/win11-25h2.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:management:win11-25h2:2026-Dec</id>
+    <title>Windows 11 25H2: Management and admin tools in the December 2026 update (69 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;a=management"/>
+    <category term="area-update"/>
+    <summary>KB5135566, KB5135659, KB5141820, KB5143579, KB5143587: 69 security fixes in Management and admin tools. Biggest parts: Windows Management Instrumentation (17); Windows Autopilot (11); Windows Mobile Device Management (8); Windows Connected User Experiences and Telemetry (7).</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:management:win11-25h2:2026-Nov</id>
     <title>Windows 11 25H2: Management and admin tools in the November 2026 update (43 fixes)</title>
@@ -94,13 +102,5 @@
     <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;a=management"/>
     <category term="area-update"/>
     <summary>KB5074109: 14 security fixes in Management and admin tools. Biggest parts: Windows Management Services (12); Windows Error Reporting (1); Windows Server Update Service (1).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:management:win11-25h2:2025-Dec</id>
-    <title>Windows 11 25H2: Management and admin tools in the December 2025 update (1 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;a=management"/>
-    <category term="area-update"/>
-    <summary>KB5066835, KB5068861, KB5068966, KB5072014, KB5072033, KB5074204: 1 security fixes in Management and admin tools. Biggest parts: Windows PowerShell (1).</summary>
   </entry>
 </feed>

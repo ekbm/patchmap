@@ -1,0 +1,20 @@
+{
+ "kb": "KB5141821",
+ "month": "2026-Dec",
+ "released": "2026-12-08",
+ "type": "Security Update",
+ "restart": "Maybe",
+ "catalog_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5141821",
+ "versions": {
+  "server-2025": "10.0.26100.33991"
+ },
+ "supersedes": [
+  "KB5131080"
+ ],
+ "fixes": [
+  "CVE-2026-122687",
+  "CVE-2026-134145",
+  "CVE-2026-135347",
+  "CVE-2026-144378"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "kb": "KB5143579",
+ "month": "2026-Dec",
+ "released": "2026-12-08",
+ "type": "Security Update",
+ "restart": "Yes",
+ "catalog_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143579",
+ "versions": {
+  "win11-24h2": "10.0.26100.10251",
+  "win11-25h2": "10.0.26200.10251",
+  "win11-26h2": "10.0.26300.10251"
+ },
+ "supersedes": [
+  "KB5135566"
+ ],
+ "fixes": [
+  "CVE-2026-105519"
+ ]
+}

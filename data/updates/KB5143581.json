@@ -1,0 +1,17 @@
+{
+ "kb": "KB5143581",
+ "month": "2026-Dec",
+ "released": "2026-12-08",
+ "type": "Security Update",
+ "restart": "Yes",
+ "catalog_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143581",
+ "versions": {
+  "server-2016": "10.0.14393.9784"
+ },
+ "supersedes": [
+  "KB5134786"
+ ],
+ "fixes": [
+  "CVE-2026-105519"
+ ]
+}

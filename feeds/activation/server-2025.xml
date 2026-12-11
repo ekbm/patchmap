@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/activation/server-2025.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/activation/server-2025.xml</id>
-  <updated>2026-11-16T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:activation:server-2025:2026-Dec</id>
+    <title>Windows Server 2025: Activation and licensing in the December 2026 update (1 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2025&amp;a=activation"/>
+    <category term="area-update"/>
+    <summary>KB5134633, KB5134635, KB5141821, KB5143439, KB5143580, KB5143588: 1 security fixes in Activation and licensing. Biggest parts: Windows Remote Desktop Licensing Service (1). Files changed (3): clipsvc.dll, sppobjs.dll, sppsvc.exe.</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:2026-11-activation-0x80041008:fix-available</id>
     <title>Fix available: Activation and licensing commands fail with 0x80041008</title>

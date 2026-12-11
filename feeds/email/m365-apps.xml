@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/email/m365-apps.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/email/m365-apps.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:email:m365-apps:2026-Dec</id>
+    <title>Microsoft 365 Apps and Office: Email (Exchange) in the December 2026 update (13 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=email"/>
+    <category term="area-update"/>
+    <summary>Click-to-Run update: 13 security fixes in Email (Exchange). Biggest parts: Microsoft Office Outlook (13).</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:email:m365-apps:2026-Nov</id>
     <title>Microsoft 365 Apps and Office: Email (Exchange) in the November 2026 update (20 fixes)</title>
@@ -46,13 +54,5 @@
     <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=email"/>
     <category term="area-update"/>
     <summary>Click-to-Run update: 2 security fixes in Email (Exchange). Biggest parts: Microsoft Office Outlook (2).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:email:m365-apps:2025-Dec</id>
-    <title>Microsoft 365 Apps and Office: Email (Exchange) in the December 2025 update (1 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=email"/>
-    <category term="area-update"/>
-    <summary>KB5002819, Click-to-Run update: 1 security fixes in Email (Exchange). Biggest parts: Microsoft Office Outlook (1).</summary>
   </entry>
 </feed>

@@ -1,0 +1,17 @@
+{
+ "kb": "KB5143588",
+ "month": "2026-Dec",
+ "released": "2026-12-08",
+ "type": "Security Hotpatch Update",
+ "restart": "No",
+ "catalog_url": "",
+ "versions": {
+  "server-2025": "10.0.26100.33922"
+ },
+ "supersedes": [
+  "KB5143439"
+ ],
+ "fixes": [
+  "CVE-2026-105519"
+ ]
+}

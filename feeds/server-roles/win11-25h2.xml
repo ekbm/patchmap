@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/server-roles/win11-25h2.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/server-roles/win11-25h2.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:server-roles:win11-25h2:2026-Dec</id>
+    <title>Windows 11 25H2: Server roles in the December 2026 update (91 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;a=server-roles"/>
+    <category term="area-update"/>
+    <summary>KB5135566, KB5135659, KB5141820, KB5143579, KB5143587: 91 security fixes in Server roles. Biggest parts: Windows Hyper-V (54); Windows Routing and Remote Access Service (RRAS) (9); Windows Internet Information Services (9); Windows Failover Cluster (7).</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:server-roles:win11-25h2:2026-Nov</id>
     <title>Windows 11 25H2: Server roles in the November 2026 update (33 fixes)</title>
@@ -110,21 +118,5 @@
     <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;a=server-roles"/>
     <category term="area-update"/>
     <summary>KB5074109: 4 security fixes in Server roles. Biggest parts: Windows Routing and Remote Access Service (RRAS) (2); Windows Hyper-V (1); Windows Server Update Service (1).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:server-roles:win11-25h2:2025-Dec</id>
-    <title>Windows 11 25H2: Server roles in the December 2025 update (6 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;a=server-roles"/>
-    <category term="area-update"/>
-    <summary>KB5066835, KB5068861, KB5068966, KB5072014, KB5072033, KB5074204: 6 security fixes in Server roles. Biggest parts: Windows Routing and Remote Access Service (RRAS) (3); Windows Remote Access Connection Manager (2); Windows Hyper-V (1).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3592:fixed</id>
-    <title>Now fixed: IIS websites might fail to load</title>
-    <updated>2025-11-11T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-25h2&amp;q=KB5065789"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5065789. Fixed in KB5067036. Affects: Windows 11 25H2. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-25h2#3592msgdesc. From Microsoft release health.</summary>
   </entry>
 </feed>

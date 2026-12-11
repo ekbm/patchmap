@@ -1,0 +1,19 @@
+{
+ "kb": "KB5143587",
+ "month": "2026-Dec",
+ "released": "2026-12-08",
+ "type": "Security Hotpatch Update",
+ "restart": "No",
+ "catalog_url": "",
+ "versions": {
+  "win11-24h2": "10.0.26100.10187",
+  "win11-25h2": "10.0.26200.10187",
+  "win11-26h2": "10.0.26300.10187"
+ },
+ "supersedes": [
+  "KB5135659"
+ ],
+ "fixes": [
+  "CVE-2026-105519"
+ ]
+}

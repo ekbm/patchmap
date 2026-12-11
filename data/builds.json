@@ -1,14 +1,6 @@
 [
  {
   "version": "exchange",
-  "kb": "KB5071873",
-  "build": "15.01.2507.063",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "exchange",
   "kb": "KB5074995",
   "build": "15.01.2507.066",
   "month": "2026-Feb",
@@ -53,14 +45,6 @@
   "build": "15.01.2507.077",
   "month": "2026-Oct",
   "released": "2026-10-13",
-  "type": "Security Update"
- },
- {
-  "version": "exchange",
-  "kb": "KB5071874",
-  "build": "15.02.1544.037",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
   "type": "Security Update"
  },
  {
@@ -113,14 +97,6 @@
  },
  {
   "version": "exchange",
-  "kb": "KB5071875",
-  "build": "15.02.1748.042",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "exchange",
   "kb": "KB5074993",
   "build": "15.02.1748.043",
   "month": "2026-Feb",
@@ -165,14 +141,6 @@
   "build": "15.02.1748.055",
   "month": "2026-Oct",
   "released": "2026-10-13",
-  "type": "Security Update"
- },
- {
-  "version": "exchange",
-  "kb": "KB5071876",
-  "build": "15.02.2562.035",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
   "type": "Security Update"
  },
  {
@@ -232,11 +200,19 @@
   "type": "Security Update"
  },
  {
-  "version": "m365-apps",
-  "kb": "KB5002819",
-  "build": "16.0.5530.1001",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "exchange",
+  "kb": "KB5133455",
+  "build": "15.02.2562.058",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "exchange",
+  "kb": "KB5133456",
+  "build": "15.02.2956.006",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -425,30 +401,6 @@
  },
  {
   "version": "server-2016",
-  "kb": "KB5066836",
-  "build": "10.0.14393.8519",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "server-2016",
-  "kb": "KB5068864",
-  "build": "10.0.14393.8594",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "server-2016",
-  "kb": "KB5071543",
-  "build": "10.0.14393.8688",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "server-2016",
   "kb": "KB5073722",
   "build": "10.0.14393.8783",
   "month": "2026-Jan",
@@ -560,27 +512,27 @@
   "type": "Security Update"
  },
  {
-  "version": "server-2019",
-  "kb": "KB5066586",
-  "build": "10.0.17763.7919",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "server-2016",
+  "kb": "KB5134638",
+  "build": "10.0.14393.9773",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Servicing Stack Update"
+ },
+ {
+  "version": "server-2016",
+  "kb": "KB5134786",
+  "build": "10.0.14393.9782",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
-  "version": "server-2019",
-  "kb": "KB5068791",
-  "build": "10.0.17763.8027",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "server-2019",
-  "kb": "KB5071544",
-  "build": "10.0.17763.8146",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "server-2016",
+  "kb": "KB5143581",
+  "build": "10.0.14393.9784",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -672,51 +624,19 @@
   "type": "Security Update"
  },
  {
-  "version": "server-2022",
-  "kb": "KB5066782",
-  "build": "10.0.20348.4294",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "server-2019",
+  "kb": "KB5134640",
+  "build": "10.0.17763.9623",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
-  "version": "server-2022",
-  "kb": "KB5068840",
-  "build": "10.0.20348.4346",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Hotpatch Update"
- },
- {
-  "version": "server-2022",
-  "kb": "KB5068787",
-  "build": "10.0.20348.4405",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "server-2022",
-  "kb": "KB5071413",
-  "build": "10.0.20348.4467",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Hotpatch Update"
- },
- {
-  "version": "server-2022",
-  "kb": "KB5074353",
-  "build": "10.0.20348.4467",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Only"
- },
- {
-  "version": "server-2022",
-  "kb": "KB5071547",
-  "build": "10.0.20348.4529",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "server-2019",
+  "kb": "KB5143582",
+  "build": "10.0.17763.9625",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -848,51 +768,19 @@
   "type": "Security Update"
  },
  {
-  "version": "server-2025",
-  "kb": "KB5066835",
-  "build": "10.0.26100.6899",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "server-2022",
+  "kb": "KB5133464",
+  "build": "10.0.20348.6016",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
-  "version": "server-2025",
-  "kb": "KB5068966",
-  "build": "10.0.26100.7092",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Hotpatch Update"
- },
- {
-  "version": "server-2025",
-  "kb": "KB5068861",
-  "build": "10.0.26100.7171",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "server-2025",
-  "kb": "KB5072014",
-  "build": "10.0.26100.7392",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Hotpatch Update"
- },
- {
-  "version": "server-2025",
-  "kb": "KB5074204",
-  "build": "10.0.26100.7392",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "server-2025",
-  "kb": "KB5072033",
-  "build": "10.0.26100.7462",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "server-2022",
+  "kb": "KB5143584",
+  "build": "10.0.20348.6019",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -1032,6 +920,54 @@
   "type": "Security Update"
  },
  {
+  "version": "server-2025",
+  "kb": "KB5134633",
+  "build": "10.0.26100.33917",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Hotpatch Update"
+ },
+ {
+  "version": "server-2025",
+  "kb": "KB5143439",
+  "build": "10.0.26100.33919",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Hotpatch Update"
+ },
+ {
+  "version": "server-2025",
+  "kb": "KB5143588",
+  "build": "10.0.26100.33922",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Hotpatch Update"
+ },
+ {
+  "version": "server-2025",
+  "kb": "KB5141821",
+  "build": "10.0.26100.33991",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "server-2025",
+  "kb": "KB5134635",
+  "build": "10.0.26100.34029",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "server-2025",
+  "kb": "KB5143580",
+  "build": "10.0.26100.34034",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
   "version": "sql-server",
   "kb": "KB5077474",
   "build": "13.0.6480.4",
@@ -1153,6 +1089,14 @@
  },
  {
   "version": "sql-server",
+  "kb": "KB5136063",
+  "build": "14.0.2160.6",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "sql-server",
   "kb": "KB5077471",
   "build": "14.0.3520.4",
   "month": "2026-Mar",
@@ -1205,6 +1149,14 @@
   "build": "14.0.3570.2",
   "month": "2026-Nov",
   "released": "2026-11-10",
+  "type": "Security Update"
+ },
+ {
+  "version": "sql-server",
+  "kb": "KB5136062",
+  "build": "14.0.3580.5",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -1265,6 +1217,14 @@
  },
  {
   "version": "sql-server",
+  "kb": "KB5136061",
+  "build": "15.0.2220.5",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "sql-server",
   "kb": "KB5077469",
   "build": "15.0.4460.4",
   "month": "2026-Mar",
@@ -1317,6 +1277,14 @@
   "build": "15.0.4510.2",
   "month": "2026-Nov",
   "released": "2026-11-10",
+  "type": "Security Update"
+ },
+ {
+  "version": "sql-server",
+  "kb": "KB5136060",
+  "build": "15.0.4520.7",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -1385,6 +1353,14 @@
  },
  {
   "version": "sql-server",
+  "kb": "KB5136059",
+  "build": "16.0.1230.4",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "sql-server",
   "kb": "KB5072936",
   "build": "16.0.4230.2",
   "month": "2026-Jan",
@@ -1445,6 +1421,14 @@
   "build": "16.0.4315.2",
   "month": "2026-Nov",
   "released": "2026-11-10",
+  "type": "Security Update"
+ },
+ {
+  "version": "sql-server",
+  "kb": "KB5133578",
+  "build": "16.0.4335.5",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -1513,6 +1497,14 @@
  },
  {
   "version": "sql-server",
+  "kb": "KB5136058",
+  "build": "17.0.1165.4",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "sql-server",
   "kb": "KB5077466",
   "build": "17.0.4020.2",
   "month": "2026-Mar",
@@ -1568,51 +1560,11 @@
   "type": "Security Update"
  },
  {
-  "version": "win11-24h2",
-  "kb": "KB5066835",
-  "build": "10.0.26100.6899",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "win11-24h2",
-  "kb": "KB5068966",
-  "build": "10.0.26100.7092",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Hotpatch Update"
- },
- {
-  "version": "win11-24h2",
-  "kb": "KB5068861",
-  "build": "10.0.26100.7171",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "win11-24h2",
-  "kb": "KB5072014",
-  "build": "10.0.26100.7392",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Hotpatch Update"
- },
- {
-  "version": "win11-24h2",
-  "kb": "KB5074204",
-  "build": "10.0.26100.7392",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "win11-24h2",
-  "kb": "KB5072033",
-  "build": "10.0.26100.7462",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "sql-server",
+  "kb": "KB5133577",
+  "build": "17.0.5075.4",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -1792,51 +1744,43 @@
   "type": "Security Update"
  },
  {
-  "version": "win11-25h2",
-  "kb": "KB5074204",
-  "build": "10.0.26100.7392",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "win11-25h2",
-  "kb": "KB5066835",
-  "build": "10.0.26200.6899",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "win11-25h2",
-  "kb": "KB5068966",
-  "build": "10.0.26200.7092",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "win11-24h2",
+  "kb": "KB5135659",
+  "build": "10.0.26100.10185",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Hotpatch Update"
  },
  {
-  "version": "win11-25h2",
-  "kb": "KB5068861",
-  "build": "10.0.26200.7171",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
-  "type": "Security Update"
- },
- {
-  "version": "win11-25h2",
-  "kb": "KB5072014",
-  "build": "10.0.26200.7392",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "win11-24h2",
+  "kb": "KB5143587",
+  "build": "10.0.26100.10187",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Hotpatch Update"
  },
  {
-  "version": "win11-25h2",
-  "kb": "KB5072033",
-  "build": "10.0.26200.7462",
-  "month": "2025-Dec",
-  "released": "2025-12-09",
+  "version": "win11-24h2",
+  "kb": "KB5141820",
+  "build": "10.0.26100.10229",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "win11-24h2",
+  "kb": "KB5135566",
+  "build": "10.0.26100.10248",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "win11-24h2",
+  "kb": "KB5143579",
+  "build": "10.0.26100.10251",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  },
  {
@@ -2016,6 +1960,46 @@
   "type": "Security Update"
  },
  {
+  "version": "win11-25h2",
+  "kb": "KB5135659",
+  "build": "10.0.26200.10185",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Hotpatch Update"
+ },
+ {
+  "version": "win11-25h2",
+  "kb": "KB5143587",
+  "build": "10.0.26200.10187",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Hotpatch Update"
+ },
+ {
+  "version": "win11-25h2",
+  "kb": "KB5141820",
+  "build": "10.0.26200.10229",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "win11-25h2",
+  "kb": "KB5135566",
+  "build": "10.0.26200.10248",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "win11-25h2",
+  "kb": "KB5143579",
+  "build": "10.0.26200.10251",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
   "version": "win11-26h2",
   "kb": "KB5127648",
   "build": "10.0.26300.9711",
@@ -2045,6 +2029,46 @@
   "build": "10.0.26300.9974",
   "month": "2026-Nov",
   "released": "2026-11-10",
+  "type": "Security Update"
+ },
+ {
+  "version": "win11-26h2",
+  "kb": "KB5135659",
+  "build": "10.0.26300.10185",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Hotpatch Update"
+ },
+ {
+  "version": "win11-26h2",
+  "kb": "KB5143587",
+  "build": "10.0.26300.10187",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Hotpatch Update"
+ },
+ {
+  "version": "win11-26h2",
+  "kb": "KB5141820",
+  "build": "10.0.26300.10229",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "win11-26h2",
+  "kb": "KB5135566",
+  "build": "10.0.26300.10248",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
+  "type": "Security Update"
+ },
+ {
+  "version": "win11-26h2",
+  "kb": "KB5143579",
+  "build": "10.0.26300.10251",
+  "month": "2026-Dec",
+  "released": "2026-12-08",
   "type": "Security Update"
  }
 ]

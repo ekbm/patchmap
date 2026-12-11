@@ -5390,6 +5390,13 @@
   ],
   "type": "2026-11 D"
  },
+ "KB5133464": {
+  "kind": "baseline",
+  "builds": [
+   "20348.6016"
+  ],
+  "type": "2026-12 B"
+ },
  "KB5134123": {
   "kind": "out-of-band",
   "builds": [
@@ -5441,6 +5448,66 @@
   ],
   "type": "2026-10 OOB"
  },
+ "KB5134633": {
+  "kind": "hotpatch",
+  "builds": [
+   "26100.33917"
+  ],
+  "type": "2026.12 B"
+ },
+ "KB5134635": {
+  "kind": "standard",
+  "builds": [
+   "26100.34029"
+  ],
+  "type": "2026-12 B"
+ },
+ "KB5134640": {
+  "kind": "standard",
+  "builds": [
+   "17763.9623"
+  ],
+  "type": "2026-12 B"
+ },
+ "KB5134786": {
+  "kind": "standard",
+  "builds": [
+   "14393.9782"
+  ],
+  "type": "2026-12 B"
+ },
+ "KB5135564": {
+  "kind": "standard",
+  "builds": [
+   "28000.3779"
+  ],
+  "type": "2026-12 B"
+ },
+ "KB5135566": {
+  "kind": "standard",
+  "builds": [
+   "26300.10248",
+   "26200.10248",
+   "26100.10248"
+  ],
+  "type": "2026-12 B"
+ },
+ "KB5135659": {
+  "kind": "hotpatch",
+  "builds": [
+   "26300.10185",
+   "26200.10185",
+   "26100.10185"
+  ],
+  "type": "2026.12 B"
+ },
+ "KB5136483": {
+  "kind": "out-of-band",
+  "builds": [
+   "22631.7714"
+  ],
+  "type": "2026-11 OOB"
+ },
  "KB5136487": {
   "kind": "out-of-band",
   "builds": [
@@ -5461,5 +5528,64 @@
    "17763.9488"
   ],
   "type": "2026-11 OOB"
+ },
+ "KB5143439": {
+  "kind": "hotpatch",
+  "builds": [],
+  "type": null
+ },
+ "KB5143578": {
+  "kind": "out-of-band",
+  "builds": [
+   "28000.3782"
+  ],
+  "type": "2026-12 OOB"
+ },
+ "KB5143579": {
+  "kind": "out-of-band",
+  "builds": [
+   "26300.10251",
+   "26200.10251",
+   "26100.10251"
+  ],
+  "type": "2026-12 OOB"
+ },
+ "KB5143580": {
+  "kind": "out-of-band",
+  "builds": [
+   "26100.34034"
+  ],
+  "type": "2026-12 OOB"
+ },
+ "KB5143581": {
+  "kind": "out-of-band",
+  "builds": [
+   "14393.9784"
+  ],
+  "type": "2026-12 OOB"
+ },
+ "KB5143582": {
+  "kind": "out-of-band",
+  "builds": [
+   "17763.9625"
+  ],
+  "type": "2026-12 OOB"
+ },
+ "KB5143584": {
+  "kind": "out-of-band",
+  "builds": [
+   "20348.6019"
+  ],
+  "type": "2026-12 OOB"
+ },
+ "KB5143587": {
+  "kind": "hotpatch",
+  "builds": [],
+  "type": null
+ },
+ "KB5143588": {
+  "kind": "hotpatch",
+  "builds": [],
+  "type": null
  }
 }

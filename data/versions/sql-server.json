@@ -3,6 +3,1596 @@
  "label": "SQL Server",
  "months": [
   {
+   "month": "2026-Dec",
+   "released": "2026-12-08",
+   "fix_count": 107,
+   "exploited_count": 0,
+   "updates": [
+    {
+     "kb": "KB5133577",
+     "build": "17.0.5075.4",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5129299"
+     ]
+    },
+    {
+     "kb": "KB5133578",
+     "build": "16.0.4335.5",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5129300"
+     ]
+    },
+    {
+     "kb": "KB5136058",
+     "build": "17.0.1165.4",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5132748"
+     ]
+    },
+    {
+     "kb": "KB5136059",
+     "build": "16.0.1230.4",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5132747"
+     ]
+    },
+    {
+     "kb": "KB5136060",
+     "build": "15.0.4520.7",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5132745"
+     ]
+    },
+    {
+     "kb": "KB5136061",
+     "build": "15.0.2220.5",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5132751"
+     ]
+    },
+    {
+     "kb": "KB5136062",
+     "build": "14.0.3580.5",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5132746"
+     ]
+    },
+    {
+     "kb": "KB5136063",
+     "build": "14.0.2160.6",
+     "type": "Security Update",
+     "supersedes": [
+      "KB5132749"
+     ]
+    }
+   ],
+   "areas": {
+    "database": {
+     "count": 103,
+     "components": {
+      "SQL Server": [
+       {
+        "cve": "CVE-2026-124234",
+        "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124235",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124236",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124237",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133578",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124238",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124239",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124240",
+        "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124241",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124242",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124243",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124244",
+        "title": "Microsoft SQL Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124245",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124246",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-124247",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133283",
+        "title": "SQL Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133377",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133378",
+        "title": "SQL Server Tampering Vulnerability",
+        "impact": "Tampering",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133379",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133380",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133578",
+         "KB5136061",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133381",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133382",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133383",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133384",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133385",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133386",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133387",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133388",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133389",
+        "title": "SQL Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133390",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133391",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133392",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133393",
+        "title": "SQL Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133394",
+        "title": "SQL Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-133395",
+        "title": "SQL Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134071",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133578",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134072",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134073",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134074",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134075",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134076",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134077",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134078",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136060"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134079",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134080",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134081",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134083",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134084",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134085",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134087",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134088",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134089",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134090",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134091",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134092",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134093",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134095",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133578",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134096",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134097",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134099",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134100",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134101",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134102",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134103",
+        "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134104",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134105",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134107",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134108",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133578",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134109",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134110",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133578",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134112",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134113",
+        "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134114",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134115",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134116",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134117",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134118",
+        "title": "SQL Server Tampering Vulnerability",
+        "impact": "Tampering",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134121",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134137",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134139",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134140",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134141",
+        "title": "SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142732",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142733",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142755",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142756",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142757",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142758",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142759",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142761",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142762",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142763",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-142764",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-144354",
+        "title": "SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-144355",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-144356",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-144357",
+        "title": "SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-144358",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-58648",
+        "title": "Microsoft SQL Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-66823",
+        "title": "Microsoft SQL Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-67634",
+        "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-67640",
+        "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       },
+       {
+        "cve": "CVE-2026-67647",
+        "title": "Microsoft SQL Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-67649",
+        "title": "Microsoft SQL Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       }
+      ]
+     }
+    },
+    "other": {
+     "count": 4,
+     "components": {
+      "Azure SQL Managed Instance": [
+       {
+        "cve": "CVE-2026-134082",
+        "title": "Azure SQL Managed Instance Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
+        ]
+       }
+      ],
+      "Azure SQL Database": [
+       {
+        "cve": "CVE-2026-134111",
+        "title": "Azure SQL Database Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134119",
+        "title": "Azure SQL Database Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       },
+       {
+        "cve": "CVE-2026-134120",
+        "title": "Azure SQL Database Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133577",
+         "KB5136058"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
    "month": "2026-Nov",
    "released": "2026-11-10",
    "fix_count": 52,
@@ -165,9 +1755,9 @@
          "KB5129300",
          "KB5132745",
          "KB5132746",
-         "KB5132747",
-         "KB5132748",
-         "KB5132751"
+         "KB5136058",
+         "KB5136059",
+         "KB5136061"
         ]
        },
        {
@@ -180,9 +1770,9 @@
          "KB5129300",
          "KB5132745",
          "KB5132746",
-         "KB5132747",
-         "KB5132748",
-         "KB5132751"
+         "KB5136058",
+         "KB5136059",
+         "KB5136061"
         ]
        },
        {
@@ -211,9 +1801,9 @@
          "KB5129300",
          "KB5132745",
          "KB5132746",
-         "KB5132747",
-         "KB5132748",
-         "KB5132751"
+         "KB5136058",
+         "KB5136059",
+         "KB5136061"
         ]
        },
        {
@@ -226,9 +1816,9 @@
          "KB5129300",
          "KB5132745",
          "KB5132746",
-         "KB5132747",
-         "KB5132748",
-         "KB5132751"
+         "KB5136058",
+         "KB5136059",
+         "KB5136061"
         ]
        },
        {
@@ -289,9 +1879,9 @@
          "KB5129300",
          "KB5132745",
          "KB5132746",
-         "KB5132747",
-         "KB5132748",
-         "KB5132751"
+         "KB5136058",
+         "KB5136059",
+         "KB5136061"
         ]
        },
        {
@@ -494,12 +2084,12 @@
         "kbs": [
          "KB5129299",
          "KB5129300",
-         "KB5132745",
-         "KB5132746",
-         "KB5132747",
-         "KB5132748",
-         "KB5132749",
-         "KB5132751"
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
         ]
        },
        {
@@ -510,12 +2100,14 @@
         "kbs": [
          "KB5129299",
          "KB5129300",
-         "KB5132745",
-         "KB5132746",
-         "KB5132747",
-         "KB5132748",
-         "KB5132749",
-         "KB5132751"
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059",
+         "KB5136060",
+         "KB5136061",
+         "KB5136062",
+         "KB5136063"
         ]
        },
        {
@@ -834,7 +2426,11 @@
         "severity": "Important",
         "kbs": [
          "KB5129299",
-         "KB5129300"
+         "KB5129300",
+         "KB5133577",
+         "KB5133578",
+         "KB5136058",
+         "KB5136059"
         ]
        },
        {

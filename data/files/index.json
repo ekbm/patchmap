@@ -53,6 +53,24 @@
     "activation": 6,
     "rpc": 4
    }
+  },
+  "2026-Dec": {
+   "kb": "KB5143579",
+   "path": "data/files/win11-26100/KB5143579.json",
+   "changed": 4719,
+   "by_tag": {
+    "other": 4518,
+    "print": 48,
+    "remote-access": 31,
+    "security": 26,
+    "network": 25,
+    "sign-in": 23,
+    "install-update": 15,
+    "file-sharing": 14,
+    "kernel-drivers": 12,
+    "activation": 5,
+    "rpc": 2
+   }
   }
  },
  "win11-25h2": {
@@ -108,6 +126,24 @@
     "kernel-drivers": 16,
     "activation": 6,
     "rpc": 4
+   }
+  },
+  "2026-Dec": {
+   "kb": "KB5143579",
+   "path": "data/files/win11-26100/KB5143579.json",
+   "changed": 4719,
+   "by_tag": {
+    "other": 4518,
+    "print": 48,
+    "remote-access": 31,
+    "security": 26,
+    "network": 25,
+    "sign-in": 23,
+    "install-update": 15,
+    "file-sharing": 14,
+    "kernel-drivers": 12,
+    "activation": 5,
+    "rpc": 2
    }
   }
  },
@@ -165,6 +201,24 @@
     "activation": 6,
     "rpc": 4
    }
+  },
+  "2026-Dec": {
+   "kb": "KB5143579",
+   "path": "data/files/win11-26100/KB5143579.json",
+   "changed": 4719,
+   "by_tag": {
+    "other": 4518,
+    "print": 48,
+    "remote-access": 31,
+    "security": 26,
+    "network": 25,
+    "sign-in": 23,
+    "install-update": 15,
+    "file-sharing": 14,
+    "kernel-drivers": 12,
+    "activation": 5,
+    "rpc": 2
+   }
   }
  },
  "server-2025": {
@@ -218,6 +272,24 @@
     "kernel-drivers": 13,
     "file-sharing": 11,
     "remote-access": 7,
+    "activation": 3,
+    "rpc": 2
+   }
+  },
+  "2026-Dec": {
+   "kb": "KB5143580",
+   "path": "data/files/server-2025/KB5143580.json",
+   "changed": 2043,
+   "by_tag": {
+    "other": 1881,
+    "print": 40,
+    "network": 25,
+    "remote-access": 22,
+    "security": 18,
+    "sign-in": 17,
+    "file-sharing": 13,
+    "kernel-drivers": 12,
+    "install-update": 10,
     "activation": 3,
     "rpc": 2
    }
@@ -277,6 +349,24 @@
     "activation": 3,
     "rpc": 2
    }
+  },
+  "2026-Dec": {
+   "kb": "KB5143584",
+   "path": "data/files/server-2022/KB5143584.json",
+   "changed": 1388,
+   "by_tag": {
+    "other": 1242,
+    "print": 34,
+    "network": 21,
+    "remote-access": 20,
+    "security": 17,
+    "sign-in": 17,
+    "file-sharing": 13,
+    "kernel-drivers": 11,
+    "install-update": 8,
+    "activation": 3,
+    "rpc": 2
+   }
   }
  },
  "server-2019": {
@@ -333,6 +423,24 @@
     "activation": 3,
     "rpc": 2
    }
+  },
+  "2026-Dec": {
+   "kb": "KB5143582",
+   "path": "data/files/server-2019/KB5143582.json",
+   "changed": 1438,
+   "by_tag": {
+    "other": 1310,
+    "print": 32,
+    "network": 20,
+    "sign-in": 15,
+    "remote-access": 15,
+    "security": 14,
+    "file-sharing": 13,
+    "kernel-drivers": 11,
+    "install-update": 3,
+    "activation": 3,
+    "rpc": 2
+   }
   }
  },
  "server-2016": {
@@ -386,6 +494,24 @@
     "remote-access": 9,
     "install-update": 8,
     "security": 7,
+    "activation": 4,
+    "rpc": 2
+   }
+  },
+  "2026-Dec": {
+   "kb": "KB5143581",
+   "path": "data/files/server-2016/KB5143581.json",
+   "changed": 1331,
+   "by_tag": {
+    "other": 1191,
+    "print": 31,
+    "network": 22,
+    "sign-in": 17,
+    "file-sharing": 17,
+    "remote-access": 15,
+    "security": 13,
+    "kernel-drivers": 13,
+    "install-update": 6,
     "activation": 4,
     "rpc": 2
    }

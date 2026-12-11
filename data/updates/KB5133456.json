@@ -1,0 +1,27 @@
+{
+ "kb": "KB5133456",
+ "month": "2026-Dec",
+ "released": "2026-12-08",
+ "type": "Security Update",
+ "restart": "Yes",
+ "catalog_url": "https://www.microsoft.com/download/details.aspx?familyid=a492c8c1-6950-40a7-a2cc-304d046611c8",
+ "versions": {
+  "exchange": "15.02.2956.006"
+ },
+ "supersedes": [],
+ "fixes": [
+  "CVE-2026-118155",
+  "CVE-2026-118158",
+  "CVE-2026-132569",
+  "CVE-2026-132570",
+  "CVE-2026-132571",
+  "CVE-2026-132572",
+  "CVE-2026-132573",
+  "CVE-2026-132575",
+  "CVE-2026-132576",
+  "CVE-2026-132577",
+  "CVE-2026-132578",
+  "CVE-2026-139917",
+  "CVE-2026-139921"
+ ]
+}

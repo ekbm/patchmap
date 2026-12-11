@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/graphics/server-2022.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/graphics/server-2022.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:graphics:server-2022:2026-Dec</id>
+    <title>Windows Server 2022: Graphics and display in the December 2026 update (29 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;a=graphics"/>
+    <category term="area-update"/>
+    <summary>KB5133464, KB5143584: 29 security fixes in Graphics and display. Biggest parts: Microsoft Graphics Component (11); Windows Win32K (8); Windows Graphics Kernel (6); Windows DWM Core Library (2).</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:graphics:server-2022:2026-Nov</id>
     <title>Windows Server 2022: Graphics and display in the November 2026 update (92 fixes)</title>
@@ -94,13 +102,5 @@
     <link href="https://patchmap.verilay.dev/#v=server-2022&amp;a=graphics"/>
     <category term="area-update"/>
     <summary>KB5073457: 9 security fixes in Graphics and display. Biggest parts: Windows Win32K - ICOMP (3); Desktop Window Manager (2); Windows Graphics Kernel (2); Microsoft Graphics Component (1).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:graphics:server-2022:2025-Dec</id>
-    <title>Windows Server 2022: Graphics and display in the December 2025 update (7 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2022&amp;a=graphics"/>
-    <category term="area-update"/>
-    <summary>KB5066782, KB5068787, KB5068840, KB5071413, KB5071547, KB5074353: 7 security fixes in Graphics and display. Biggest parts: Windows DirectX (3); Windows DWM Core Library (2); Windows Win32K - GRFX (1); Microsoft Graphics Component (1).</summary>
   </entry>
 </feed>

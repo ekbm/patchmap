@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/email/exchange.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/email/exchange.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:email:exchange:2026-Dec</id>
+    <title>Exchange Server: Email (Exchange) in the December 2026 update (13 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=exchange&amp;a=email"/>
+    <category term="area-update"/>
+    <summary>KB5133455, KB5133456: 13 security fixes in Email (Exchange). Biggest parts: Microsoft Exchange Server (13).</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:email:exchange:2026-Nov</id>
     <title>Exchange Server: Email (Exchange) in the November 2026 update (9 fixes)</title>
@@ -70,13 +78,5 @@
     <link href="https://patchmap.verilay.dev/#v=exchange&amp;a=email"/>
     <category term="area-update"/>
     <summary>KB5074992, KB5074993, KB5074994, KB5074995: 1 security fixes in Email (Exchange). Biggest parts: Microsoft Exchange Server (1).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:email:exchange:2025-Dec</id>
-    <title>Exchange Server: Email (Exchange) in the December 2025 update (2 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=exchange&amp;a=email"/>
-    <category term="area-update"/>
-    <summary>KB5071873, KB5071874, KB5071875, KB5071876: 2 security fixes in Email (Exchange). Biggest parts: Microsoft Exchange Server (2).</summary>
   </entry>
 </feed>

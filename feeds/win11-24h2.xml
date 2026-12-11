@@ -5,20 +5,20 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/win11-24h2.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/win11-24h2.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
   <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:msk-you-might-be-unable-to-turn-on-smart-app-control:open</id>
-    <title>Not fixed yet: You might be unable to turn on Smart App Control</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=You%20might%20be%20unable%20to%20turn%20on%20Smart%20App"/>
+    <id>tag:patchmap.verilay.dev,2026:issue:msk-printing-might-fail-on-devices-using-forcepoint-dlp-endpoint:mitigated</id>
+    <title>Workaround available: Printing might fail on devices using Forcepoint DLP Endpoint Agent</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=Printing%20might%20fail%20on%20devices%20using%20For"/>
     <category term="known-problem"/>
-    <summary> Affects: Windows 11 24H2. Source: https://support.microsoft.com/help/5127648#known-issues-in-this-update. From Microsoft release health.</summary>
+    <summary> Affects: Windows 11 24H2. Source: https://support.microsoft.com/help/5132043#known-issues-in-this-update. From Microsoft release health.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msk-office-apps-might-crash-or-fail-to-install-with-error-msi-dl:mitigated</id>
     <title>Workaround available: Office apps might crash or fail to install with error "msi.dll" error on opening.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-11T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=Office%20apps%20might%20crash%20or%20fail%20to%20insta"/>
     <category term="known-problem"/>
     <summary> Affects: Windows 11 24H2. Source: https://support.microsoft.com/help/5132043#known-issues-in-this-update. From Microsoft release health.</summary>
@@ -26,10 +26,42 @@
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msk-files-synced-through-autodesk-desktop-connector-might-become:mitigated</id>
     <title>Workaround available: Files synced through Autodesk Desktop Connector might become unreadable</title>
-    <updated>2026-12-03T00:00:00Z</updated>
+    <updated>2026-12-11T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=Files%20synced%20through%20Autodesk%20Desktop%20Co"/>
     <category term="known-problem"/>
     <summary> Affects: Windows 11 24H2. Source: https://support.microsoft.com/help/5132043#known-issues-in-this-update. From Microsoft release health.</summary>
+  </entry>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:ms-5123:open</id>
+    <title>Not fixed yet: Bluetooth hands-free calling might fail after installing Windows updates</title>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5135566"/>
+    <category term="known-problem"/>
+    <summary>Started with KB5135566. Affects: Windows 11 24H2. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5123msgdesc. From Microsoft release health.</summary>
+  </entry>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:update:win11-24h2:2026-Dec</id>
+    <title>Windows 11 24H2: December 2026 security update KB5135566, KB5135659, KB5141820, KB5143579, KB5143587</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5135566"/>
+    <category term="monthly-update"/>
+    <summary>KB5135566 (build 10.0.26100.10248), KB5135659 (build 10.0.26100.10185), KB5141820 (build 10.0.26100.10229), KB5143579 (build 10.0.26100.10251), KB5143587 (build 10.0.26100.10187). 749 security fixes, 1 being exploited (Microsoft/CISA). Biggest areas: kernel-drivers 180, other 152, server-roles 91, network 78, storage 78.</summary>
+  </entry>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:ms-5112:fixed</id>
+    <title>Now fixed: Windows might not start on devices with old versions of the PxHlpa64.sys driver</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5132061"/>
+    <category term="known-problem"/>
+    <summary>Started with KB5132061. Fixed in KB5135566. Affects: Windows 11 24H2. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5112msgdesc. From Microsoft release health.</summary>
+  </entry>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:fixed</id>
+    <title>Now fixed: SQL Server linked server connections might remain open</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5127648"/>
+    <category term="known-problem"/>
+    <summary>Started with KB5127648. Fixed in KB5135566. Affects: Windows 11 24H2. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#3721msgdesc. From Microsoft release health.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msa-5135557:mitigated</id>
@@ -38,14 +70,6 @@
     <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5132061"/>
     <category term="known-problem"/>
     <summary>Started with KB5132061. Affects: Windows 11 24H2. Source: https://support.microsoft.com/en-us/help/5135557#known-issue. From Microsoft release health.</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:open</id>
-    <title>Not fixed yet: SQL Server linked server connections might remain open</title>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5127648"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5127648. Affects: Windows 11 24H2. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#3721msgdesc. From Microsoft release health.</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:2026-11-spooler-localspl-0xc1-hotpatch:mitigated</id>
@@ -352,35 +376,11 @@
     <summary>KB5074109 (build 10.0.26100.7623). 85 security fixes, 1 being exploited (Microsoft/CISA). Biggest areas: kernel-drivers 16, management 14, other 11, apps-desktop 10, graphics 9.</summary>
   </entry>
   <entry>
-    <id>tag:patchmap.verilay.dev,2026:update:win11-24h2:2025-Dec</id>
-    <title>Windows 11 24H2: December 2025 security update KB5066835, KB5068861, KB5068966, KB5072014, KB5072033, KB5074204</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5066835"/>
-    <category term="monthly-update"/>
-    <summary>KB5066835 (build 10.0.26100.6899), KB5068861 (build 10.0.26100.7171), KB5068966 (build 10.0.26100.7092), KB5072014 (build 10.0.26100.7392), KB5072033 (build 10.0.26100.7462), KB5074204 (build 10.0.26100.7392). 36 security fixes, 1 being exploited (Microsoft/CISA). Biggest areas: storage 13, kernel-drivers 9, server-roles 6, graphics 6, remote-access 5.</summary>
-  </entry>
-  <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:ms-3707:fixed</id>
     <title>Now fixed: Task Manager process might continue to run in background after app is closed</title>
     <updated>2025-11-11T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5067036"/>
     <category term="known-problem"/>
     <summary>Started with KB5067036. Fixed in KB5068861. Affects: Windows 11 24H2. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-24h2#3707msgdesc. From Microsoft release health.</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3592:fixed</id>
-    <title>Now fixed: IIS websites might fail to load</title>
-    <updated>2025-11-11T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5065789"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5065789. Fixed in KB5067036. Affects: Windows 11 24H2. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-24h2#3592msgdesc. From Microsoft release health.</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3674:fixed</id>
-    <title>Now fixed: Problems playing protected content in some BluRay/DVD/Digital TV applications</title>
-    <updated>2025-10-28T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=win11-24h2&amp;q=KB5064081"/>
-    <category term="known-problem"/>
-    <summary>Started with KB5064081. Fixed in KB5067036. Affects: Windows 11 24H2. Source: https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-24h2#3674msgdesc. From Microsoft release health.</summary>
   </entry>
 </feed>

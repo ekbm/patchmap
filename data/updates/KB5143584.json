@@ -1,0 +1,17 @@
+{
+ "kb": "KB5143584",
+ "month": "2026-Dec",
+ "released": "2026-12-08",
+ "type": "Security Update",
+ "restart": "Yes",
+ "catalog_url": "https://catalog.update.microsoft.com/v7/site/Search.aspx?q=KB5143584",
+ "versions": {
+  "server-2022": "10.0.20348.6019"
+ },
+ "supersedes": [
+  "KB5133464"
+ ],
+ "fixes": [
+  "CVE-2026-105519"
+ ]
+}

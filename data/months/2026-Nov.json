@@ -11998,9 +11998,9 @@
      "KB5129300",
      "KB5132745",
      "KB5132746",
-     "KB5132747",
-     "KB5132748",
-     "KB5132751"
+     "KB5136058",
+     "KB5136059",
+     "KB5136061"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116934"
@@ -12023,9 +12023,9 @@
      "KB5129300",
      "KB5132745",
      "KB5132746",
-     "KB5132747",
-     "KB5132748",
-     "KB5132751"
+     "KB5136058",
+     "KB5136059",
+     "KB5136061"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116935"
@@ -12074,9 +12074,9 @@
      "KB5129300",
      "KB5132745",
      "KB5132746",
-     "KB5132747",
-     "KB5132748",
-     "KB5132751"
+     "KB5136058",
+     "KB5136059",
+     "KB5136061"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116937"
@@ -12099,9 +12099,9 @@
      "KB5129300",
      "KB5132745",
      "KB5132746",
-     "KB5132747",
-     "KB5132748",
-     "KB5132751"
+     "KB5136058",
+     "KB5136059",
+     "KB5136061"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116938"
@@ -12202,9 +12202,9 @@
      "KB5129300",
      "KB5132745",
      "KB5132746",
-     "KB5132747",
-     "KB5132748",
-     "KB5132751"
+     "KB5136058",
+     "KB5136059",
+     "KB5136061"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116942"
@@ -12537,12 +12537,12 @@
     "sql-server": [
      "KB5129299",
      "KB5129300",
-     "KB5132745",
-     "KB5132746",
-     "KB5132747",
-     "KB5132748",
-     "KB5132749",
-     "KB5132751"
+     "KB5136058",
+     "KB5136059",
+     "KB5136060",
+     "KB5136061",
+     "KB5136062",
+     "KB5136063"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118110"
@@ -12563,12 +12563,14 @@
     "sql-server": [
      "KB5129299",
      "KB5129300",
-     "KB5132745",
-     "KB5132746",
-     "KB5132747",
-     "KB5132748",
-     "KB5132749",
-     "KB5132751"
+     "KB5133577",
+     "KB5133578",
+     "KB5136058",
+     "KB5136059",
+     "KB5136060",
+     "KB5136061",
+     "KB5136062",
+     "KB5136063"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118111"
@@ -25902,7 +25904,11 @@
    "kbs": {
     "sql-server": [
      "KB5129299",
-     "KB5129300"
+     "KB5129300",
+     "KB5133577",
+     "KB5133578",
+     "KB5136058",
+     "KB5136059"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88111"

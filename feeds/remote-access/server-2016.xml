@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/remote-access/server-2016.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/remote-access/server-2016.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:remote-access:server-2016:2026-Dec</id>
+    <title>Windows Server 2016: Remote Desktop in the December 2026 update (26 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=remote-access"/>
+    <category term="area-update"/>
+    <summary>KB5134638, KB5134786, KB5143581: 26 security fixes in Remote Desktop. Biggest parts: Windows Routing and Remote Access Service (RRAS) (9); Windows Remote Access Connection Manager (5); Windows Remote Desktop Services (4); Windows Remote Desktop (3). Files changed (15): mstsc.exe, mstscax.dll, rdp4vs.dll, rdpclip.exe, rdpcore.dll, rdpcorets.dll, rdpdr.sys, rdpendp.dll….</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:remote-access:server-2016:2026-Nov</id>
     <title>Windows Server 2016: Remote Desktop in the November 2026 update (18 fixes)</title>
@@ -94,13 +102,5 @@
     <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=remote-access"/>
     <category term="area-update"/>
     <summary>KB5073722: 2 security fixes in Remote Desktop. Biggest parts: Windows Routing and Remote Access Service (RRAS) (2).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:remote-access:server-2016:2025-Dec</id>
-    <title>Windows Server 2016: Remote Desktop in the December 2025 update (5 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=remote-access"/>
-    <category term="area-update"/>
-    <summary>KB5066836, KB5068864, KB5071543: 5 security fixes in Remote Desktop. Biggest parts: Windows Routing and Remote Access Service (RRAS) (3); Windows Remote Access Connection Manager (2).</summary>
   </entry>
 </feed>

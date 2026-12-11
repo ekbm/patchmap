@@ -24,6 +24,48 @@
  },
  "fixes": [
   {
+   "cve": "CVE-2026-111497",
+   "title": "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
+   "component": "Mariner",
+   "tags": [
+    "other"
+   ],
+   "impact": "Remote Code Execution",
+   "severity": {
+    "win11-26h2": "Critical"
+   },
+   "customer_action_required": true,
+   "kbs": {
+    "server-2019": [
+     "KB5131085"
+    ],
+    "server-2022": [
+     "KB5131090"
+    ],
+    "server-2025": [
+     "KB5131077",
+     "KB5131080"
+    ],
+    "win11-24h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-25h2": [
+     "KB5132043",
+     "KB5132061"
+    ],
+    "win11-26h2": [
+     "KB5132043",
+     "KB5132061"
+    ]
+   },
+   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
+   "disclosed": true,
+   "likely": true,
+   "exploited": true,
+   "kev": "2026-10-27"
+  },
+  {
    "cve": "CVE-2026-100200",
    "title": "Windows Update Service Elevation of Privilege Vulnerability",
    "component": "Windows Update Service",
@@ -4072,6 +4114,7 @@
     "win11-25h2": "Important",
     "server-2025": "Important",
     "server-2019": "Important",
+    "win11-26h2": "Important",
     "server-2016": "Important",
     "server-2022": "Important"
    },
@@ -4093,6 +4136,9 @@
      "KB5127648"
     ],
     "win11-25h2": [
+     "KB5127648"
+    ],
+    "win11-26h2": [
      "KB5127648"
     ]
    },
@@ -4488,6 +4534,7 @@
     "win11-24h2": "Important",
     "server-2025": "Important",
     "server-2016": "Important",
+    "win11-26h2": "Important",
     "server-2022": "Important",
     "win11-25h2": "Important"
    },
@@ -4510,51 +4557,12 @@
     ],
     "win11-25h2": [
      "KB5127648"
+    ],
+    "win11-26h2": [
+     "KB5127648"
     ]
    },
    "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109453"
-  },
-  {
-   "cve": "CVE-2026-111497",
-   "title": "Google: CVE-2026-111497 Buffer overflow vulnerability in the Brotli decoder",
-   "component": ".NET",
-   "tags": [
-    "other"
-   ],
-   "impact": "Remote Code Execution",
-   "severity": {
-    "win11-26h2": "Critical"
-   },
-   "customer_action_required": true,
-   "kbs": {
-    "server-2019": [
-     "KB5131085"
-    ],
-    "server-2022": [
-     "KB5131090"
-    ],
-    "server-2025": [
-     "KB5131077",
-     "KB5131080"
-    ],
-    "win11-24h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-25h2": [
-     "KB5132043",
-     "KB5132061"
-    ],
-    "win11-26h2": [
-     "KB5132043",
-     "KB5132061"
-    ]
-   },
-   "msrc_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-111497",
-   "disclosed": true,
-   "likely": true,
-   "exploited": true,
-   "kev": "2026-10-27"
   },
   {
    "cve": "CVE-2026-49785",

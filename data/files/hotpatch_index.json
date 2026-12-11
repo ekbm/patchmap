@@ -18,6 +18,42 @@
      "install-update": 1
     }
    }
+  ],
+  "2026-Dec": [
+   {
+    "kb": "KB5135659",
+    "path": "data/files/win11-26100/hotpatch/KB5135659.json",
+    "count": 642,
+    "by_tag": {
+     "other": 547,
+     "print": 25,
+     "network": 15,
+     "sign-in": 12,
+     "file-sharing": 11,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 9,
+     "rpc": 2,
+     "install-update": 1
+    }
+   },
+   {
+    "kb": "KB5143587",
+    "path": "data/files/win11-26100/hotpatch/KB5143587.json",
+    "count": 644,
+    "by_tag": {
+     "other": 549,
+     "print": 25,
+     "network": 15,
+     "sign-in": 12,
+     "file-sharing": 11,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 9,
+     "rpc": 2,
+     "install-update": 1
+    }
+   }
   ]
  },
  "win11-25h2": {
@@ -35,6 +71,42 @@
      "kernel-drivers": 8,
      "security": 5,
      "remote-access": 3,
+     "rpc": 2,
+     "install-update": 1
+    }
+   }
+  ],
+  "2026-Dec": [
+   {
+    "kb": "KB5135659",
+    "path": "data/files/win11-26100/hotpatch/KB5135659.json",
+    "count": 642,
+    "by_tag": {
+     "other": 547,
+     "print": 25,
+     "network": 15,
+     "sign-in": 12,
+     "file-sharing": 11,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 9,
+     "rpc": 2,
+     "install-update": 1
+    }
+   },
+   {
+    "kb": "KB5143587",
+    "path": "data/files/win11-26100/hotpatch/KB5143587.json",
+    "count": 644,
+    "by_tag": {
+     "other": 549,
+     "print": 25,
+     "network": 15,
+     "sign-in": 12,
+     "file-sharing": 11,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 9,
      "rpc": 2,
      "install-update": 1
     }
@@ -60,6 +132,42 @@
      "install-update": 1
     }
    }
+  ],
+  "2026-Dec": [
+   {
+    "kb": "KB5135659",
+    "path": "data/files/win11-26100/hotpatch/KB5135659.json",
+    "count": 642,
+    "by_tag": {
+     "other": 547,
+     "print": 25,
+     "network": 15,
+     "sign-in": 12,
+     "file-sharing": 11,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 9,
+     "rpc": 2,
+     "install-update": 1
+    }
+   },
+   {
+    "kb": "KB5143587",
+    "path": "data/files/win11-26100/hotpatch/KB5143587.json",
+    "count": 644,
+    "by_tag": {
+     "other": 549,
+     "print": 25,
+     "network": 15,
+     "sign-in": 12,
+     "file-sharing": 11,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 9,
+     "rpc": 2,
+     "install-update": 1
+    }
+   }
   ]
  },
  "server-2025": {
@@ -77,6 +185,59 @@
      "kernel-drivers": 8,
      "security": 5,
      "remote-access": 3,
+     "rpc": 2,
+     "install-update": 1
+    }
+   }
+  ],
+  "2026-Dec": [
+   {
+    "kb": "KB5134633",
+    "path": "data/files/server-2025/hotpatch/KB5134633.json",
+    "count": 636,
+    "by_tag": {
+     "other": 538,
+     "print": 25,
+     "network": 17,
+     "sign-in": 13,
+     "file-sharing": 12,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 8,
+     "rpc": 2,
+     "install-update": 1
+    }
+   },
+   {
+    "kb": "KB5143439",
+    "path": "data/files/server-2025/hotpatch/KB5143439.json",
+    "count": 636,
+    "by_tag": {
+     "other": 538,
+     "print": 25,
+     "network": 17,
+     "sign-in": 13,
+     "file-sharing": 12,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 8,
+     "rpc": 2,
+     "install-update": 1
+    }
+   },
+   {
+    "kb": "KB5143588",
+    "path": "data/files/server-2025/hotpatch/KB5143588.json",
+    "count": 638,
+    "by_tag": {
+     "other": 540,
+     "print": 25,
+     "network": 17,
+     "sign-in": 13,
+     "file-sharing": 12,
+     "security": 10,
+     "remote-access": 10,
+     "kernel-drivers": 8,
      "rpc": 2,
      "install-update": 1
     }

@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/office-apps/all.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/office-apps/all.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:office-apps:m365-apps:2026-Dec</id>
+    <title>Microsoft 365 Apps and Office: Office apps in the December 2026 update (217 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=office-apps"/>
+    <category term="area-update"/>
+    <summary>Click-to-Run update: 217 security fixes in Office apps. Biggest parts: Microsoft Office Excel (115); Microsoft Office Word (52); Microsoft Office (14); Microsoft Office Outlook (13).</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:office-apps:m365-apps:2026-Nov</id>
     <title>Microsoft 365 Apps and Office: Office apps in the November 2026 update (178 fixes)</title>
@@ -142,13 +150,5 @@
     <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=office-apps"/>
     <category term="area-update"/>
     <summary>KB5002713, KB5002826, Click-to-Run update: 12 security fixes in Office apps. Biggest parts: Microsoft Office Excel (6); Microsoft Office (4); Microsoft Office Word (2).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:office-apps:m365-apps:2025-Dec</id>
-    <title>Microsoft 365 Apps and Office: Office apps in the December 2025 update (13 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=m365-apps&amp;a=office-apps"/>
-    <category term="area-update"/>
-    <summary>KB5002819, Click-to-Run update: 13 security fixes in Office apps. Biggest parts: Microsoft Office Excel (6); Microsoft Office Word (3); Microsoft Office (2); Microsoft Office Outlook (1).</summary>
   </entry>
 </feed>

@@ -1,7 +1,16 @@
 {
  "about": "Collected by scripts/fetch_kb_articles.py from Microsoft's update pages and the Microsoft articles they link to: problems that aren't on the release health pages. Titles, codes and links only; follow the links for Microsoft's details.",
- "checked": "2026-12-03",
- "pages_unreadable": [],
+ "checked": "2026-12-11",
+ "pages_unreadable": [
+  "https://support.microsoft.com/en-us/topic/5ce39986-7dd2-4852-8c21-ef30dd04f046",
+  "https://support.microsoft.com/en-us/help/5130994",
+  "https://support.microsoft.com/en-us/help/5135557",
+  "https://support.microsoft.com/en-us/help/5135999",
+  "https://support.microsoft.com/en-us/help/5136489",
+  "https://support.microsoft.com/en-us/help/934307",
+  "https://support.microsoft.com/en-us/topic/5126649",
+  "https://support.microsoft.com/en-us/help/5141984"
+ ],
  "issues": [
   {
    "id": "msa-5135557",
@@ -93,7 +102,8 @@
     "other"
    ],
    "months": [
-    "2026-Nov"
+    "2026-Nov",
+    "2026-Dec"
    ],
    "versions": [
     "win11-26h2",
@@ -102,7 +112,7 @@
    ],
    "status": "mitigated",
    "ms_status": "Listed on the update's page",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft: KB5132043 known issues",
@@ -138,7 +148,8 @@
     "install-update"
    ],
    "months": [
-    "2026-Nov"
+    "2026-Nov",
+    "2026-Dec"
    ],
    "versions": [
     "win11-26h2",
@@ -147,7 +158,53 @@
    ],
    "status": "mitigated",
    "ms_status": "Listed on the update's page",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
+   "sources": [
+    {
+     "name": "Microsoft: KB5132043 known issues",
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    }
+   ],
+   "keywords": [],
+   "by_version": {
+    "win11-26h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    },
+    "win11-25h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    },
+    "win11-24h2": {
+     "caused_by": [],
+     "fixed_by": [],
+     "url": "https://support.microsoft.com/help/5132043#known-issues-in-this-update"
+    }
+   },
+   "found_on": "update page"
+  },
+  {
+   "id": "msk-printing-might-fail-on-devices-using-forcepoint-dlp-endpoint",
+   "origin": "microsoft",
+   "title": "Printing might fail on devices using Forcepoint DLP Endpoint Agent",
+   "summary": "",
+   "areas": [
+    "print"
+   ],
+   "months": [
+    "2026-Nov",
+    "2026-Dec"
+   ],
+   "versions": [
+    "win11-26h2",
+    "win11-25h2",
+    "win11-24h2"
+   ],
+   "status": "mitigated",
+   "ms_status": "Listed on the update's page",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft: KB5132043 known issues",
@@ -184,8 +241,8 @@
     "server-roles"
    ],
    "months": [
-    "2026-Oct",
-    "2026-Nov"
+    "2026-Nov",
+    "2026-Dec"
    ],
    "versions": [
     "server-2025",
@@ -193,11 +250,11 @@
    ],
    "status": "open",
    "ms_status": "Listed on the update's page",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
-     "name": "Microsoft: KB5126646 known issues",
-     "url": "https://support.microsoft.com/help/5126646#known-issues-in-this-update"
+     "name": "Microsoft: KB5131077 known issues",
+     "url": "https://support.microsoft.com/help/5131077#known-issues-in-this-update"
     }
    ],
    "keywords": [],
@@ -205,57 +262,12 @@
     "server-2025": {
      "caused_by": [],
      "fixed_by": [],
-     "url": "https://support.microsoft.com/help/5126646#known-issues-in-this-update"
+     "url": "https://support.microsoft.com/help/5131077#known-issues-in-this-update"
     },
     "server-2022": {
      "caused_by": [],
      "fixed_by": [],
-     "url": "https://support.microsoft.com/help/5126646#known-issues-in-this-update"
-    }
-   },
-   "found_on": "update page"
-  },
-  {
-   "id": "msk-you-might-be-unable-to-turn-on-smart-app-control",
-   "origin": "microsoft",
-   "title": "You might be unable to turn on Smart App Control",
-   "summary": "",
-   "areas": [
-    "install-update"
-   ],
-   "months": [
-    "2026-Oct"
-   ],
-   "versions": [
-    "win11-24h2",
-    "win11-25h2",
-    "win11-26h2"
-   ],
-   "status": "open",
-   "ms_status": "Listed on the update's page",
-   "checked": "2026-12-03",
-   "sources": [
-    {
-     "name": "Microsoft: KB5127648 known issues",
-     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
-    }
-   ],
-   "keywords": [],
-   "by_version": {
-    "win11-24h2": {
-     "caused_by": [],
-     "fixed_by": [],
-     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
-    },
-    "win11-25h2": {
-     "caused_by": [],
-     "fixed_by": [],
-     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
-    },
-    "win11-26h2": {
-     "caused_by": [],
-     "fixed_by": [],
-     "url": "https://support.microsoft.com/help/5127648#known-issues-in-this-update"
+     "url": "https://support.microsoft.com/help/5131077#known-issues-in-this-update"
     }
    },
    "found_on": "update page"

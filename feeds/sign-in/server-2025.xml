@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/sign-in/server-2025.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/sign-in/server-2025.xml</id>
-  <updated>2026-12-03T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:sign-in:server-2025:2026-Dec</id>
+    <title>Windows Server 2025: Sign-in and identity in the December 2026 update (35 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2025&amp;a=sign-in"/>
+    <category term="area-update"/>
+    <summary>KB5134633, KB5134635, KB5141821, KB5143439, KB5143580, KB5143588: 35 security fixes in Sign-in and identity. Biggest parts: Windows Biometric Service (16); Windows Smart Card (6); Windows Local Security Authority (LSA) (3); Windows Kerberos (2). Files changed (17): kerberos.dll, lsasrv.dll, authz.dll, credssp.dll, kerbclientshared.dll, lsaiso.exe, lsass.exe, netlogon.dll….</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:issue:msa-5135557:mitigated</id>
     <title>Workaround available: NTLM signing security improvements in Windows (known issue)</title>

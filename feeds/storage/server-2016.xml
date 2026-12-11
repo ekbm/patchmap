@@ -5,8 +5,16 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/storage/server-2016.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/storage/server-2016.xml</id>
-  <updated>2026-11-10T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:storage:server-2016:2026-Dec</id>
+    <title>Windows Server 2016: Storage and file systems in the December 2026 update (56 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=storage"/>
+    <category term="area-update"/>
+    <summary>KB5134638, KB5134786, KB5143581: 56 security fixes in Storage and file systems. Biggest parts: Windows Fast FAT Driver (11); Windows NTFS (8); Windows Universal Disk Format File System Driver (UDFS) (6); Windows exFAT File System (5).</summary>
+  </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:storage:server-2016:2026-Nov</id>
     <title>Windows Server 2016: Storage and file systems in the November 2026 update (34 fixes)</title>
@@ -94,13 +102,5 @@
     <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=storage"/>
     <category term="area-update"/>
     <summary>KB5073722: 3 security fixes in Storage and file systems. Biggest parts: Windows NTFS (2); Windows Cloud Files Mini Filter Driver (1).</summary>
-  </entry>
-  <entry>
-    <id>tag:patchmap.verilay.dev,2026:area:storage:server-2016:2025-Dec</id>
-    <title>Windows Server 2016: Storage and file systems in the December 2025 update (1 fixes)</title>
-    <updated>2025-12-09T00:00:00Z</updated>
-    <link href="https://patchmap.verilay.dev/#v=server-2016&amp;a=storage"/>
-    <category term="area-update"/>
-    <summary>KB5066836, KB5068864, KB5071543: 1 security fixes in Storage and file systems. Biggest parts: Windows Storage VSP Driver (1).</summary>
   </entry>
 </feed>

@@ -1,7 +1,115 @@
 {
  "about": "Collected from Microsoft's public Windows release health pages by scripts/fetch_release_health.py. Titles and statuses only; follow the links for Microsoft's details.",
- "checked": "2026-12-03",
+ "checked": "2026-12-11",
  "issues": [
+  {
+   "id": "ms-5123",
+   "origin": "microsoft",
+   "title": "Bluetooth hands-free calling might fail after installing Windows updates",
+   "summary": "",
+   "areas": [
+    "network",
+    "install-update"
+   ],
+   "months": [
+    "2026-Dec"
+   ],
+   "versions": [
+    "win11-24h2",
+    "win11-25h2",
+    "win11-26h2"
+   ],
+   "status": "open",
+   "ms_status": "Confirmed",
+   "checked": "2026-12-11",
+   "sources": [
+    {
+     "name": "Microsoft release health",
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+    }
+   ],
+   "by_version": {
+    "win11-24h2": {
+     "caused_by": [
+      "KB5135566"
+     ],
+     "fixed_by": [],
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5123msgdesc"
+    },
+    "win11-25h2": {
+     "caused_by": [
+      "KB5135566"
+     ],
+     "fixed_by": [],
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5123msgdesc"
+    },
+    "win11-26h2": {
+     "caused_by": [
+      "KB5135566"
+     ],
+     "fixed_by": [],
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#5123msgdesc"
+    }
+   },
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "ms-5112",
+   "origin": "microsoft",
+   "title": "Windows might not start on devices with old versions of the PxHlpa64.sys driver",
+   "summary": "",
+   "areas": [
+    "kernel-drivers"
+   ],
+   "months": [
+    "2026-Nov",
+    "2026-Oct"
+   ],
+   "versions": [
+    "win11-24h2",
+    "win11-25h2",
+    "win11-26h2"
+   ],
+   "status": "fixed",
+   "ms_status": "Resolved",
+   "checked": "2026-12-11",
+   "sources": [
+    {
+     "name": "Microsoft release health",
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+    }
+   ],
+   "by_version": {
+    "win11-24h2": {
+     "caused_by": [
+      "KB5132061"
+     ],
+     "fixed_by": [
+      "KB5135566"
+     ],
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5112msgdesc"
+    },
+    "win11-25h2": {
+     "caused_by": [
+      "KB5127936"
+     ],
+     "fixed_by": [
+      "KB5135566"
+     ],
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc"
+    },
+    "win11-26h2": {
+     "caused_by": [
+      "KB5127936"
+     ],
+     "fixed_by": [
+      "KB5135566"
+     ],
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#5112msgdesc"
+    }
+   },
+   "updated": "2026-12-08"
+  },
   {
    "id": "ms-3721",
    "origin": "microsoft",
@@ -22,9 +130,9 @@
     "server-2019",
     "server-2016"
    ],
-   "status": "open",
-   "ms_status": "Confirmed",
-   "checked": "2026-12-03",
+   "status": "fixed",
+   "ms_status": "Resolved",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -36,53 +144,67 @@
      "caused_by": [
       "KB5127648"
      ],
-     "fixed_by": [],
+     "fixed_by": [
+      "KB5135566"
+     ],
      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#3721msgdesc"
     },
     "win11-25h2": {
      "caused_by": [
       "KB5127648"
      ],
-     "fixed_by": [],
+     "fixed_by": [
+      "KB5135566"
+     ],
      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#3721msgdesc"
     },
     "win11-26h2": {
      "caused_by": [
       "KB5127648"
      ],
-     "fixed_by": [],
+     "fixed_by": [
+      "KB5135566"
+     ],
      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#3721msgdesc"
     },
     "server-2022": {
      "caused_by": [
       "KB5126655"
      ],
-     "fixed_by": [],
+     "fixed_by": [
+      "KB5133464"
+     ],
      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-server-2022#3721msgdesc"
     },
     "server-2025": {
      "caused_by": [
       "KB5126646"
      ],
-     "fixed_by": [],
+     "fixed_by": [
+      "KB5134635"
+     ],
      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-server-2025#3721msgdesc"
     },
     "server-2019": {
      "caused_by": [
       "KB5126651"
      ],
-     "fixed_by": [],
+     "fixed_by": [
+      "KB5134640"
+     ],
      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-1809-and-windows-server-2019#3721msgdesc"
     },
     "server-2016": {
      "caused_by": [
       "KB5126868"
      ],
-     "fixed_by": [],
+     "fixed_by": [
+      "KB5134786"
+     ],
      "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-1607-and-windows-server-2016#3721msgdesc"
     }
    },
-   "updated": "2026-11-23"
+   "updated": "2026-12-08"
   },
   {
    "id": "ms-4984",
@@ -107,7 +229,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -197,7 +319,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -221,7 +343,7 @@
      "fixed_by": [
       "KB5127936"
      ],
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5031msgdesc"
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-25h2#5031msgdesc"
     },
     "win11-26h2": {
      "caused_by": [
@@ -230,7 +352,7 @@
      "fixed_by": [
       "KB5127936"
      ],
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#5031msgdesc"
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-26h2#5031msgdesc"
     }
    },
    "updated": "2026-11-10"
@@ -254,7 +376,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -319,7 +441,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -373,7 +495,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -430,7 +552,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -484,7 +606,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -540,7 +662,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -614,7 +736,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -660,7 +782,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -706,7 +828,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -752,7 +874,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -798,7 +920,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -839,7 +961,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -890,7 +1012,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -943,7 +1065,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -992,7 +1114,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1067,7 +1189,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1120,7 +1242,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1167,7 +1289,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1221,7 +1343,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1270,7 +1392,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1314,7 +1436,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved external",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1349,7 +1471,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1382,7 +1504,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1432,7 +1554,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1508,7 +1630,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1580,7 +1702,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1617,7 +1739,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1655,42 +1777,21 @@
     "server-roles"
    ],
    "months": [
-    "2025-Sep",
     "2025-Oct"
    ],
    "versions": [
-    "win11-24h2",
-    "win11-25h2",
     "server-2025"
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
+     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-server-2025"
     }
    ],
    "by_version": {
-    "win11-24h2": {
-     "caused_by": [
-      "KB5065789"
-     ],
-     "fixed_by": [
-      "KB5067036"
-     ],
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-24h2#3592msgdesc"
-    },
-    "win11-25h2": {
-     "caused_by": [
-      "KB5065789"
-     ],
-     "fixed_by": [
-      "KB5067036"
-     ],
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-25h2#3592msgdesc"
-    },
     "server-2025": {
      "caused_by": [
       "KB5066835"
@@ -1719,7 +1820,7 @@
    ],
    "status": "fixed",
    "ms_status": "Resolved",
-   "checked": "2026-12-03",
+   "checked": "2026-12-11",
    "sources": [
     {
      "name": "Microsoft release health",
@@ -1738,50 +1839,6 @@
     }
    },
    "updated": "2025-11-11"
-  },
-  {
-   "id": "ms-3674",
-   "origin": "microsoft",
-   "title": "Problems playing protected content in some BluRay/DVD/Digital TV applications",
-   "summary": "",
-   "areas": [
-    "other"
-   ],
-   "months": [
-    "2025-Aug"
-   ],
-   "versions": [
-    "win11-24h2",
-    "win11-25h2"
-   ],
-   "status": "fixed",
-   "ms_status": "Resolved",
-   "checked": "2026-12-03",
-   "sources": [
-    {
-     "name": "Microsoft release health",
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2"
-    }
-   ],
-   "by_version": {
-    "win11-24h2": {
-     "caused_by": [
-      "KB5064081"
-     ],
-     "fixed_by": [
-      "KB5067036"
-     ],
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-24h2#3674msgdesc"
-    },
-    "win11-25h2": {
-     "caused_by": [],
-     "fixed_by": [
-      "KB5067036"
-     ],
-     "url": "https://learn.microsoft.com/en-us/windows/release-health/resolved-issues-windows-11-25h2#3674msgdesc"
-    }
-   },
-   "updated": "2025-10-28"
   }
  ]
 }

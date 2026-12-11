@@ -5,15 +5,23 @@
   <link rel="self" href="https://patchmap.verilay.dev/feeds/database/server-2019.xml"/>
   <link rel="alternate" href="https://patchmap.verilay.dev/"/>
   <id>https://patchmap.verilay.dev/feeds/database/server-2019.xml</id>
-  <updated>2026-11-23T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>Verilay Patchmap</name></author>
   <entry>
-    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:open</id>
-    <title>Not fixed yet: SQL Server linked server connections might remain open</title>
-    <updated>2026-11-23T00:00:00Z</updated>
+    <id>tag:patchmap.verilay.dev,2026:issue:ms-3721:fixed</id>
+    <title>Now fixed: SQL Server linked server connections might remain open</title>
+    <updated>2026-12-08T00:00:00Z</updated>
     <link href="https://patchmap.verilay.dev/#v=server-2019&amp;q=KB5126651"/>
     <category term="known-problem"/>
-    <summary>Started with KB5126651. Affects: Windows Server 2019. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-1809-and-windows-server-2019#3721msgdesc. From Microsoft release health.</summary>
+    <summary>Started with KB5126651. Fixed in KB5134640. Affects: Windows Server 2019. Source: https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-1809-and-windows-server-2019#3721msgdesc. From Microsoft release health.</summary>
+  </entry>
+  <entry>
+    <id>tag:patchmap.verilay.dev,2026:area:database:server-2019:2026-Dec</id>
+    <title>Windows Server 2019: Database and data access in the December 2026 update (1 fixes)</title>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <link href="https://patchmap.verilay.dev/#v=server-2019&amp;a=database"/>
+    <category term="area-update"/>
+    <summary>KB5134640, KB5143582: 1 security fixes in Database and data access. Biggest parts: SQL Server ODBC driver (1).</summary>
   </entry>
   <entry>
     <id>tag:patchmap.verilay.dev,2026:area:database:server-2019:2026-Nov</id>

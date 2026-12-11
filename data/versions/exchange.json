@@ -3,6 +3,166 @@
  "label": "Exchange Server",
  "months": [
   {
+   "month": "2026-Dec",
+   "released": "2026-12-08",
+   "fix_count": 13,
+   "exploited_count": 0,
+   "updates": [
+    {
+     "kb": "KB5133455",
+     "build": "15.02.2562.058",
+     "type": "Security Update",
+     "supersedes": []
+    },
+    {
+     "kb": "KB5133456",
+     "build": "15.02.2956.006",
+     "type": "Security Update",
+     "supersedes": []
+    }
+   ],
+   "areas": {
+    "email": {
+     "count": 13,
+     "components": {
+      "Microsoft Exchange Server": [
+       {
+        "cve": "CVE-2026-118155",
+        "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-118158",
+        "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132569",
+        "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ],
+        "likely": true
+       },
+       {
+        "cve": "CVE-2026-132570",
+        "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132571",
+        "title": "Microsoft Exchange Server Information Disclosure Vulnerability",
+        "impact": "Information Disclosure",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132572",
+        "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132573",
+        "title": "Microsoft Exchange Server Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132575",
+        "title": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+        "impact": "Remote Code Execution",
+        "severity": "Critical",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132576",
+        "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132577",
+        "title": "Microsoft Exchange Server Denial of Service Vulnerability",
+        "impact": "Denial of Service",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-132578",
+        "title": "Microsoft Exchange Server Spoofing Vulnerability",
+        "impact": "Spoofing",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-139917",
+        "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       },
+       {
+        "cve": "CVE-2026-139921",
+        "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
+        "impact": "Elevation of Privilege",
+        "severity": "Important",
+        "kbs": [
+         "KB5133455",
+         "KB5133456"
+        ]
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
    "month": "2026-Nov",
    "released": "2026-11-10",
    "fix_count": 9,
@@ -816,71 +976,6 @@
          "KB5074993",
          "KB5074994",
          "KB5074995"
-        ]
-       }
-      ]
-     }
-    }
-   }
-  },
-  {
-   "month": "2025-Dec",
-   "released": "2025-12-09",
-   "fix_count": 2,
-   "exploited_count": 0,
-   "updates": [
-    {
-     "kb": "KB5071873",
-     "build": "15.01.2507.063",
-     "type": "Security Update",
-     "supersedes": []
-    },
-    {
-     "kb": "KB5071874",
-     "build": "15.02.1544.037",
-     "type": "Security Update",
-     "supersedes": []
-    },
-    {
-     "kb": "KB5071875",
-     "build": "15.02.1748.042",
-     "type": "Security Update",
-     "supersedes": []
-    },
-    {
-     "kb": "KB5071876",
-     "build": "15.02.2562.035",
-     "type": "Security Update",
-     "supersedes": []
-    }
-   ],
-   "areas": {
-    "email": {
-     "count": 2,
-     "components": {
-      "Microsoft Exchange Server": [
-       {
-        "cve": "CVE-2025-64667",
-        "title": "Microsoft Exchange Server Spoofing Vulnerability",
-        "impact": "Spoofing",
-        "severity": "Important",
-        "kbs": [
-         "KB5071873",
-         "KB5071874",
-         "KB5071875",
-         "KB5071876"
-        ]
-       },
-       {
-        "cve": "CVE-2025-64666",
-        "title": "Microsoft Exchange Server Elevation of Privilege Vulnerability",
-        "impact": "Elevation of Privilege",
-        "severity": "Important",
-        "kbs": [
-         "KB5071873",
-         "KB5071874",
-         "KB5071875",
-         "KB5071876"
         ]
        }
       ]
